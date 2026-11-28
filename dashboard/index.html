@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DataOps Pipeline Monitor — AIMLCZG549</title>
+  <style>
+    /* ------------------------------------------------------------------ */
+    /*  CSS Custom Properties (theme tokens)                                */
+    /* ------------------------------------------------------------------ */
+    :root {
+      --bg: #0f1117;
+      --bg2: #1a1d2e;
+      --bg3: #252842;
+      --accent: #6c63ff;
+      --accent2: #00d4aa;
+      --text: #e8e9f3;
+      --text-muted: #9094b8;
+      --success: #22c55e;
+      --danger: #ef4444;
+      --warning: #f59e0b;
+      --border: #2e3155;
+      --card-shadow: 0 4px 24px rgba(0,0,0,0.4);
+      --radius: 12px;
+      --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --mono: 'Cascadia Code', 'Fira Code', 'Courier New', monospace;
+    }
+    [data-theme="light"] {
+      --bg: #f0f2f9;
+      --bg2: #ffffff;
+      --bg3: #e8ecf5;
+      --text: #1a1d2e;
+      --text-muted: #5a5f80;
+      --border: #d0d4e8;
+      --card-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+
+    /* ------------------------------------------------------------------ */
+    /*  Reset & Base                                                        */
+    /* ------------------------------------------------------------------ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    /* ------------------------------------------------------------------ */
+    /*  Header                                                              */
+    /* ------------------------------------------------------------------ */
+    header {
+      background: linear-gradient(135deg, var(--bg2) 0%, var(--bg3) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--card-shadow);
+    }
+    .header-left { display: flex; align-items: center; gap: 14px; }
+    .logo {
+      width: 42px; height: 42px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+    }
+    .header-title h1 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.3px; }
+    .header-title p { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; }
+    .header-right { display: flex; align-items: center; gap: 10px; }
+
+    /* ------------------------------------------------------------------ */
+    /*  Buttons                                                             */
+    /* ------------------------------------------------------------------ */
+    .btn {
+      padding: 8px 18px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #8b5cf6);
+      color: #fff;
+    }
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(108,99,255,0.4); }
+    .btn-ghost {
+      background: var(--bg3);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover { background: var(--border); }
+    .btn-sm { padding: 5px 12px; font-size: 0.78rem; }
+
+    /* ------------------------------------------------------------------ */
+    /*  Layout                                                              */
+    /* ------------------------------------------------------------------ */
+    main { padding: 28px 32px; max-width: 1400px; margin: 0 auto; }
+    .section-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    /* ------------------------------------------------------------------ */
+    /*  Status Bar                                                          */
+    /* ------------------------------------------------------------------ */
+    .status-bar {
+      display: flex; align-items: center; gap: 10px;
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 18px;
+      margin-bottom: 24px;
+      font-size: 0.82rem;
+    }
+    .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--success); animation: pulse 2s infinite; flex-shrink: 0; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.4;transform:scale(1.4)} }
+    .status-bar span { color: var(--text-muted); }
+    .status-bar strong { color: var(--text); }
+    #countdown { color: var(--accent2); font-weight: 700; margin-left: auto; }
+
+    /* ------------------------------------------------------------------ */
+    /*  KPI Cards                                                           */
+    /* ------------------------------------------------------------------ */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .kpi-card {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--card-shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .kpi-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+    }
+    .kpi-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); }
+    .kpi-value { font-size: 2rem; font-weight: 800; margin: 6px 0 2px; line-height: 1; }
+    .kpi-sub { font-size: 0.75rem; color: var(--text-muted); }
+    .kpi-icon { position: absolute; top: 16px; right: 16px; font-size: 1.5rem; opacity: 0.3; }
+
+    /* Status badge */
+    .badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 12px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+    }
+    .badge-success { background: rgba(34,197,94,0.15); color: var(--success); border: 1px solid rgba(34,197,94,0.3); }
+    .badge-failed  { background: rgba(239,68,68,0.15);  color: var(--danger);  border: 1px solid rgba(239,68,68,0.3); }
+    .badge-unknown { background: rgba(145,148,184,0.15); color: var(--text-muted); border: 1px solid var(--border); }
+
+    /* ------------------------------------------------------------------ */
+    /*  Tasks Completed                                                     */
+    /* ------------------------------------------------------------------ */
+    .tasks-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+    .task-chip {
+      padding: 4px 14px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 600;
+      background: rgba(108,99,255,0.15); color: var(--accent);
+      border: 1px solid rgba(108,99,255,0.3);
+    }
+
+    /* ------------------------------------------------------------------ */
+    /*  DAG Diagram                                                         */
+    /* ------------------------------------------------------------------ */
+    .dag-section {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 28px;
+      box-shadow: var(--card-shadow);
+    }
+    .dag-flow {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      overflow-x: auto;
+      padding: 16px 0;
+    }
+    .dag-node {
+      flex-shrink: 0;
+      background: var(--bg3);
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      text-align: center;
+      min-width: 160px;
+      position: relative;
+      transition: border-color 0.3s, transform 0.2s;
+      cursor: default;
+    }
+    .dag-node:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .dag-node.active { border-color: var(--accent2); box-shadow: 0 0 16px rgba(0,212,170,0.25); }
+    .dag-node.success { border-color: var(--success); box-shadow: 0 0 16px rgba(34,197,94,0.2); }
+    .dag-node-icon { font-size: 1.6rem; margin-bottom: 6px; }
+    .dag-node-id { font-size: 0.65rem; color: var(--text-muted); font-family: var(--mono); margin-bottom: 4px; }
+    .dag-node-label { font-size: 0.82rem; font-weight: 700; }
+    .dag-node-desc { font-size: 0.68rem; color: var(--text-muted); margin-top: 4px; line-height: 1.4; }
+    .dag-arrow {
+      flex-shrink: 0;
+      width: 50px;
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .dag-arrow::before {
+      content: '';
+      position: absolute;
+      width: 36px; height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+    }
+    .dag-arrow::after {
+      content: '▶';
+      position: absolute;
+      right: 2px;
+      color: var(--accent2);
+      font-size: 0.65rem;
+    }
+    .dag-meta { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .dag-meta-item { font-size: 0.78rem; color: var(--text-muted); }
+    .dag-meta-item strong { color: var(--text); }
+
+    /* ------------------------------------------------------------------ */
+    /*  Bottom grid: Log + Error                                            */
+    /* ------------------------------------------------------------------ */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    @media (max-width: 900px) { .bottom-grid { grid-template-columns: 1fr; } }
+    .panel {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--card-shadow);
+    }
+    .panel-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .panel-header h3 { font-size: 0.95rem; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .log-viewer {
+      background: #0d1117;
+      border-radius: 8px;
+      padding: 14px;
+      height: 280px;
+      overflow-y: auto;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      line-height: 1.6;
+      color: #c9d1d9;
+      border: 1px solid var(--border);
+    }
+    [data-theme="light"] .log-viewer { background: #1e2030; }
+    .log-line { display: block; }
+    .log-line.err { color: #ff7b72; }
+    .log-line.ok  { color: #56d364; }
+    .log-line.info { color: #79c0ff; }
+
+    /* ------------------------------------------------------------------ */
+    /*  Error panel                                                         */
+    /* ------------------------------------------------------------------ */
+    .error-box {
+      background: rgba(239,68,68,0.08);
+      border: 1px solid rgba(239,68,68,0.25);
+      border-radius: 8px;
+      padding: 14px;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: #ff7b72;
+      white-space: pre-wrap;
+      word-break: break-all;
+      min-height: 80px;
+    }
+    .hidden { display: none !important; }
+
+    /* ------------------------------------------------------------------ */
+    /*  Footer                                                              */
+    /* ------------------------------------------------------------------ */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================================================================== -->
+<!--  HEADER                                                              -->
+<!-- ================================================================== -->
+<header>
+  <div class="header-left">
+    <div class="logo">⚙️</div>
+    <div class="header-title">
+      <h1>DataOps Pipeline Monitor</h1>
+      <p>AIMLCZG549 — API-Driven Cloud Native Solutions · BITS Pilani M.Tech · Activity 1.5</p>
+    </div>
+  </div>
+  <div class="header-right">
+    <button class="btn btn-ghost btn-sm" onclick="toggleTheme()" id="themeBtn">☀️ Light</button>
+    <button class="btn btn-primary" onclick="refreshAll()">🔄 Refresh Now</button>
+  </div>
+</header>
+
+<!-- ================================================================== -->
+<!--  MAIN                                                                -->
+<!-- ================================================================== -->
+<main>
+
+  <!-- Status Bar -->
+  <div class="status-bar">
+    <div class="pulse"></div>
+    <span>Auto-refresh every <strong>30s</strong></span>
+    <span style="margin-left:12px;">Pipeline: <strong>Titanic ML Pipeline</strong></span>
+    <span style="margin-left:12px;">Schedule: <strong>*/2 * * * *</strong></span>
+    <span id="countdown">Next refresh in 30s</span>
+  </div>
+
+  <!-- KPI Cards -->
+  <div class="section-title">Pipeline Status</div>
+  <div class="kpi-grid">
+
+    <div class="kpi-card">
+      <div class="kpi-icon">🏃</div>
+      <div class="kpi-label">Run Number</div>
+      <div class="kpi-value" id="kpi-run">—</div>
+      <div class="kpi-sub">Total executions</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-icon">🕒</div>
+      <div class="kpi-label">Last Run</div>
+      <div class="kpi-value" id="kpi-time" style="font-size:1rem;margin-top:10px;">—</div>
+      <div class="kpi-sub">Pipeline start time</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-icon">🚦</div>
+      <div class="kpi-label">Status</div>
+      <div class="kpi-value" style="font-size:1.1rem;margin-top:8px;">
+        <span id="kpi-status" class="badge badge-unknown">Unknown</span>
+      </div>
+      <div class="kpi-sub" id="kpi-status-sub">No data yet</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-icon">📊</div>
+      <div class="kpi-label">Records Processed</div>
+      <div class="kpi-value" id="kpi-records">—</div>
+      <div class="kpi-sub">Titanic dataset rows</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-icon">⏱️</div>
+      <div class="kpi-label">Duration</div>
+      <div class="kpi-value" id="kpi-duration">—</div>
+      <div class="kpi-sub" id="kpi-duration-sub">seconds</div>
+    </div>
+
+  </div>
+
+  <!-- Tasks Completed -->
+  <div class="kpi-card" style="margin-bottom:28px;">
+    <div class="kpi-icon">✅</div>
+    <div class="kpi-label">Tasks Completed</div>
+    <div class="tasks-row" id="tasks-row" style="margin-top:12px;">
+      <span style="color:var(--text-muted);font-size:0.82rem;">No run data yet</span>
+    </div>
+  </div>
+
+  <!-- DAG Diagram -->
+  <div class="section-title">DAG Structure</div>
+  <div class="dag-section">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;">
+      <strong style="font-size:0.95rem;">data_pipeline_dag</strong>
+      <span style="font-size:0.75rem;color:var(--text-muted);font-family:var(--mono);">schedule: */2 * * * *</span>
+    </div>
+
+    <div class="dag-flow" id="dag-flow">
+
+      <div class="dag-node" id="dag-ingestion">
+        <div class="dag-node-icon">📥</div>
+        <div class="dag-node-id">task_data_ingestion</div>
+        <div class="dag-node-label">Data Ingestion</div>
+        <div class="dag-node-desc">Load Titanic via seaborn<br>→ titanic.csv</div>
+      </div>
+
+      <div class="dag-arrow"></div>
+
+      <div class="dag-node" id="dag-preprocessing">
+        <div class="dag-node-icon">🔧</div>
+        <div class="dag-node-id">task_preprocessing</div>
+        <div class="dag-node-label">Preprocessing</div>
+        <div class="dag-node-desc">Impute + normalise<br>→ titanic_cleaned.csv</div>
+      </div>
+
+      <div class="dag-arrow"></div>
+
+      <div class="dag-node" id="dag-eda">
+        <div class="dag-node-icon">📈</div>
+        <div class="dag-node-id">task_eda</div>
+        <div class="dag-node-label">EDA</div>
+        <div class="dag-node-desc">Heatmap + feature<br>importance PNGs</div>
+      </div>
+
+      <div class="dag-arrow"></div>
+
+      <div class="dag-node" id="dag-log">
+        <div class="dag-node-icon">📝</div>
+        <div class="dag-node-id">task_log_activity</div>
+        <div class="dag-node-label">Log Activity</div>
+        <div class="dag-node-desc">Read & print<br>pipeline_log.txt</div>
+      </div>
+
+    </div>
+
+    <div class="dag-meta">
+      <div class="dag-meta-item">Owner: <strong>airflow</strong></div>
+      <div class="dag-meta-item">Start Date: <strong>2024-01-01</strong></div>
+      <div class="dag-meta-item">Retries: <strong>1</strong></div>
+      <div class="dag-meta-item">Email on Failure: <strong>False</strong></div>
+      <div class="dag-meta-item">Catchup: <strong>False</strong></div>
+      <div class="dag-meta-item">Platform: <strong>GCP Cloud Composer 2.x</strong></div>
+    </div>
+  </div>
+
+  <!-- Bottom Grid: Log Viewer + Error Panel -->
+  <div class="bottom-grid">
+
+    <!-- Log Viewer -->
+    <div class="panel">
+      <div class="panel-header">
+        <h3>📋 Pipeline Log</h3>
+        <button class="btn btn-ghost btn-sm" onclick="fetchLog()">↻ Reload</button>
+      </div>
+      <div class="log-viewer" id="log-viewer">
+        <span class="log-line info"># Waiting for log data …</span>
+      </div>
+    </div>
+
+    <!-- Error / Info Panel -->
+    <div class="panel">
+      <div class="panel-header">
+        <h3>🛠️ Last Error / Info</h3>
+      </div>
+      <div id="error-box" class="error-box hidden">No errors recorded.</div>
+      <div id="no-error-box" style="font-size:0.82rem;color:var(--text-muted);padding:12px 0;">
+        ✅ No errors in the last run.
+      </div>
+      <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--border);">
+        <div class="kpi-label" style="margin-bottom:8px;">Raw Status JSON</div>
+        <pre id="raw-json" style="font-family:var(--mono);font-size:0.72rem;color:var(--text-muted);white-space:pre-wrap;word-break:break-all;max-height:180px;overflow-y:auto;">Loading …</pre>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- ================================================================== -->
+<!--  FOOTER                                                              -->
+<!-- ================================================================== -->
+<footer>
+  AIMLCZG549 — API-Driven Cloud Native Solutions &nbsp;·&nbsp;
+  BITS Pilani M.Tech &nbsp;·&nbsp;
+  Activity 1.5: DataOps &nbsp;·&nbsp;
+  Dashboard auto-refreshes every 30 seconds
+</footer>
+
+<!-- ================================================================== -->
+<!--  JAVASCRIPT                                                          -->
+<!-- ================================================================== -->
+<script>
+  /* ------------------------------------------------------------------ */
+  /*  Theme toggle                                                        */
+  /* ------------------------------------------------------------------ */
+  let isDark = true;
+  function toggleTheme() {
+    isDark = !isDark;
+    document.documentElement.setAttribute('data-theme', isDark ? '' : 'light');
+    document.getElementById('themeBtn').textContent = isDark ? '☀️ Light' : '🌙 Dark';
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Fetch pipeline_status.json                                          */
+  /* ------------------------------------------------------------------ */
+  async function fetchStatus() {
+    const statusPath = './pipeline_status.json';
+    try {
+      const res = await fetch(statusPath + '?_=' + Date.now());
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      updateKPIs(data);
+      updateDAGHighlight(data);
+      document.getElementById('raw-json').textContent = JSON.stringify(data, null, 2);
+    } catch (e) {
+      document.getElementById('raw-json').textContent =
+        'Could not load pipeline_status.json\n\nTip: Serve this directory with:\n  python3 -m http.server 8080\nthen open http://localhost:8080/dashboard/\n\nError: ' + e.message;
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Update KPI cards                                                    */
+  /* ------------------------------------------------------------------ */
+  function updateKPIs(data) {
+    document.getElementById('kpi-run').textContent     = data.run_number ?? '—';
+    document.getElementById('kpi-time').textContent    = data.last_run   ?? '—';
+    document.getElementById('kpi-records').textContent = data.records_processed ?? '—';
+
+    const dur = data.duration_seconds;
+    document.getElementById('kpi-duration').textContent = dur != null ? dur.toFixed(2) : '—';
+    document.getElementById('kpi-duration-sub').textContent = dur != null ? 'seconds total' : 'seconds';
+
+    // Status badge
+    const badge = document.getElementById('kpi-status');
+    badge.textContent = data.status ?? 'Unknown';
+    badge.className = 'badge';
+    if (data.status === 'SUCCESS') {
+      badge.classList.add('badge-success');
+      document.getElementById('kpi-status-sub').textContent = 'All tasks completed';
+    } else if (data.status === 'FAILED') {
+      badge.classList.add('badge-failed');
+      document.getElementById('kpi-status-sub').textContent = 'Pipeline encountered an error';
+    } else {
+      badge.classList.add('badge-unknown');
+      document.getElementById('kpi-status-sub').textContent = 'No data yet';
+    }
+
+    // Tasks chips
+    const tasksRow = document.getElementById('tasks-row');
+    if (data.tasks_completed && data.tasks_completed.length > 0) {
+      tasksRow.innerHTML = data.tasks_completed
+        .map(t => `<span class="task-chip">✓ ${t}</span>`).join('');
+    } else {
+      tasksRow.innerHTML = '<span style="color:var(--text-muted);font-size:0.82rem;">No tasks completed</span>';
+    }
+
+    // Error panel
+    const errorBox   = document.getElementById('error-box');
+    const noErrorBox = document.getElementById('no-error-box');
+    if (data.error) {
+      errorBox.textContent = data.error;
+      errorBox.classList.remove('hidden');
+      noErrorBox.classList.add('hidden');
+    } else {
+      errorBox.classList.add('hidden');
+      noErrorBox.classList.remove('hidden');
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Highlight completed DAG nodes                                       */
+  /* ------------------------------------------------------------------ */
+  function updateDAGHighlight(data) {
+    const taskMap = {
+      ingestion:    'dag-ingestion',
+      preprocessing:'dag-preprocessing',
+      eda:          'dag-eda',
+      log:          'dag-log',
+    };
+    // Reset all
+    Object.values(taskMap).forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('success', 'active');
+    });
+    if (!data.tasks_completed) return;
+    data.tasks_completed.forEach(t => {
+      const id = taskMap[t] || taskMap[t.replace('_', '')];
+      const el = document.getElementById(id);
+      if (el) el.classList.add(data.status === 'SUCCESS' ? 'success' : 'active');
+    });
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Fetch pipeline_log.txt                                              */
+  /* ------------------------------------------------------------------ */
+  async function fetchLog() {
+    const logPath = '../data/pipeline_log.txt';
+    const viewer  = document.getElementById('log-viewer');
+    try {
+      const res = await fetch(logPath + '?_=' + Date.now());
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const text = await res.text();
+      const lines = text.split('\n').filter(Boolean);
+      // Show last 100 lines
+      const display = lines.slice(-100);
+      viewer.innerHTML = display.map(line => {
+        const cls = line.includes('ERROR') || line.includes('FAILED') ? 'err'
+                  : line.includes('COMPLETED') || line.includes('SUCCESS') ? 'ok'
+                  : 'info';
+        return `<span class="log-line ${cls}">${escapeHtml(line)}</span>`;
+      }).join('\n');
+      // Scroll to bottom
+      viewer.scrollTop = viewer.scrollHeight;
+    } catch (e) {
+      viewer.innerHTML =
+        `<span class="log-line err"># Could not load pipeline_log.txt</span>\n` +
+        `<span class="log-line info"># Tip: Run the dashboard from a local HTTP server:</span>\n` +
+        `<span class="log-line info">#   cd assignment1 && python3 -m http.server 8080</span>\n` +
+        `<span class="log-line info"># Then open: http://localhost:8080/dashboard/</span>\n` +
+        `<span class="log-line err"># Error: ${escapeHtml(e.message)}</span>`;
+    }
+  }
+
+  function escapeHtml(s) {
+    return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Countdown timer                                                     */
+  /* ------------------------------------------------------------------ */
+  let secondsLeft = 30;
+  function tick() {
+    document.getElementById('countdown').textContent = `Next refresh in ${secondsLeft}s`;
+    if (secondsLeft <= 0) {
+      secondsLeft = 30;
+      refreshAll();
+    } else {
+      secondsLeft--;
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Full refresh                                                        */
+  /* ------------------------------------------------------------------ */
+  function refreshAll() {
+    secondsLeft = 30;
+    fetchStatus();
+    fetchLog();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Initialise                                                          */
+  /* ------------------------------------------------------------------ */
+  refreshAll();
+  setInterval(tick, 1000);
+</script>
+
+</body>
+</html>

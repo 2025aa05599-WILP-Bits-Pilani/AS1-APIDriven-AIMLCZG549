@@ -1,0 +1,14 @@
+2026-11-27 14:16:43,293 [INFO] Starting Airflow API Access Demo – 2026-11-27T08:46:43Z
+2026-11-27 14:16:43,294 [INFO] Mode: MOCK
+2026-11-27 14:16:43,296 [INFO] API Call 1/5: GET /api/v1/health
+2026-11-27 14:16:43,296 [INFO]   → 200 | MOCK
+2026-11-27 14:16:43,501 [INFO] API Call 2/5: GET /api/v1/dags
+2026-11-27 14:16:43,501 [INFO]   → 200 | MOCK
+2026-11-27 14:16:43,706 [INFO] API Call 3/5: GET /api/v1/dags/data_pipeline_dag/dagRuns
+2026-11-27 14:16:43,707 [INFO]   → 200 | MOCK
+2026-11-27 14:16:43,912 [INFO] API Call 4/5: GET /api/v1/dags/data_pipeline_dag/tasks
+2026-11-27 14:16:43,913 [INFO]   → 200 | MOCK
+2026-11-27 14:16:44,119 [INFO] API Call 5/5: GET /api/v1/version
+2026-11-27 14:16:44,119 [INFO]   → 200 | MOCK
+2026-11-27 14:16:44,326 [INFO] All responses saved to /Users/ravindrakasukurthi/Jarvis Organized/study/bits-pilani-Mtech/assignments/API-Driven/assignment1/api/api_responses.json
+2026-11-27 14:16:44,327 [INFO] Demo complete.

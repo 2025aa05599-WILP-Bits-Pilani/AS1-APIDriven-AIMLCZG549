@@ -1,0 +1,282 @@
+{
+  "info": {
+    "_postman_id": "aimlczg549-airflow-api-collection",
+    "name": "AIMLCZG549 – Airflow API Collection",
+    "description": "Postman Collection for BITS Pilani M.Tech Assignment 1 (AIMLCZG549 - API-Driven Cloud Native Solutions).\nDemonstrates Sub-Objective 2 (Activities 3.1, 3.2, and 3.3): API Access to Cloud ML / DataOps application via Apache Airflow REST API v1.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "username",
+        "value": "{{airflow_username}}",
+        "type": "string"
+      },
+      {
+        "key": "password",
+        "value": "{{airflow_password}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080/api/v1",
+      "type": "string"
+    },
+    {
+      "key": "airflow_username",
+      "value": "admin",
+      "type": "string"
+    },
+    {
+      "key": "airflow_password",
+      "value": "admin",
+      "type": "string"
+    },
+    {
+      "key": "dag_id",
+      "value": "data_pipeline_dag",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Health Status",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/health",
+          "host": ["{{base_url}}"],
+          "path": ["health"]
+        },
+        "description": "Activity 3.1: Retrieve health status of Airflow scheduler and metadata database."
+      },
+      "response": [
+        {
+          "name": "200 OK - Health Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/health",
+              "host": ["{{base_url}}"],
+              "path": ["health"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"metadatabase\": {\n    \"status\": \"healthy\"\n  },\n  \"scheduler\": {\n    \"status\": \"healthy\",\n    \"latest_scheduler_heartbeat\": \"2026-11-27T08:00:00+00:00\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "2. List DAGs",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/dags",
+          "host": ["{{base_url}}"],
+          "path": ["dags"]
+        },
+        "description": "Activity 3.1 & 3.2: Retrieve list of all DAGs including our data_pipeline_dag, schedule interval, and active state."
+      },
+      "response": [
+        {
+          "name": "200 OK - DAGs List Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/dags",
+              "host": ["{{base_url}}"],
+              "path": ["dags"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"dags\": [\n    {\n      \"dag_id\": \"data_pipeline_dag\",\n      \"description\": \"Titanic data pipeline – ingestion, preprocessing, EDA\",\n      \"fileloc\": \"/opt/airflow/dags/data_pipeline_dag.py\",\n      \"is_active\": true,\n      \"is_paused\": false,\n      \"owners\": [\"airflow\"],\n      \"schedule_interval\": {\n        \"__type\": \"CronExpression\",\n        \"value\": \"*/2 * * * *\"\n      },\n      \"tags\": [\n        {\"name\": \"BITS-Pilani\"},\n        {\"name\": \"ML-Pipeline\"}\n      ]\n    }\n  ],\n  \"total_entries\": 1\n}"
+        }
+      ]
+    },
+    {
+      "name": "3. Get DAG Runs",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/dags/{{dag_id}}/dagRuns",
+          "host": ["{{base_url}}"],
+          "path": ["dags", "{{dag_id}}", "dagRuns"]
+        },
+        "description": "Activity 3.1 & 3.2: Retrieve historical execution details, start/end timestamps, and execution states (success/failed) for data_pipeline_dag."
+      },
+      "response": [
+        {
+          "name": "200 OK - DAG Runs Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/dags/{{dag_id}}/dagRuns",
+              "host": ["{{base_url}}"],
+              "path": ["dags", "{{dag_id}}", "dagRuns"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"dag_runs\": [\n    {\n      \"dag_id\": \"data_pipeline_dag\",\n      \"dag_run_id\": \"scheduled__2026-11-27T08:00:00+00:00\",\n      \"execution_date\": \"2026-11-27T08:00:00+00:00\",\n      \"start_date\": \"2026-11-27T08:00:02.123456+00:00\",\n      \"end_date\": \"2026-11-27T08:00:15.654321+00:00\",\n      \"state\": \"success\",\n      \"run_type\": \"scheduled\"\n    }\n  ],\n  \"total_entries\": 1\n}"
+        }
+      ]
+    },
+    {
+      "name": "4. Get DAG Tasks",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/dags/{{dag_id}}/tasks",
+          "host": ["{{base_url}}"],
+          "path": ["dags", "{{dag_id}}", "tasks"]
+        },
+        "description": "Activity 3.1 & 3.2: Inspect tasks inside the DAG (task_data_ingestion, task_preprocessing, task_eda, task_log_activity) and their dependencies."
+      },
+      "response": [
+        {
+          "name": "200 OK - Tasks Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/dags/{{dag_id}}/tasks",
+              "host": ["{{base_url}}"],
+              "path": ["dags", "{{dag_id}}", "tasks"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"tasks\": [\n    {\n      \"task_id\": \"task_data_ingestion\",\n      \"operator_name\": \"PythonOperator\",\n      \"downstream_task_ids\": [\"task_preprocessing\"]\n    },\n    {\n      \"task_id\": \"task_preprocessing\",\n      \"operator_name\": \"PythonOperator\",\n      \"downstream_task_ids\": [\"task_eda\"]\n    },\n    {\n      \"task_id\": \"task_eda\",\n      \"operator_name\": \"PythonOperator\",\n      \"downstream_task_ids\": [\"task_log_activity\"]\n    },\n    {\n      \"task_id\": \"task_log_activity\",\n      \"operator_name\": \"PythonOperator\",\n      \"downstream_task_ids\": []\n    }\n  ],\n  \"total_entries\": 4\n}"
+        }
+      ]
+    },
+    {
+      "name": "5. Get Airflow Version",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/version",
+          "host": ["{{base_url}}"],
+          "path": ["version"]
+        },
+        "description": "Activity 3.1 & 3.2: Retrieve application deployment version and build information."
+      },
+      "response": [
+        {
+          "name": "200 OK - Version Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/version",
+              "host": ["{{base_url}}"],
+              "path": ["version"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"git_version\": \"v2.8.1^0\",\n  \"version\": \"2.8.1\"\n}"
+        }
+      ]
+    }
+  ]
+}

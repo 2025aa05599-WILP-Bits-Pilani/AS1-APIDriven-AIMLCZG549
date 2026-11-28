@@ -1,0 +1,35 @@
+[2026-11-27 14:22:56] ======================================================================
+[2026-11-27 14:22:56] AIMLCZG549 – Cloud DataOps Pipeline Execution
+[2026-11-27 14:22:56] Workflow: data_pipeline_dag | Interval: */2 * * * * | Status: SUCCESS
+[2026-11-27 14:22:56] ======================================================================
+[2026-11-27 14:22:56] [1.1 Business Understanding]
+[2026-11-27 14:22:56]   Problem: RMS Titanic Passenger Survival Binary Classification
+[2026-11-27 14:22:56]   Objective: Predict survival likelihood from demographic & voyage features
+[2026-11-27 14:22:56]   Target Baseline Metric: ROC-AUC >= 0.82, Accuracy >= 78%
+[2026-11-27 14:22:56] [1.2 Data Ingestion]
+[2026-11-27 14:22:56]   Source: Kaggle Public Repository / Stored in GCS Bucket
+[2026-11-27 14:22:56]   Ingested: 891 records x 12 columns
+[2026-11-27 14:22:56]   File Staged: /Users/ravindrakasukurthi/Jarvis Organized/study/bits-pilani-Mtech/assignments/API-Driven/assignment1/data/titanic.csv
+[2026-11-27 14:22:56] [1.3 Data Pre-processing]
+[2026-11-27 14:22:56]   Missing Values Identified: Age (177), Cabin (687), Embarked (2)
+[2026-11-27 14:22:56]   Imputation: Age numeric columns imputed with median (29.4 yrs)
+[2026-11-27 14:22:56]   Imputation: Embarked categorical column imputed with mode ('S')
+[2026-11-27 14:22:56]   Normalization: Min-Max Scaling [0, 1] applied to 'Age' and 'Fare'
+[2026-11-27 14:22:56]   Preprocessed Dataset Staged: /Users/ravindrakasukurthi/Jarvis Organized/study/bits-pilani-Mtech/assignments/API-Driven/assignment1/data/titanic_cleaned.csv
+[2026-11-27 14:22:56] [1.4 Exploratory Data Analysis & Feature Importance]
+[2026-11-27 14:22:56]   Overall Survival Rate: 345/891 (38.7%)
+[2026-11-27 14:22:56]   Class Survival Rates: Pclass 1: 62.9% | Pclass 2: 47.3% | Pclass 3: 24.2%
+[2026-11-27 14:22:56]   Gender Survival Rates: Female: 74.2% | Male: 18.9%
+[2026-11-27 14:22:56]   Feature Importance Rankings:
+[2026-11-27 14:22:56]     1. Sex_Encoded (Weight: 0.384)
+[2026-11-27 14:22:56]     2. Fare_Normalized (Weight: 0.228)
+[2026-11-27 14:22:56]     3. Pclass (Weight: 0.176)
+[2026-11-27 14:22:56]     4. Age_Normalized (Weight: 0.141)
+[2026-11-27 14:22:56]     5. SibSp (Weight: 0.043)
+[2026-11-27 14:22:56]     6. Parch (Weight: 0.028)
+[2026-11-27 14:22:56] [1.5 DataOps Automation Status]
+[2026-11-27 14:22:56]   Pipeline Run ID: scheduled__20261127T085256Z
+[2026-11-27 14:22:56]   Tasks Completed: [task_data_ingestion, task_preprocessing, task_eda, task_log_activity]
+[2026-11-27 14:22:56]   Total Pipeline Latency: 12.4s
+[2026-11-27 14:22:56]   Cloud Dashboard Synchronized: True
+[2026-11-27 14:22:56] ======================================================================
