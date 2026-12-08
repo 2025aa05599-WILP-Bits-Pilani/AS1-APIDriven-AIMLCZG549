@@ -1,892 +1,892 @@
-PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
-1,1,3,"Rodriguez, Miss. Linda",female,17.5,0,0,PC 59123,0.0,,S
-2,1,1,"Moore, Mr. Richard",male,9.7,0,1,A/5 188389,45.36,B107,S
-3,0,1,"Martin, Mr. William",male,27.7,4,0,163709,34.92,,S
-4,0,3,"Johnson, Mr. Michael",male,55.2,1,0,A/5 343281,11.96,,S
-5,0,3,"Perez, Mr. John",male,39.7,0,0,125141,26.4,,C
-6,1,1,"Hernandez, Miss. Susan",female,54.6,0,0,A/5 347039,55.39,C27,S
-7,1,2,"Lewis, Mr. Thomas",male,38.3,0,0,PC 67487,61.42,D44,S
-8,0,2,"Taylor, Mr. William",male,31.0,1,0,149893,19.2,,S
-9,1,1,"White, Mrs. Elizabeth",female,23.5,0,1,329275,83.18,C107,S
-10,1,3,"Martin, Mr. David",male,39.1,5,1,STON/O 40369,19.13,,S
-11,0,3,"Harris, Mr. Joseph",male,39.9,0,0,231846,20.98,,Q
-12,1,3,"Gonzalez, Mr. David",male,23.1,0,0,300414,13.1,,S
-13,0,3,"Lewis, Mrs. Mary",female,,0,0,STON/O 292713,27.8,,S
-14,1,3,"Brown, Miss. Susan",female,52.2,1,0,PC 41778,6.89,,S
-15,0,2,"Rodriguez, Mr. Charles",male,36.5,2,0,61332,63.97,,Q
-16,0,3,"Thomas, Miss. Jessica",female,45.2,0,0,A/5 149042,27.73,,S
-17,0,3,"Thomas, Mr. Robert",male,,0,0,41959,6.57,,S
-18,0,3,"Garcia, Mr. James",male,37.0,0,0,STON/O 221694,16.38,,C
-19,0,3,"Wilson, Mr. Thomas",male,25.6,0,0,CA 217505,20.0,,S
-20,0,3,"Smith, Mr. Charles",male,24.2,0,0,STON/O 192981,12.01,,C
-21,1,1,"Thompson, Mr. William",male,48.6,0,1,CA 357806,79.43,B43,S
-22,1,3,"Martin, Mrs. Linda",female,22.9,0,2,PC 58390,8.34,,C
-23,1,2,"Rodriguez, Mrs. Jennifer",female,28.1,0,1,STON/O 296046,21.33,E38,S
-24,0,1,"Robinson, Mr. James",male,32.1,0,1,A/5 335405,113.46,B120,S
-25,1,1,"Garcia, Mr. David",male,13.2,1,0,STON/O 377671,115.47,A119,S
-26,0,3,"Clark, Miss. Linda",female,21.3,0,1,CA 346321,17.93,,S
-27,1,2,"Lewis, Miss. Elizabeth",female,29.1,0,0,CA 238796,26.32,,S
-28,1,3,"Thompson, Miss. Susan",female,9.6,1,0,CA 236124,10.17,,S
-29,0,2,"White, Mr. William",male,23.9,1,0,STON/O 230434,11.36,,S
-30,0,1,"Gonzalez, Mr. Joseph",male,26.7,1,0,CA 253787,110.02,B75,S
-31,0,3,"Williams, Miss. Elizabeth",female,17.5,1,0,STON/O 114401,27.9,,S
-32,0,3,"Anderson, Mr. Richard",male,11.3,0,0,STON/O 353963,7.04,,C
-33,0,3,"Davis, Mr. Robert",male,24.9,0,2,PC 249317,4.12,,S
-34,1,3,"Harris, Mrs. Jessica",female,5.2,0,2,A/5 245966,13.09,,S
-35,0,3,"Lee, Mr. Michael",male,39.1,0,0,52245,17.05,,S
-36,1,3,"Wilson, Miss. Barbara",female,33.3,1,0,PC 311827,22.65,,S
-37,0,3,"Clark, Mr. Richard",male,27.5,1,0,CA 238503,0.0,,S
-38,0,3,"Clark, Mr. Charles",male,45.7,1,0,PC 54012,12.26,,S
-39,1,1,"Miller, Mr. Charles",male,30.6,1,1,CA 52942,45.14,E16,
-40,0,3,"Lee, Mr. James",male,37.9,0,0,STON/O 258282,11.73,,S
-41,0,3,"Garcia, Mr. Thomas",male,29.6,1,2,PC 313397,9.16,G19,S
-42,1,2,"Williams, Mr. Thomas",male,25.5,1,1,73467,16.61,,S
-43,0,3,"Williams, Mr. Joseph",male,43.2,0,0,CA 343229,14.35,,S
-44,1,1,"Lee, Mr. William",male,49.3,0,1,150716,50.69,B116,Q
-45,0,3,"Jackson, Mr. Thomas",male,21.9,0,0,CA 145451,22.6,,C
-46,1,2,"Miller, Miss. Patricia",female,20.6,0,0,A/5 19040,17.58,D26,S
-47,1,3,"Taylor, Mr. David",male,29.4,1,0,CA 130868,5.54,,S
-48,1,3,"Garcia, Mr. Michael",male,8.9,4,0,CA 62704,15.03,,S
-49,0,2,"Jones, Mr. William",male,,0,0,STON/O 344427,30.05,,S
-50,1,2,"Johnson, Mrs. Elizabeth",female,18.6,1,0,PC 312525,17.86,F20,S
-51,0,3,"Martin, Mr. Thomas",male,26.6,0,0,A/5 165898,31.04,,S
-52,1,3,"Miller, Mr. Michael",male,0.4,0,0,49355,18.71,,S
-53,1,2,"Ramirez, Miss. Jessica",female,40.8,0,1,356650,23.25,D42,S
-54,1,1,"Sanchez, Miss. Elizabeth",female,21.6,2,0,A/5 371065,70.57,E73,S
-55,0,3,"Martin, Mr. William",male,,0,0,317821,22.21,,
-56,1,2,"Harris, Miss. Jennifer",female,36.8,0,0,A/5 57837,16.78,,S
-57,1,1,"Wilson, Miss. Jessica",female,36.1,0,0,CA 70776,37.52,,S
-58,0,3,"Moore, Mr. Charles",male,34.4,1,0,PC 116723,21.48,,S
-59,0,3,"Smith, Mr. Thomas",male,26.9,0,0,STON/O 69486,6.08,,S
-60,0,3,"Taylor, Mr. William",male,15.1,0,0,STON/O 324246,14.72,,C
-61,1,2,"Wilson, Mr. David",male,5.6,0,0,314046,19.52,,S
-62,0,3,"Moore, Miss. Sarah",female,54.7,0,0,A/5 32883,0.0,,S
-63,0,2,"Sanchez, Mr. Robert",male,44.6,0,1,A/5 62277,23.87,,S
-64,0,2,"Jones, Mr. John",male,41.3,1,0,CA 363557,18.5,,S
-65,0,3,"Ramirez, Mr. Joseph",male,,0,0,CA 129268,13.4,,S
-66,0,2,"Lewis, Mr. James",male,,1,0,CA 235803,10.5,F27,S
-67,1,1,"Ramirez, Mrs. Susan",female,35.9,0,0,CA 359616,72.52,D46,S
-68,1,2,"Jackson, Mrs. Elizabeth",female,29.7,0,0,A/5 65917,43.78,,S
-69,0,3,"Clark, Miss. Susan",female,21.3,0,0,A/5 160048,0.0,,S
-70,1,1,"Rodriguez, Mrs. Jennifer",female,22.9,0,0,STON/O 57255,56.75,,S
-71,0,1,"Lewis, Mr. David",male,50.7,0,1,A/5 164739,45.12,C112,S
-72,0,1,"Ramirez, Mr. Richard",male,33.9,1,0,74796,48.15,C84,S
-73,1,2,"Thomas, Mr. James",male,40.6,0,0,A/5 377566,16.86,,S
-74,0,3,"Thomas, Miss. Patricia",female,39.1,0,0,229743,21.05,,C
-75,0,3,"Martin, Mr. Richard",male,26.0,0,0,STON/O 200151,27.14,,S
-76,0,3,"Gonzalez, Mr. William",male,,0,1,A/5 58063,6.88,,S
-77,0,2,"Jackson, Miss. Linda",female,13.8,0,0,STON/O 182259,23.83,,S
-78,0,3,"Sanchez, Mr. Robert",male,,1,0,CA 134744,0.0,,S
-79,0,1,"Brown, Mr. John",male,32.4,0,0,32735,36.84,E48,S
-80,1,1,"Gonzalez, Mr. Richard",male,1.2,0,0,87769,89.46,C89,S
-81,0,2,"Taylor, Mr. William",male,25.0,1,1,387927,17.23,,S
-82,0,2,"Gonzalez, Mr. Richard",male,25.4,0,2,A/5 45197,30.2,D6,S
-83,1,2,"Johnson, Mrs. Karen",female,23.3,1,2,A/5 388043,10.5,E39,S
-84,0,3,"Thomas, Mrs. Linda",female,23.7,0,0,A/5 304107,12.06,,C
-85,0,3,"Robinson, Miss. Elizabeth",female,32.0,0,0,STON/O 306915,0.0,,S
-86,0,3,"Taylor, Miss. Linda",female,35.9,0,2,54541,20.1,,S
-87,1,1,"Anderson, Miss. Susan",female,26.5,0,0,CA 365581,150.47,D77,S
-88,0,2,"Smith, Mr. Michael",male,31.4,0,0,PC 270773,26.93,,S
-89,0,3,"Clark, Mr. David",male,,1,0,PC 251043,29.36,,S
-90,1,2,"Smith, Miss. Barbara",female,17.4,0,0,CA 56205,15.37,,S
-91,0,3,"Davis, Mr. David",male,32.1,0,0,277361,18.98,,Q
-92,1,1,"Rodriguez, Miss. Linda",female,,1,0,A/5 253245,149.06,,C
-93,1,3,"Lee, Mr. Thomas",male,40.8,0,0,CA 154008,12.18,,S
-94,0,3,"Lopez, Miss. Elizabeth",female,40.7,0,0,397407,3.79,,S
-95,0,3,"Thomas, Miss. Sarah",female,,0,2,CA 384507,24.79,G15,S
-96,0,2,"Gonzalez, Mr. Richard",male,39.2,0,0,CA 44556,13.24,,S
-97,0,3,"Jones, Mr. David",male,,0,2,CA 353961,23.69,,S
-98,1,3,"Gonzalez, Mrs. Barbara",female,39.8,1,0,A/5 276594,0.63,,S
-99,1,1,"Thomas, Mr. Michael",male,33.1,1,0,397262,96.29,,S
-100,1,3,"Gonzalez, Miss. Jennifer",female,32.8,0,0,A/5 200997,0.0,,S
-101,0,2,"Anderson, Mr. Michael",male,21.1,0,1,CA 365628,40.92,,Q
-102,0,2,"Taylor, Mr. Richard",male,39.2,0,0,A/5 204622,10.5,,S
-103,1,3,"Harris, Miss. Jennifer",female,38.1,3,0,A/5 193283,21.31,,S
-104,0,2,"Williams, Mr. David",male,27.2,1,0,STON/O 82141,25.58,E45,C
-105,0,3,"Lewis, Mr. John",male,,0,0,286704,0.0,,S
-106,0,3,"Williams, Mr. John",male,40.1,0,0,311490,13.85,,S
-107,0,2,"Williams, Mr. Joseph",male,36.9,0,0,276140,10.5,,S
-108,1,2,"Sanchez, Miss. Patricia",female,25.4,0,1,CA 79945,35.1,,S
-109,0,3,"Lee, Mr. Robert",male,34.2,0,1,A/5 29390,12.87,,S
-110,0,3,"Moore, Mr. Charles",male,33.4,1,0,CA 35063,18.98,,S
-111,0,3,"Gonzalez, Mr. David",male,21.0,0,0,149838,18.18,,S
-112,1,3,"Williams, Mrs. Barbara",female,9.8,0,0,A/5 194311,0.0,,S
-113,1,3,"Johnson, Mr. John",male,36.5,0,0,STON/O 26326,21.28,,S
-114,0,3,"Gonzalez, Mr. Thomas",male,,0,0,CA 205042,23.22,,S
-115,1,2,"Rodriguez, Mrs. Linda",female,,0,0,71740,19.91,,Q
-116,0,3,"Brown, Mr. Robert",male,39.8,0,2,A/5 56027,22.35,,S
-117,1,3,"Martinez, Mrs. Jennifer",female,0.4,0,1,127567,17.96,,C
-118,0,3,"Sanchez, Mr. Joseph",male,,1,0,A/5 385879,17.76,,S
-119,1,3,"Hernandez, Miss. Patricia",female,14.8,1,0,STON/O 77650,28.9,,C
-120,1,1,"Garcia, Miss. Jennifer",female,12.2,1,1,CA 112918,162.44,E45,S
-121,1,3,"Garcia, Mr. Thomas",male,40.5,1,0,31597,24.48,,S
-122,0,3,"Lee, Mr. Michael",male,13.6,0,0,CA 346544,20.03,,S
-123,1,3,"Williams, Miss. Mary",female,18.1,0,1,CA 394932,15.42,,S
-124,0,3,"Brown, Mr. David",male,39.9,0,0,A/5 332635,20.45,,Q
-125,0,3,"White, Mr. David",male,,0,6,A/5 271493,21.25,,S
-126,0,2,"Johnson, Mr. James",male,19.2,0,1,A/5 159814,10.5,,C
-127,0,3,"Gonzalez, Mr. James",male,23.9,0,0,PC 212558,0.0,,Q
-128,0,1,"Gonzalez, Mr. David",male,29.1,0,2,STON/O 114363,51.69,A27,S
-129,1,3,"Lewis, Miss. Sarah",female,21.8,0,0,397616,20.24,,S
-130,0,3,"Smith, Mr. David",male,15.1,0,0,CA 390278,22.4,,S
-131,0,3,"Davis, Mr. James",male,16.5,0,0,209329,21.75,F7,S
-132,0,1,"Wilson, Mr. Joseph",male,45.4,2,1,PC 380029,101.73,D77,S
-133,0,3,"Moore, Mr. David",male,36.5,1,0,CA 329855,0.0,,S
-134,0,3,"Thompson, Mr. Michael",male,32.9,0,0,388359,12.93,,S
-135,0,3,"Sanchez, Mr. Robert",male,36.3,0,0,CA 241932,5.28,,C
-136,0,3,"Brown, Mrs. Karen",female,11.8,0,2,STON/O 344466,14.05,,S
-137,0,1,"Robinson, Mr. Robert",male,35.6,2,1,A/5 351069,116.3,A108,S
-138,0,3,"Robinson, Mr. James",male,61.5,0,1,STON/O 29052,22.65,,Q
-139,0,3,"Smith, Mr. William",male,29.5,0,4,CA 248209,24.84,,Q
-140,0,3,"Brown, Miss. Barbara",female,28.6,0,0,CA 164677,0.0,,C
-141,0,3,"Williams, Mr. Richard",male,20.7,0,0,CA 140048,22.45,,S
-142,0,3,"Rodriguez, Mr. David",male,30.2,0,0,CA 93737,4.79,,S
-143,0,1,"Martinez, Mr. David",male,38.3,0,0,STON/O 248539,83.32,E70,C
-144,0,3,"Perez, Mr. Thomas",male,12.0,0,0,CA 50948,17.41,,C
-145,1,3,"Ramirez, Miss. Sarah",female,26.5,1,0,243561,17.17,,S
-146,0,3,"White, Mr. James",male,16.4,1,0,48288,21.54,,Q
-147,0,1,"Johnson, Mr. William",male,33.1,1,1,A/5 206325,123.34,,C
-148,1,3,"Moore, Mr. Robert",male,29.1,0,0,216075,0.0,,S
-149,0,2,"Moore, Mr. Richard",male,25.9,1,0,CA 91328,16.07,,S
-150,0,2,"Lewis, Mr. James",male,59.9,0,0,A/5 323411,10.5,,S
-151,0,3,"Harris, Mr. James",male,,8,0,177197,0.0,,C
-152,1,1,"Perez, Mr. Joseph",male,28.3,3,1,STON/O 338200,97.58,E73,S
-153,0,3,"Taylor, Mr. David",male,20.5,0,0,STON/O 128145,17.74,,S
-154,0,3,"Wilson, Mr. Joseph",male,22.1,0,0,A/5 204551,18.05,,C
-155,0,2,"Martin, Mr. James",male,38.0,1,0,A/5 119518,39.41,,S
-156,0,1,"White, Mr. John",male,30.5,1,0,A/5 135478,26.0,C58,S
-157,0,2,"Lewis, Mr. Charles",male,36.5,1,0,STON/O 204356,10.5,,S
-158,1,3,"Moore, Miss. Karen",female,36.4,0,1,A/5 298695,20.19,,S
-159,0,3,"Lee, Mr. Charles",male,28.4,0,0,STON/O 294235,5.26,,Q
-160,0,3,"Clark, Mrs. Mary",female,34.9,1,0,249080,8.14,,S
-161,1,3,"Thomas, Mr. James",male,,0,0,388636,9.76,G6,S
-162,1,1,"Taylor, Mrs. Elizabeth",female,65.1,0,0,A/5 250647,26.0,A93,Q
-163,1,1,"Gonzalez, Mr. Joseph",male,14.0,0,0,PC 272069,116.55,A77,Q
-164,0,3,"Jackson, Mr. Charles",male,14.2,2,0,CA 294704,11.45,,S
-165,0,3,"Thompson, Mr. Richard",male,28.4,0,0,214030,8.63,,C
-166,1,3,"White, Miss. Barbara",female,15.2,1,0,322270,1.24,G15,S
-167,0,3,"Perez, Mr. Thomas",male,43.2,0,0,STON/O 383874,19.96,,C
-168,1,2,"Williams, Mr. James",male,34.3,0,1,PC 79471,31.47,,S
-169,0,1,"Martin, Mr. Thomas",male,36.9,1,0,A/5 213318,95.81,B83,S
-170,1,1,"Rodriguez, Miss. Jessica",female,,0,0,PC 199333,26.0,B102,S
-171,1,1,"Martinez, Mrs. Mary",female,12.6,0,0,81368,34.6,E98,S
-172,0,3,"Martinez, Mr. Charles",male,32.0,0,1,CA 69710,5.77,,S
-173,1,1,"Smith, Mr. Charles",male,35.5,1,0,A/5 362834,153.32,C40,S
-174,0,2,"Anderson, Mr. Thomas",male,17.2,2,0,29275,28.93,,S
-175,1,3,"Williams, Mr. John",male,23.0,0,0,A/5 183852,6.55,,S
-176,1,2,"Taylor, Mr. Joseph",male,17.1,0,1,371987,14.66,,S
-177,0,1,"Williams, Mr. John",male,28.2,0,1,263192,47.37,A66,S
-178,1,1,"Thompson, Miss. Patricia",female,47.7,2,0,101463,129.63,C81,S
-179,0,3,"Garcia, Mr. Richard",male,27.6,0,0,PC 379484,0.0,,S
-180,0,3,"Sanchez, Mr. Joseph",male,,0,0,CA 361640,20.77,,S
-181,1,3,"Ramirez, Mrs. Jessica",female,17.6,1,0,319418,17.76,,S
-182,0,3,"Wilson, Mr. Thomas",male,,0,0,373558,16.05,,Q
-183,1,1,"Garcia, Mrs. Barbara",female,51.0,0,0,A/5 304430,26.0,D62,S
-184,0,3,"Williams, Mr. Thomas",male,,1,0,CA 127882,8.29,,C
-185,0,3,"Brown, Mrs. Elizabeth",female,27.9,0,1,PC 386952,7.7,,C
-186,0,2,"Johnson, Mr. Charles",male,33.0,1,0,PC 134227,25.5,,C
-187,0,2,"Sanchez, Mr. Michael",male,50.3,1,0,157369,14.62,,S
-188,0,3,"Lewis, Mr. John",male,,1,0,PC 155397,10.48,,S
-189,0,2,"Clark, Mr. Michael",male,23.0,0,0,A/5 206698,10.5,,S
-190,0,1,"Rodriguez, Mr. David",male,12.6,1,1,PC 393218,88.06,,S
-191,0,3,"Gonzalez, Mr. Michael",male,36.6,0,0,313003,4.23,,C
-192,0,3,"Johnson, Mr. John",male,30.9,2,0,A/5 10354,12.21,,S
-193,0,3,"Martinez, Mr. Robert",male,33.8,0,0,STON/O 37151,10.81,,S
-194,1,1,"Thompson, Mr. John",male,,0,0,STON/O 282338,81.77,A120,S
-195,1,1,"White, Mr. John",male,,0,0,A/5 79806,79.16,B18,S
-196,0,3,"White, Mr. Michael",male,37.5,1,1,PC 62672,21.15,,S
-197,0,2,"Sanchez, Mr. Robert",male,23.7,0,0,CA 372008,13.45,F20,S
-198,1,1,"Lee, Mr. James",male,32.3,0,0,47230,55.62,A56,Q
-199,1,3,"Lopez, Mr. Joseph",male,32.3,1,0,PC 17231,0.0,,S
-200,0,3,"Lee, Mr. Joseph",male,18.0,0,0,STON/O 155473,17.82,,S
-201,1,3,"Hernandez, Miss. Susan",female,18.7,0,0,STON/O 40359,3.15,,Q
-202,0,3,"Perez, Miss. Jennifer",female,27.4,3,0,CA 97536,8.46,,C
-203,0,3,"Lewis, Miss. Mary",female,19.7,4,0,A/5 248654,12.55,,S
-204,1,1,"Harris, Mrs. Patricia",female,45.7,0,1,PC 138215,127.67,C59,Q
-205,1,3,"Sanchez, Miss. Susan",female,39.6,1,0,PC 273214,9.61,,S
-206,0,3,"Gonzalez, Mrs. Patricia",female,31.4,0,0,CA 115209,5.92,,C
-207,0,2,"Thomas, Mr. Michael",male,7.5,0,2,PC 132157,14.43,,S
-208,1,1,"Harris, Mrs. Susan",female,42.4,0,0,PC 84644,113.96,A15,Q
-209,0,3,"Lopez, Mr. Charles",male,34.7,0,1,PC 320323,15.65,,S
-210,1,1,"Hernandez, Mrs. Susan",female,25.4,0,0,67133,113.1,B67,S
-211,0,3,"Miller, Mr. Charles",male,29.1,0,0,31144,18.13,,C
-212,1,3,"Gonzalez, Mr. Joseph",male,,0,1,STON/O 26295,30.48,,S
-213,0,1,"Brown, Mr. James",male,,1,0,STON/O 220020,60.81,A84,S
-214,0,1,"Miller, Mr. Charles",male,50.8,1,0,A/5 36548,126.46,E65,C
-215,0,1,"Garcia, Mr. David",male,33.8,1,0,333473,114.02,C73,S
-216,1,1,"Jones, Miss. Susan",female,11.6,1,1,A/5 384011,74.98,E110,S
-217,0,3,"Garcia, Mr. James",male,35.0,1,0,A/5 287574,32.38,,S
-218,1,1,"Davis, Miss. Elizabeth",female,27.9,3,0,A/5 196019,26.0,,Q
-219,1,1,"White, Mrs. Barbara",female,,1,2,84502,60.27,,C
-220,0,2,"Williams, Mr. James",male,26.5,0,0,PC 183924,27.6,F12,Q
-221,1,2,"Jackson, Mrs. Jennifer",female,25.4,1,2,CA 379380,31.85,E21,S
-222,0,3,"Thomas, Mr. David",male,,4,0,197079,10.38,,S
-223,0,2,"Jones, Mr. Robert",male,59.8,0,5,26977,11.35,E40,S
-224,1,3,"White, Miss. Patricia",female,43.0,0,0,CA 244162,29.89,F8,S
-225,0,3,"Johnson, Mr. Richard",male,22.8,0,1,CA 296273,16.23,,C
-226,0,3,"Davis, Mr. Robert",male,30.7,0,0,PC 48902,11.36,,C
-227,1,1,"Williams, Mr. David",male,18.4,0,2,STON/O 328409,54.02,,S
-228,1,1,"Thompson, Mrs. Sarah",female,28.7,0,0,298181,116.48,,S
-229,1,2,"Perez, Miss. Karen",female,,0,0,PC 258287,26.33,,S
-230,0,1,"Garcia, Mr. David",male,20.4,0,0,CA 240550,56.14,A29,C
-231,1,1,"Moore, Mrs. Susan",female,31.7,0,1,229483,143.66,,S
-232,1,2,"Ramirez, Mr. James",male,25.5,1,1,87305,35.29,D14,C
-233,0,2,"Wilson, Mr. Michael",male,44.7,0,1,CA 177640,43.12,E36,S
-234,0,2,"Ramirez, Mr. James",male,14.4,0,0,A/5 68992,14.76,,C
-235,0,3,"Brown, Mr. William",male,33.5,1,1,CA 210825,7.0,,S
-236,0,3,"Gonzalez, Mr. James",male,15.7,1,0,PC 259151,30.47,G10,S
-237,0,3,"Ramirez, Miss. Linda",female,16.5,0,1,CA 392100,2.37,,S
-238,1,3,"Ramirez, Mr. David",male,39.1,0,0,CA 382018,8.74,,C
-239,0,1,"Clark, Mr. James",male,29.4,0,2,STON/O 153643,53.85,A97,S
-240,1,3,"Ramirez, Miss. Jessica",female,40.4,0,2,PC 159458,16.43,,C
-241,1,1,"Miller, Mrs. Elizabeth",female,30.4,1,2,PC 258563,133.16,A38,S
-242,1,2,"Lee, Mr. William",male,19.8,0,0,CA 124404,10.5,,S
-243,0,3,"Clark, Mr. David",male,33.8,0,0,PC 262569,38.33,,C
-244,0,3,"Martinez, Mr. Michael",male,,1,2,221863,24.09,,S
-245,0,3,"Rodriguez, Mr. Richard",male,28.3,8,1,CA 390921,1.74,,S
-246,0,3,"Lopez, Mr. Joseph",male,38.9,0,0,A/5 77079,25.15,,C
-247,0,3,"Lewis, Mr. David",male,31.3,1,0,CA 204868,19.9,,S
-248,0,3,"Jackson, Mr. Thomas",male,54.3,0,1,A/5 287787,21.77,,S
-249,1,1,"Wilson, Mrs. Karen",female,45.8,0,0,CA 340842,146.5,,S
-250,1,3,"Harris, Miss. Jennifer",female,,1,1,STON/O 332164,4.88,,S
-251,1,3,"Smith, Mr. David",male,35.3,0,0,PC 338564,12.94,,S
-252,1,3,"Williams, Miss. Mary",female,20.4,1,0,CA 237365,36.14,,C
-253,0,1,"Robinson, Mr. Richard",male,,0,4,STON/O 394867,26.0,E31,S
-254,0,3,"Lee, Mr. William",male,17.2,0,0,PC 35289,5.16,,S
-255,0,3,"Jones, Mr. Michael",male,22.2,0,0,CA 336525,8.04,,S
-256,0,1,"Brown, Mr. William",male,,0,0,STON/O 147884,136.81,D47,S
-257,0,3,"Thomas, Mr. David",male,0.4,0,0,PC 311021,11.11,,S
-258,1,1,"Davis, Mrs. Jessica",female,23.2,0,0,STON/O 30680,106.75,D104,S
-259,1,3,"Jones, Miss. Jennifer",female,19.9,3,0,PC 205361,15.87,,Q
-260,0,2,"Sanchez, Mr. Richard",male,22.1,1,0,PC 93569,41.6,,S
-261,0,3,"Martin, Mr. James",male,47.1,1,0,STON/O 263272,17.47,,S
-262,0,2,"Perez, Mr. Joseph",male,26.6,0,0,CA 282157,10.5,F47,S
-263,0,3,"Clark, Mr. Joseph",male,26.8,0,0,STON/O 275063,23.83,,S
-264,1,2,"Johnson, Mr. Joseph",male,9.0,0,0,STON/O 51329,10.5,,C
-265,0,1,"Lee, Mr. James",male,,0,0,PC 57655,102.38,,Q
-266,0,3,"Lee, Mr. Charles",male,26.9,0,0,334931,15.88,,S
-267,0,3,"Perez, Miss. Linda",female,14.1,0,0,PC 34000,1.58,,S
-268,1,3,"Rodriguez, Mr. Thomas",male,,0,1,STON/O 249623,16.24,,C
-269,0,3,"Brown, Mr. Charles",male,22.2,0,0,A/5 12274,10.81,,C
-270,0,3,"Garcia, Mr. Thomas",male,,1,0,327802,13.06,,S
-271,0,3,"Harris, Mr. Michael",male,63.3,0,0,A/5 325896,8.18,,C
-272,0,3,"Thompson, Mr. Joseph",male,35.2,0,0,STON/O 382452,25.6,,Q
-273,1,3,"Brown, Miss. Barbara",female,48.8,0,2,159908,8.61,,S
-274,0,1,"Johnson, Mr. James",male,29.7,0,0,PC 372070,60.4,,S
-275,0,2,"Martin, Mr. Joseph",male,28.9,0,1,CA 373298,10.5,,Q
-276,0,3,"Hernandez, Mr. Joseph",male,,1,0,A/5 128252,25.54,,C
-277,0,3,"Miller, Mr. William",male,19.0,5,0,STON/O 395393,4.87,,S
-278,1,3,"Hernandez, Mrs. Jessica",female,,0,0,PC 337872,12.84,,S
-279,0,3,"Sanchez, Mr. David",male,44.9,1,0,291561,10.69,,S
-280,0,3,"Martinez, Mrs. Linda",female,13.2,1,0,PC 360716,15.42,,S
-281,1,3,"Johnson, Miss. Barbara",female,37.3,1,0,206586,18.13,,S
-282,0,2,"Hernandez, Mr. Joseph",male,,0,3,289553,25.01,,C
-283,1,2,"Moore, Mrs. Susan",female,29.9,1,0,A/5 385845,18.08,E36,S
-284,0,3,"Anderson, Mr. Richard",male,34.5,0,0,13092,5.72,,S
-285,0,1,"Brown, Mr. William",male,15.7,0,0,A/5 209970,37.6,E38,S
-286,0,3,"Lee, Mr. Robert",male,41.4,1,2,CA 15845,2.79,,S
-287,0,3,"Martinez, Mr. Michael",male,24.2,1,0,A/5 348654,16.57,,S
-288,0,1,"Jackson, Mr. James",male,23.9,2,5,A/5 347995,52.55,A35,C
-289,1,2,"Lee, Miss. Linda",female,26.4,1,0,A/5 182147,12.97,,S
-290,0,2,"Smith, Mr. David",male,22.3,0,0,A/5 155059,24.06,,C
-291,1,2,"Moore, Miss. Patricia",female,23.8,1,1,STON/O 292390,27.05,,C
-292,0,3,"Clark, Mr. Thomas",male,49.7,1,0,PC 299194,12.33,,S
-293,0,2,"Jackson, Mr. William",male,,0,0,CA 273280,45.97,D40,S
-294,1,1,"Jackson, Mrs. Karen",female,28.4,0,0,A/5 131503,38.3,C39,S
-295,0,3,"Thomas, Mr. Charles",male,47.9,0,2,CA 398974,16.83,,S
-296,1,3,"Lee, Mr. John",male,9.5,0,0,CA 265255,27.36,,C
-297,0,3,"Davis, Mr. John",male,28.3,0,0,PC 356611,18.64,,C
-298,0,3,"Miller, Mr. Thomas",male,,1,0,PC 77048,8.82,,S
-299,1,1,"Garcia, Mrs. Sarah",female,26.3,0,0,CA 54956,95.48,D31,S
-300,0,1,"Harris, Mr. Robert",male,47.1,0,0,CA 247748,71.69,B23,S
-301,0,3,"Clark, Mr. Robert",male,26.9,0,2,30466,21.57,,S
-302,0,3,"Smith, Mr. Richard",male,18.6,0,0,234896,15.68,,S
-303,0,3,"Thompson, Mr. Thomas",male,,0,0,STON/O 53944,29.67,,C
-304,1,1,"Sanchez, Mr. James",male,30.9,0,0,CA 224352,87.34,B64,S
-305,0,3,"Lopez, Mr. Thomas",male,20.5,0,1,A/5 103700,0.0,,S
-306,1,2,"Thompson, Mrs. Susan",female,18.1,0,0,STON/O 62574,10.5,,S
-307,0,3,"Thompson, Mr. James",male,,4,0,PC 86193,1.6,,S
-308,0,3,"Robinson, Mr. Richard",male,32.8,0,0,40127,29.31,,S
-309,0,3,"Martinez, Mr. Michael",male,,0,0,STON/O 332536,8.02,,S
-310,0,1,"Rodriguez, Miss. Susan",female,16.2,1,0,PC 298144,59.23,E84,S
-311,0,2,"Miller, Mr. Charles",male,20.7,0,0,PC 273805,16.37,,Q
-312,0,3,"Clark, Mr. Thomas",male,17.9,0,0,CA 250568,16.68,,C
-313,0,3,"Gonzalez, Mrs. Linda",female,16.7,0,0,CA 140158,34.16,,S
-314,0,2,"Garcia, Mr. Charles",male,33.0,0,0,STON/O 271619,35.97,,S
-315,1,2,"Clark, Mrs. Linda",female,30.9,0,2,A/5 331822,14.64,F3,C
-316,0,2,"Lewis, Mr. Thomas",male,0.4,2,0,STON/O 312338,22.6,F28,S
-317,0,3,"Perez, Mr. Robert",male,41.1,0,0,STON/O 208929,21.06,,S
-318,0,2,"Davis, Mr. William",male,20.3,0,0,CA 201406,13.13,,S
-319,0,1,"Davis, Mr. John",male,35.2,1,0,STON/O 257981,36.09,,S
-320,0,3,"Taylor, Mr. Joseph",male,32.1,0,0,A/5 61891,6.18,,S
-321,0,3,"Anderson, Mr. David",male,19.1,1,0,A/5 73563,22.44,,S
-322,0,3,"Moore, Mr. Robert",male,27.2,0,1,A/5 51108,21.39,,S
-323,1,1,"Sanchez, Miss. Barbara",female,6.3,0,0,CA 176135,133.21,C87,S
-324,0,2,"Lopez, Mr. Thomas",male,22.2,1,0,STON/O 357090,22.83,,C
-325,0,1,"Brown, Mr. John",male,25.4,1,0,PC 64488,86.33,B20,S
-326,1,2,"Martinez, Mrs. Jessica",female,,1,0,CA 180499,29.46,,Q
-327,0,1,"Moore, Mr. Robert",male,18.7,0,0,238053,27.58,C71,S
-328,0,2,"Rodriguez, Mr. Robert",male,27.0,0,1,STON/O 190294,17.2,,S
-329,0,2,"Sanchez, Mr. William",male,45.4,1,0,STON/O 225868,30.1,,S
-330,1,3,"Williams, Mrs. Susan",female,20.3,1,0,CA 159252,6.99,,S
-331,1,1,"Anderson, Miss. Karen",female,16.8,0,0,STON/O 36021,92.41,,S
-332,0,2,"Williams, Miss. Jennifer",female,29.2,0,1,A/5 204719,10.5,,C
-333,1,1,"Williams, Mr. Joseph",male,34.9,0,1,A/5 16614,133.37,D41,C
-334,0,3,"Taylor, Mr. Michael",male,45.1,1,0,CA 93158,11.78,,S
-335,1,3,"Lewis, Mrs. Mary",female,26.9,0,0,CA 17899,17.19,,C
-336,1,1,"Thomas, Mr. Thomas",male,,1,0,A/5 57920,112.02,C107,S
-337,0,3,"Sanchez, Mr. John",male,,0,4,CA 240015,13.4,,C
-338,0,1,"Moore, Mr. William",male,27.0,0,0,192276,64.02,,S
-339,1,1,"Anderson, Mr. William",male,42.8,0,0,208727,75.61,C109,S
-340,1,1,"Clark, Mr. Richard",male,,1,1,STON/O 331409,26.0,D92,S
-341,1,3,"Jones, Mrs. Jennifer",female,23.8,0,1,A/5 285681,13.98,,S
-342,0,1,"Smith, Mr. Michael",male,51.8,0,0,CA 302563,51.24,D115,S
-343,0,3,"Johnson, Mrs. Patricia",female,,0,0,PC 390198,14.66,,S
-344,0,3,"Moore, Mr. Richard",male,42.4,1,0,A/5 378338,4.14,,S
-345,1,2,"Martin, Mrs. Jessica",female,6.5,0,6,CA 226186,21.73,,S
-346,0,1,"Robinson, Mr. William",male,16.0,0,2,PC 390797,116.06,B48,S
-347,1,1,"Harris, Mrs. Elizabeth",female,32.0,0,0,PC 29784,61.51,E41,S
-348,1,1,"Robinson, Mr. Michael",male,31.6,1,1,STON/O 265997,112.12,A86,S
-349,0,3,"Harris, Mr. James",male,12.0,0,1,A/5 228377,17.73,,C
-350,0,3,"Lee, Mr. Richard",male,,0,0,88423,11.66,,S
-351,0,3,"Anderson, Mr. Thomas",male,41.4,1,0,CA 53277,18.73,,C
-352,0,2,"Wilson, Mr. Robert",male,21.1,0,0,332959,21.55,,S
-353,0,2,"Perez, Mr. Thomas",male,,0,0,CA 109871,13.67,E11,Q
-354,1,3,"Jones, Mr. Charles",male,,1,0,CA 91784,24.51,,C
-355,1,1,"Robinson, Mr. Robert",male,30.6,1,0,A/5 257039,78.08,B104,S
-356,0,3,"Thomas, Mrs. Karen",female,,1,0,357879,6.78,,S
-357,0,2,"Smith, Mr. John",male,28.0,0,1,CA 66566,44.55,,S
-358,1,3,"Hernandez, Mrs. Jessica",female,32.8,0,0,A/5 303961,15.28,,S
-359,1,2,"Lopez, Miss. Barbara",female,28.5,8,3,CA 42510,10.5,,C
-360,1,3,"Jones, Mrs. Barbara",female,10.7,0,0,337955,9.97,,S
-361,0,3,"Jones, Mr. Michael",male,17.2,0,0,STON/O 82409,8.5,,S
-362,0,3,"Robinson, Mrs. Karen",female,48.6,0,2,PC 106539,5.97,,C
-363,0,2,"Anderson, Mr. William",male,,0,0,PC 330854,43.1,,S
-364,1,3,"Smith, Miss. Barbara",female,46.4,0,0,STON/O 213140,26.6,,S
-365,1,1,"Smith, Mr. William",male,33.0,0,0,STON/O 240311,142.89,,S
-366,1,3,"Gonzalez, Mrs. Mary",female,27.3,2,0,285372,4.75,,S
-367,1,1,"Lewis, Mr. James",male,30.1,5,0,A/5 280599,133.78,,Q
-368,0,2,"Harris, Mr. William",male,13.9,0,0,STON/O 253048,28.34,,S
-369,0,1,"Lewis, Mr. Joseph",male,,0,0,STON/O 247859,30.83,D21,S
-370,0,3,"Thompson, Mr. John",male,,1,0,PC 284631,5.96,,C
-371,1,3,"Moore, Miss. Susan",female,,0,1,STON/O 94999,17.44,,S
-372,1,3,"Lee, Mr. Robert",male,,0,0,142703,9.45,G16,S
-373,1,3,"Jackson, Miss. Jessica",female,28.5,1,0,118861,12.99,F2,S
-374,0,3,"Clark, Mr. Thomas",male,33.3,0,0,CA 330387,12.23,,S
-375,0,3,"White, Mr. Thomas",male,51.4,0,2,PC 234040,17.04,,S
-376,1,1,"Hernandez, Mr. Joseph",male,31.9,0,0,55964,110.63,E110,Q
-377,1,3,"Taylor, Mrs. Karen",female,41.2,0,0,A/5 104323,22.02,,S
-378,1,1,"Anderson, Mrs. Patricia",female,19.6,0,0,STON/O 15923,56.66,C42,C
-379,1,3,"Smith, Mrs. Patricia",female,26.8,0,0,CA 187176,1.31,,S
-380,1,1,"Jones, Mrs. Jessica",female,18.1,0,0,166942,144.35,C81,S
-381,0,3,"Lewis, Mr. David",male,,0,1,CA 206734,1.48,,S
-382,1,3,"Thompson, Mr. David",male,11.9,0,0,STON/O 204816,0.0,,S
-383,0,3,"Robinson, Mr. John",male,39.2,0,0,90781,21.09,,S
-384,0,1,"Clark, Mr. Joseph",male,57.1,0,0,A/5 213207,73.1,A97,C
-385,0,2,"Brown, Mr. Joseph",male,14.3,1,0,CA 344941,28.82,E35,S
-386,1,1,"Rodriguez, Miss. Patricia",female,22.5,0,0,CA 298025,74.88,C83,S
-387,0,3,"Anderson, Miss. Mary",female,36.2,0,0,PC 55151,8.54,,S
-388,0,3,"Martinez, Mr. David",male,33.3,1,0,51180,28.5,,S
-389,0,3,"Anderson, Mr. William",male,26.1,1,0,STON/O 127332,25.45,,S
-390,0,3,"Ramirez, Miss. Barbara",female,,0,0,A/5 99549,28.63,,S
-391,0,3,"Thompson, Mr. John",male,16.1,0,0,A/5 135082,0.72,,S
-392,1,2,"Clark, Miss. Karen",female,18.8,1,0,PC 397641,16.1,,S
-393,1,3,"Moore, Mr. John",male,44.2,0,0,208658,33.71,,S
-394,1,1,"Jackson, Mrs. Mary",female,19.4,0,0,STON/O 367311,93.77,,S
-395,1,3,"Robinson, Mr. Richard",male,63.8,0,0,221915,0.0,,C
-396,0,3,"Smith, Mr. Joseph",male,13.3,1,0,216710,27.44,,S
-397,1,2,"Garcia, Miss. Jessica",female,36.5,0,0,STON/O 80400,11.15,F2,S
-398,0,3,"Jones, Mr. John",male,,1,1,233191,6.52,,C
-399,0,1,"Smith, Mr. Thomas",male,19.7,1,0,CA 225397,131.04,A82,S
-400,0,3,"Williams, Mr. Robert",male,22.1,0,1,CA 253760,2.71,,S
-401,0,3,"Perez, Mr. Joseph",male,28.0,0,0,CA 290511,15.41,,S
-402,0,2,"Sanchez, Mr. William",male,15.3,0,2,CA 391142,22.63,,S
-403,1,3,"White, Miss. Karen",female,19.8,0,0,CA 142147,18.52,,S
-404,0,1,"Jones, Mr. Charles",male,37.5,0,1,STON/O 264236,104.73,A28,S
-405,1,3,"Wilson, Mr. Richard",male,44.1,0,0,STON/O 312911,12.79,,C
-406,0,1,"Martinez, Mr. Charles",male,17.8,1,0,A/5 368356,71.61,D11,S
-407,1,2,"Taylor, Miss. Mary",female,15.5,0,1,351870,27.42,,S
-408,0,2,"White, Mr. Michael",male,20.6,0,0,CA 365319,17.83,,S
-409,1,1,"Brown, Miss. Jessica",female,22.1,0,0,58203,134.42,,S
-410,1,1,"Williams, Mr. Thomas",male,,0,2,106871,102.89,,S
-411,0,3,"Lee, Mr. Charles",male,27.4,1,1,CA 144918,22.97,,S
-412,1,2,"Johnson, Mrs. Elizabeth",female,15.6,2,0,STON/O 348419,25.69,,S
-413,0,1,"Robinson, Mr. Charles",male,33.7,0,0,A/5 19838,93.51,,S
-414,0,3,"Rodriguez, Mr. Robert",male,43.7,0,2,A/5 260682,6.96,,C
-415,0,3,"Smith, Mr. Richard",male,35.9,0,2,CA 184818,4.2,,S
-416,0,3,"Moore, Miss. Barbara",female,31.6,0,0,A/5 356414,0.67,,S
-417,0,3,"Williams, Mr. Charles",male,35.1,1,0,A/5 213826,18.14,,S
-418,0,3,"Anderson, Mr. James",male,,0,1,PC 222602,25.63,,S
-419,1,3,"Jackson, Mrs. Linda",female,,0,0,A/5 334205,24.64,F1,S
-420,0,2,"Anderson, Mr. Thomas",male,,0,1,PC 69863,10.5,,C
-421,0,3,"Perez, Mr. Richard",male,30.1,4,0,STON/O 178605,21.86,,S
-422,1,1,"Wilson, Mrs. Jennifer",female,9.9,0,2,PC 79924,146.85,B12,C
-423,1,1,"Thompson, Mr. Thomas",male,44.5,0,1,A/5 372995,99.63,D62,S
-424,0,3,"Thompson, Mr. Charles",male,34.9,0,1,CA 192375,3.57,,Q
-425,0,3,"Moore, Mr. Joseph",male,37.8,1,0,CA 37823,19.16,,Q
-426,0,1,"Johnson, Mr. James",male,51.5,0,0,CA 333390,107.0,A78,S
-427,0,3,"Lewis, Mrs. Linda",female,9.1,0,0,CA 130619,15.05,,C
-428,0,2,"Thomas, Miss. Karen",female,18.3,0,2,A/5 103355,15.66,,S
-429,1,1,"Thompson, Miss. Karen",female,,1,0,STON/O 190132,98.19,C87,S
-430,0,3,"Jackson, Mr. Joseph",male,51.6,0,6,258244,22.78,,S
-431,0,3,"Hernandez, Miss. Susan",female,23.5,0,0,PC 31002,10.81,,C
-432,0,2,"Sanchez, Mr. John",male,30.7,0,0,STON/O 79579,35.92,,S
-433,0,1,"Garcia, Mr. Charles",male,29.7,0,1,A/5 106964,75.21,,S
-434,0,3,"Williams, Mr. Richard",male,28.0,0,0,294392,15.61,,S
-435,0,3,"Robinson, Miss. Mary",female,26.9,0,0,PC 201664,15.81,,S
-436,0,3,"Jones, Mr. David",male,40.9,2,0,STON/O 128194,20.32,,C
-437,0,2,"Lopez, Miss. Barbara",female,36.7,0,1,CA 246966,10.5,,C
-438,0,3,"Williams, Mr. Michael",male,24.6,1,0,PC 67338,14.56,,S
-439,1,1,"Lee, Miss. Mary",female,23.0,0,0,PC 162838,78.62,A112,S
-440,0,3,"Hernandez, Mr. David",male,21.6,0,0,79182,4.05,,S
-441,0,1,"Martinez, Mr. James",male,,0,2,94300,76.31,,C
-442,1,3,"Davis, Miss. Patricia",female,19.4,0,0,STON/O 117560,11.39,,S
-443,0,3,"Martinez, Mrs. Patricia",female,28.4,0,0,A/5 177886,26.88,,S
-444,0,2,"Harris, Mr. Thomas",male,58.3,1,0,A/5 187568,13.34,,S
-445,1,2,"Clark, Mr. Michael",male,10.1,0,0,STON/O 315886,10.5,,S
-446,0,3,"Williams, Mr. Joseph",male,26.0,0,0,39385,20.75,,C
-447,0,2,"Lopez, Mrs. Elizabeth",female,23.0,0,0,A/5 398774,42.23,,C
-448,0,2,"Jones, Mr. Thomas",male,28.6,0,0,185854,48.47,,S
-449,0,3,"Moore, Mr. Charles",male,43.0,1,0,STON/O 210157,11.03,,S
-450,0,3,"Davis, Mr. James",male,44.3,0,0,A/5 75104,2.79,,S
-451,1,2,"Rodriguez, Mrs. Jessica",female,,1,0,238625,10.5,,S
-452,0,3,"Taylor, Miss. Karen",female,23.3,0,0,CA 95620,11.12,,S
-453,0,3,"Martinez, Mrs. Sarah",female,,0,0,PC 323923,13.79,,C
-454,0,2,"Thompson, Mr. David",male,,0,1,PC 81800,10.5,,S
-455,0,2,"Brown, Mr. Michael",male,,0,0,331613,10.5,,S
-456,0,3,"Robinson, Mr. John",male,,0,0,CA 173354,0.0,,S
-457,0,3,"Hernandez, Mr. Robert",male,53.2,0,1,STON/O 370734,16.57,,S
-458,1,1,"Sanchez, Mr. John",male,,1,0,PC 112944,139.42,A70,S
-459,1,1,"Harris, Mr. John",male,44.2,2,0,STON/O 106878,79.44,C84,S
-460,0,3,"Davis, Mr. Joseph",male,26.9,0,0,PC 287263,14.81,,C
-461,1,3,"Miller, Mrs. Sarah",female,38.0,1,0,PC 104816,26.49,,S
-462,1,3,"Anderson, Miss. Patricia",female,0.4,0,0,PC 53121,11.5,,S
-463,0,3,"Moore, Mr. Richard",male,35.4,1,0,PC 259391,21.59,G4,S
-464,1,3,"Gonzalez, Mrs. Susan",female,25.1,1,2,STON/O 43926,9.67,,C
-465,0,1,"Thomas, Mr. William",male,36.2,1,0,A/5 196697,30.34,D75,S
-466,1,1,"Thomas, Mrs. Linda",female,,0,0,PC 271166,92.33,B58,S
-467,0,2,"Harris, Mr. John",male,14.7,0,0,A/5 267032,18.85,,S
-468,0,3,"Harris, Mrs. Mary",female,40.1,1,0,PC 27227,20.3,,S
-469,1,3,"Wilson, Miss. Jennifer",female,31.2,0,0,310002,1.97,,S
-470,1,1,"Jackson, Mrs. Susan",female,41.0,0,0,CA 192911,79.21,,S
-471,0,3,"Wilson, Mr. David",male,25.9,0,0,CA 320657,15.21,,S
-472,1,1,"Moore, Miss. Barbara",female,15.9,0,0,A/5 318275,106.62,C58,S
-473,1,1,"Thompson, Mr. Michael",male,7.6,0,0,CA 238584,82.92,A117,C
-474,1,2,"Jackson, Mrs. Susan",female,49.7,0,0,CA 45268,15.61,,S
-475,1,2,"Clark, Miss. Elizabeth",female,23.9,0,0,247622,11.7,,S
-476,0,3,"Garcia, Mr. Thomas",male,16.8,2,0,332134,0.0,,C
-477,0,3,"Miller, Miss. Barbara",female,29.2,1,0,PC 342360,0.0,,S
-478,1,3,"Martin, Miss. Linda",female,,0,0,CA 253353,0.0,,C
-479,1,2,"Sanchez, Mrs. Elizabeth",female,,1,2,A/5 20437,23.99,D21,S
-480,0,3,"Lopez, Mr. John",male,43.1,0,0,73251,0.0,,C
-481,1,3,"Lewis, Miss. Patricia",female,,1,0,396524,2.08,,S
-482,0,1,"Anderson, Mr. Richard",male,43.5,0,0,CA 376801,117.2,B45,C
-483,0,2,"Clark, Mr. William",male,,4,0,PC 372116,17.28,,S
-484,0,2,"Thompson, Mr. David",male,23.3,0,0,PC 216032,10.5,,Q
-485,0,3,"Martinez, Mr. Michael",male,37.2,0,1,A/5 27763,21.78,,S
-486,0,3,"Robinson, Mr. David",male,46.9,1,0,44795,1.94,,S
-487,1,3,"Smith, Mr. James",male,35.4,0,0,STON/O 339408,22.51,,S
-488,0,2,"Harris, Mr. Robert",male,20.6,0,0,STON/O 146671,10.5,F21,C
-489,1,2,"Lewis, Mrs. Susan",female,34.7,2,0,STON/O 56649,49.42,,S
-490,0,1,"Wilson, Mr. Thomas",male,40.3,3,0,238148,104.44,,Q
-491,0,3,"Miller, Mrs. Linda",female,27.5,0,0,STON/O 324616,28.43,,C
-492,1,1,"Sanchez, Miss. Jennifer",female,31.0,0,0,A/5 54951,127.72,B51,Q
-493,0,1,"Wilson, Mr. Thomas",male,33.4,0,0,CA 327914,91.94,,Q
-494,0,3,"Rodriguez, Mrs. Sarah",female,19.8,4,0,104042,18.92,,S
-495,0,3,"Hernandez, Miss. Sarah",female,15.8,0,3,CA 199054,36.6,,S
-496,0,3,"Rodriguez, Mr. Joseph",male,38.5,8,1,STON/O 301333,8.71,,S
-497,1,1,"Davis, Miss. Jennifer",female,25.9,8,2,PC 241483,42.89,E72,S
-498,0,3,"Lopez, Miss. Patricia",female,40.7,1,0,121356,0.7,,Q
-499,1,3,"Williams, Mr. Michael",male,17.7,0,0,PC 216658,0.0,,Q
-500,1,2,"Anderson, Miss. Jessica",female,28.5,4,0,A/5 180349,19.88,,
-501,0,3,"Ramirez, Mrs. Mary",female,36.1,0,0,PC 219116,0.0,,S
-502,1,2,"Miller, Miss. Jennifer",female,10.2,0,0,A/5 395817,10.5,,S
-503,1,1,"Clark, Mr. David",male,2.7,0,0,A/5 57302,89.52,,C
-504,0,2,"Johnson, Mr. Joseph",male,20.7,1,0,A/5 286445,22.54,,S
-505,0,2,"Thomas, Mr. William",male,,0,2,STON/O 284250,10.5,,Q
-506,0,3,"Anderson, Mr. Thomas",male,37.1,0,0,18529,23.6,,S
-507,1,1,"Martinez, Mr. David",male,42.3,0,0,148975,35.52,,S
-508,0,3,"Perez, Miss. Patricia",female,,0,0,A/5 251257,30.51,,C
-509,0,3,"Martin, Mr. Thomas",male,20.5,0,0,STON/O 80838,1.37,F1,S
-510,1,1,"Jones, Mr. Michael",male,13.6,0,0,A/5 87681,33.8,A24,S
-511,0,3,"Thomas, Mr. James",male,22.2,0,1,PC 185033,10.52,G14,C
-512,0,3,"Martinez, Mr. James",male,12.4,0,0,A/5 131585,14.65,,S
-513,1,2,"Lewis, Mrs. Susan",female,,0,0,A/5 375698,14.05,,S
-514,0,3,"Perez, Mr. David",male,32.7,1,0,A/5 78764,24.31,,S
-515,0,3,"Thomas, Mr. Robert",male,15.7,0,0,A/5 77683,16.03,,C
-516,1,3,"Moore, Mrs. Mary",female,36.4,0,0,STON/O 273967,16.8,,S
-517,1,1,"Hernandez, Mrs. Barbara",female,30.6,0,2,326821,53.75,,S
-518,0,3,"Brown, Mrs. Karen",female,11.9,0,0,65265,15.85,,S
-519,0,3,"Thomas, Mr. John",male,,0,1,PC 115848,17.51,,S
-520,0,2,"Hernandez, Mr. William",male,40.5,1,0,STON/O 89487,26.51,,S
-521,0,1,"Robinson, Mr. Richard",male,44.7,1,2,A/5 86328,69.74,,S
-522,1,1,"Gonzalez, Miss. Jennifer",female,58.3,0,0,165044,105.0,E48,S
-523,0,2,"Lewis, Mr. Joseph",male,37.7,0,1,334108,30.33,,S
-524,0,3,"Miller, Mr. William",male,,0,0,STON/O 282876,20.95,,S
-525,1,3,"Smith, Miss. Sarah",female,29.2,1,0,67903,11.65,,S
-526,0,3,"Anderson, Mr. William",male,4.9,0,0,STON/O 314922,0.0,,S
-527,1,2,"Sanchez, Mrs. Karen",female,18.7,0,0,CA 280769,10.5,,S
-528,1,3,"Johnson, Mrs. Susan",female,17.7,0,0,221158,4.34,,S
-529,0,2,"Robinson, Mr. Charles",male,21.4,0,0,76649,10.5,,S
-530,1,3,"Johnson, Mr. Robert",male,31.1,0,2,224234,20.25,,S
-531,0,2,"Martinez, Mr. Charles",male,,0,1,A/5 35507,27.97,,S
-532,0,1,"Smith, Mr. John",male,33.3,0,0,A/5 187116,89.08,,S
-533,0,3,"Taylor, Mr. Charles",male,26.0,1,0,358390,9.16,,S
-534,1,2,"Perez, Mrs. Jessica",female,43.3,0,1,CA 304148,10.5,,S
-535,1,3,"Harris, Mr. James",male,8.2,0,0,104237,11.56,,S
-536,1,3,"Jackson, Mr. Charles",male,,0,0,33584,0.0,,S
-537,1,3,"Williams, Mr. John",male,31.3,0,0,STON/O 143984,14.2,,S
-538,1,3,"Thompson, Miss. Mary",female,,0,2,CA 206877,8.43,,C
-539,0,1,"Davis, Mr. Charles",male,0.4,0,0,223425,81.39,A62,S
-540,1,1,"Jackson, Mr. John",male,8.2,0,0,PC 343341,60.46,B57,S
-541,0,2,"Robinson, Mr. Joseph",male,44.2,1,0,STON/O 10284,20.68,E18,S
-542,1,2,"Lee, Miss. Linda",female,50.1,0,0,A/5 376178,26.15,D47,S
-543,0,2,"Sanchez, Mr. David",male,47.1,4,0,CA 138937,14.87,,S
-544,1,3,"Robinson, Mrs. Jennifer",female,,0,2,STON/O 226616,0.55,,S
-545,0,3,"Moore, Mr. James",male,22.8,1,0,PC 195070,22.21,,S
-546,0,3,"Brown, Mr. Charles",male,27.5,0,0,PC 157395,7.62,,C
-547,0,3,"Thomas, Miss. Barbara",female,11.2,1,0,PC 112805,26.37,,S
-548,1,1,"White, Mrs. Karen",female,27.9,0,0,PC 76810,80.96,E103,C
-549,0,3,"Thompson, Mr. Joseph",male,46.6,1,1,PC 233930,0.0,,Q
-550,1,3,"Perez, Miss. Sarah",female,5.6,1,1,STON/O 34623,11.96,,S
-551,0,1,"Smith, Mr. Michael",male,43.1,0,0,STON/O 113220,101.77,A13,S
-552,0,3,"Hernandez, Mr. William",male,39.3,0,2,PC 184896,7.03,,S
-553,1,1,"Brown, Mr. John",male,28.5,2,0,PC 76865,150.73,E90,S
-554,1,1,"Ramirez, Miss. Susan",female,38.6,0,1,15560,41.31,E89,S
-555,0,3,"Taylor, Miss. Barbara",female,,0,0,111509,16.5,,S
-556,0,2,"Martin, Mr. Charles",male,,0,0,STON/O 173403,10.5,,S
-557,1,3,"Thomas, Mrs. Elizabeth",female,21.8,4,0,STON/O 40050,14.92,,S
-558,0,3,"Miller, Mr. John",male,53.7,0,0,A/5 324448,7.37,,S
-559,1,2,"Lewis, Miss. Mary",female,5.9,0,0,A/5 337113,23.75,,C
-560,1,2,"Clark, Mr. James",male,44.2,0,0,PC 84659,18.61,,C
-561,1,1,"Garcia, Mrs. Linda",female,38.0,0,0,STON/O 112753,160.36,,S
-562,0,2,"Brown, Mr. David",male,33.1,0,0,CA 356506,27.56,,S
-563,1,3,"Lewis, Mrs. Jennifer",female,,0,0,235202,23.29,,S
-564,1,3,"Moore, Mrs. Elizabeth",female,51.6,1,1,266371,18.87,,S
-565,1,3,"Taylor, Mrs. Susan",female,14.5,0,0,CA 285500,12.99,,S
-566,0,2,"Robinson, Mr. Thomas",male,37.0,0,0,STON/O 170431,45.16,,S
-567,1,3,"Williams, Mrs. Jennifer",female,20.4,0,0,CA 233400,12.83,,S
-568,1,3,"Smith, Miss. Jennifer",female,54.6,0,0,347460,22.49,,S
-569,0,1,"Moore, Mr. Michael",male,25.2,1,1,CA 109951,57.06,B119,C
-570,1,3,"Martinez, Mrs. Elizabeth",female,18.8,0,0,A/5 352932,18.82,,C
-571,0,2,"White, Miss. Linda",female,34.6,1,0,PC 174141,10.5,,S
-572,0,2,"Ramirez, Mr. Joseph",male,,0,1,CA 396822,42.44,,S
-573,0,3,"Harris, Mr. Joseph",male,31.1,0,0,PC 82946,26.24,,S
-574,0,3,"Gonzalez, Mr. Michael",male,56.1,0,0,A/5 66957,2.66,,S
-575,1,3,"Clark, Miss. Karen",female,,0,2,CA 117946,33.84,,S
-576,1,1,"Garcia, Mr. David",male,23.3,0,0,A/5 399620,96.52,B26,C
-577,0,3,"Garcia, Mr. Thomas",male,26.5,1,0,STON/O 13902,19.23,,S
-578,1,3,"Hernandez, Mrs. Karen",female,10.8,0,1,A/5 191813,6.83,,S
-579,0,3,"Garcia, Mr. Richard",male,46.8,0,2,STON/O 376226,5.0,,S
-580,0,1,"Rodriguez, Mr. Joseph",male,47.1,1,0,A/5 225628,53.02,,S
-581,1,1,"Harris, Miss. Barbara",female,,0,0,PC 48375,45.51,C105,S
-582,1,1,"Thompson, Miss. Jennifer",female,14.8,0,0,354469,88.84,C117,S
-583,0,3,"Brown, Mrs. Sarah",female,,0,0,CA 90476,35.61,,S
-584,1,3,"Anderson, Mr. James",male,36.7,1,2,A/5 371940,1.67,,S
-585,0,3,"Robinson, Mr. Michael",male,30.1,0,4,CA 110742,17.53,,S
-586,1,1,"Perez, Mr. Robert",male,44.7,1,0,STON/O 337508,97.19,E60,Q
-587,0,1,"Garcia, Mr. James",male,24.5,0,0,CA 350758,120.43,A18,C
-588,0,3,"Brown, Mr. Joseph",male,44.6,0,0,CA 340759,8.12,,S
-589,0,3,"Lee, Mrs. Barbara",female,31.9,2,0,345854,14.3,,S
-590,1,1,"Harris, Miss. Patricia",female,30.5,0,0,CA 115912,28.53,B92,S
-591,0,3,"White, Mr. David",male,,0,1,PC 283087,16.02,,C
-592,1,3,"Miller, Miss. Sarah",female,16.7,5,1,STON/O 328800,21.21,,S
-593,0,3,"Johnson, Mr. Robert",male,18.4,0,0,117150,13.91,,S
-594,1,2,"Davis, Miss. Elizabeth",female,34.9,0,0,A/5 51951,31.4,,S
-595,0,3,"Jones, Mr. Charles",male,,0,1,CA 322047,11.03,,S
-596,1,2,"Martinez, Miss. Susan",female,19.4,0,2,PC 16728,37.07,,C
-597,0,2,"Gonzalez, Mr. David",male,16.0,0,1,PC 211759,53.81,,S
-598,0,3,"Harris, Mr. David",male,9.9,1,0,A/5 395699,14.58,,S
-599,0,2,"Smith, Mr. Robert",male,10.8,0,0,STON/O 16468,25.61,D42,S
-600,0,3,"Williams, Mr. Joseph",male,35.3,0,0,289551,9.79,,S
-601,0,2,"White, Mr. John",male,,0,1,STON/O 151044,20.38,,S
-602,1,3,"Williams, Miss. Susan",female,0.4,1,0,CA 107727,11.9,,Q
-603,0,3,"Johnson, Mrs. Jennifer",female,,5,1,A/5 338643,7.87,,S
-604,1,1,"Brown, Miss. Elizabeth",female,,0,0,PC 14984,146.02,E111,Q
-605,0,3,"Martin, Mrs. Sarah",female,37.8,2,0,CA 326864,5.77,,
-606,0,3,"Gonzalez, Mr. Thomas",male,,0,0,PC 11617,17.32,,S
-607,0,3,"Martin, Mrs. Patricia",female,22.2,0,0,A/5 279963,0.0,,S
-608,0,3,"Smith, Mr. David",male,50.5,0,0,A/5 219801,10.81,,C
-609,0,3,"Thomas, Mr. John",male,27.4,0,0,385739,19.31,,S
-610,1,2,"Moore, Mr. Charles",male,,0,0,136301,20.91,,S
-611,1,3,"Robinson, Mrs. Barbara",female,37.6,0,0,A/5 361588,17.08,,C
-612,0,3,"Robinson, Mr. Thomas",male,34.6,0,0,A/5 386146,12.96,,C
-613,1,2,"Rodriguez, Miss. Patricia",female,,0,0,STON/O 70873,10.5,,S
-614,1,2,"Martinez, Mr. James",male,34.5,0,1,STON/O 282499,31.66,,S
-615,0,1,"Hernandez, Mr. Robert",male,27.1,0,0,CA 86478,111.01,A86,S
-616,1,3,"Ramirez, Miss. Karen",female,9.4,0,4,CA 90059,14.04,,S
-617,0,3,"Johnson, Mr. Robert",male,28.1,1,2,STON/O 21306,6.09,,S
-618,0,3,"Gonzalez, Mr. John",male,25.6,0,1,A/5 61023,27.2,,C
-619,0,3,"Thompson, Mr. William",male,33.4,1,0,STON/O 119977,17.79,,C
-620,1,1,"Jackson, Mr. John",male,37.0,3,0,STON/O 39533,82.47,D32,Q
-621,0,3,"Wilson, Mrs. Jennifer",female,39.1,0,0,STON/O 352253,15.02,,C
-622,1,3,"Anderson, Miss. Susan",female,25.3,0,0,127930,16.97,G9,S
-623,0,3,"Lee, Mr. Richard",male,37.8,1,1,106935,19.25,,S
-624,0,3,"Taylor, Mr. Charles",male,,1,0,PC 118770,32.37,,S
-625,0,3,"Brown, Mr. James",male,,0,0,144616,9.49,,S
-626,0,3,"Moore, Mr. Robert",male,29.9,0,2,163824,13.56,,S
-627,0,3,"Lopez, Mr. Thomas",male,31.2,1,0,STON/O 84274,17.58,,C
-628,1,3,"Lopez, Miss. Elizabeth",female,38.6,0,2,A/5 249110,16.71,,S
-629,0,3,"Williams, Mr. William",male,26.9,0,0,327165,8.04,,C
-630,0,3,"Martin, Mr. Michael",male,,0,0,223270,25.38,,S
-631,1,3,"Smith, Miss. Patricia",female,37.2,0,0,PC 102133,0.0,,C
-632,0,2,"Martinez, Mr. Joseph",male,25.3,0,0,CA 214243,29.77,,C
-633,0,3,"Jackson, Mr. Robert",male,51.0,1,0,STON/O 84800,2.98,,C
-634,0,3,"Martin, Mrs. Susan",female,,5,1,160376,23.73,,S
-635,0,3,"Martinez, Mr. John",male,20.3,0,0,STON/O 59090,17.92,,S
-636,0,3,"Ramirez, Mr. James",male,15.9,1,0,369201,18.53,,C
-637,0,2,"Robinson, Mr. James",male,23.4,0,0,368653,10.5,,S
-638,0,3,"Taylor, Mr. Michael",male,,0,0,CA 36689,5.83,,S
-639,0,2,"Harris, Mr. John",male,35.6,0,0,PC 396938,12.45,,Q
-640,0,3,"Robinson, Mr. Charles",male,20.2,1,0,PC 332715,6.26,,S
-641,1,2,"Wilson, Miss. Jessica",female,32.4,1,0,A/5 13623,30.4,,S
-642,1,2,"Sanchez, Miss. Elizabeth",female,45.5,1,0,CA 237520,45.47,,S
-643,0,1,"Hernandez, Mr. James",male,,0,0,CA 72281,87.13,E73,C
-644,0,2,"Lewis, Mr. Richard",male,51.9,0,0,PC 21089,10.5,E33,S
-645,0,1,"Wilson, Mr. Thomas",male,19.9,0,1,STON/O 333807,97.36,E33,S
-646,0,3,"Davis, Mr. Richard",male,23.3,1,0,STON/O 108916,0.0,,S
-647,1,1,"Johnson, Mrs. Elizabeth",female,13.6,0,0,A/5 285236,108.84,B38,S
-648,0,3,"Martinez, Mr. John",male,27.4,0,0,PC 105290,21.82,F11,S
-649,0,3,"Garcia, Mrs. Elizabeth",female,27.7,0,0,STON/O 183650,17.43,,C
-650,0,3,"Davis, Mr. William",male,9.4,0,0,PC 31516,26.12,,Q
-651,0,1,"Robinson, Mr. John",male,,0,0,A/5 115905,61.51,D80,S
-652,0,3,"Moore, Mr. David",male,28.1,0,0,A/5 45498,2.7,,C
-653,1,2,"Martinez, Mr. James",male,31.4,0,3,STON/O 398348,26.13,,S
-654,0,2,"Moore, Mr. Richard",male,15.7,0,0,STON/O 309839,24.32,,C
-655,0,3,"Martinez, Mr. Michael",male,49.4,0,0,STON/O 33914,6.29,,Q
-656,0,1,"Johnson, Mr. Michael",male,27.4,0,0,CA 341708,53.79,E43,C
-657,0,3,"Johnson, Mrs. Mary",female,22.0,4,0,PC 291746,3.64,,S
-658,1,3,"Rodriguez, Mr. Thomas",male,7.9,1,0,CA 116912,0.0,,S
-659,0,3,"Lewis, Mr. Charles",male,,0,0,STON/O 109016,5.58,,Q
-660,1,2,"Lewis, Mrs. Jennifer",female,32.5,0,0,A/5 62551,26.78,,S
-661,1,1,"Gonzalez, Miss. Mary",female,,1,2,STON/O 140203,88.08,,S
-662,1,1,"Moore, Mr. David",male,19.5,0,0,242954,97.81,B17,S
-663,0,3,"Johnson, Miss. Patricia",female,,1,0,PC 127604,6.53,G13,S
-664,0,1,"Gonzalez, Mr. John",male,39.0,3,0,PC 332802,82.45,C20,C
-665,1,1,"Martin, Mr. Robert",male,41.0,0,1,CA 64485,132.16,D94,S
-666,0,3,"Sanchez, Mr. James",male,52.0,0,0,A/5 388191,11.45,,Q
-667,1,1,"White, Mr. William",male,,0,0,A/5 194868,66.38,D87,C
-668,0,3,"Davis, Mr. Richard",male,42.1,0,0,291129,17.45,,S
-669,0,3,"Thompson, Mr. John",male,18.2,0,5,PC 200001,0.0,,S
-670,0,3,"Clark, Mr. Robert",male,18.0,0,1,A/5 137138,15.17,,S
-671,1,1,"Thompson, Mr. Richard",male,38.7,1,0,PC 259994,126.33,C28,S
-672,1,3,"Jones, Mr. Robert",male,7.3,0,0,CA 256512,6.66,,S
-673,0,1,"Johnson, Mr. Thomas",male,35.9,0,0,A/5 366465,125.82,C83,S
-674,1,2,"Williams, Miss. Sarah",female,25.1,1,0,PC 124770,10.5,,S
-675,0,3,"Lee, Mr. Richard",male,44.8,0,1,A/5 112094,13.07,,C
-676,1,1,"Brown, Miss. Patricia",female,,1,0,STON/O 344699,102.74,,S
-677,0,3,"Sanchez, Miss. Jessica",female,31.3,0,0,A/5 272257,13.19,,C
-678,1,3,"Brown, Mr. David",male,29.4,1,0,210336,9.45,,C
-679,0,1,"Williams, Mr. John",male,30.7,1,0,STON/O 272993,111.79,E93,S
-680,1,2,"Martinez, Mrs. Barbara",female,49.6,1,0,328178,25.32,D37,S
-681,1,3,"Ramirez, Miss. Elizabeth",female,30.8,0,0,CA 94658,9.83,,S
-682,0,1,"Anderson, Mr. William",male,51.6,0,2,PC 308180,74.95,C119,S
-683,1,3,"Anderson, Mr. David",male,21.7,0,0,A/5 147797,8.09,,Q
-684,1,3,"Sanchez, Mrs. Linda",female,33.2,0,0,PC 126943,17.1,,S
-685,0,3,"Lewis, Mr. Charles",male,,0,0,A/5 237076,16.11,,Q
-686,0,3,"Rodriguez, Mr. Charles",male,,0,0,STON/O 177870,21.23,,Q
-687,1,1,"Sanchez, Mr. Richard",male,31.7,0,0,A/5 151478,110.95,B20,S
-688,1,1,"Anderson, Mr. Richard",male,24.8,1,0,A/5 189316,56.97,,S
-689,0,3,"Moore, Mr. Robert",male,3.2,0,1,323067,21.29,,C
-690,0,1,"Clark, Mr. David",male,,1,2,A/5 175888,164.16,E102,S
-691,0,3,"Anderson, Miss. Karen",female,52.2,4,0,97084,8.54,,S
-692,0,3,"Lopez, Mr. James",male,24.3,0,1,PC 376643,0.0,,S
-693,0,2,"Hernandez, Mr. John",male,30.0,0,0,321894,27.3,,S
-694,0,3,"Robinson, Mr. John",male,41.6,1,0,PC 333097,17.44,,S
-695,0,3,"Sanchez, Mr. James",male,27.2,1,0,A/5 299190,9.24,,S
-696,0,3,"Clark, Mr. Richard",male,,0,0,CA 150304,17.63,,S
-697,0,3,"Davis, Mr. James",male,27.7,0,0,398626,14.41,,S
-698,0,3,"Gonzalez, Mrs. Linda",female,58.3,0,2,A/5 391740,20.24,,C
-699,1,2,"Sanchez, Miss. Jennifer",female,35.0,0,0,93389,10.5,,S
-700,0,2,"Jackson, Mr. Robert",male,,1,2,PC 309784,10.5,E41,S
-701,0,1,"Martinez, Mr. Michael",male,44.1,0,1,A/5 146566,66.79,,S
-702,1,3,"Anderson, Miss. Karen",female,,0,0,PC 269126,7.52,,Q
-703,0,1,"Wilson, Mr. John",male,23.4,0,1,A/5 94464,64.58,A32,S
-704,1,3,"Hernandez, Miss. Barbara",female,22.4,1,2,STON/O 327776,12.08,F17,S
-705,1,3,"Miller, Miss. Mary",female,25.4,0,0,PC 192742,0.0,,S
-706,0,3,"Gonzalez, Mr. Michael",male,37.8,1,2,PC 315999,30.08,,S
-707,0,1,"Wilson, Mr. Charles",male,29.3,0,0,A/5 114711,26.0,C90,C
-708,1,3,"Rodriguez, Mr. Thomas",male,8.5,3,0,A/5 25697,2.4,,C
-709,1,1,"Miller, Miss. Barbara",female,37.9,0,0,A/5 307517,108.45,,C
-710,0,2,"Taylor, Mr. Michael",male,,0,0,PC 310914,30.41,,S
-711,0,1,"Thomas, Mr. James",male,21.2,0,0,STON/O 325322,65.85,C12,S
-712,0,3,"Martinez, Mr. Robert",male,41.0,0,2,30510,12.75,,C
-713,1,2,"Lopez, Miss. Susan",female,31.7,0,0,CA 375144,34.52,,C
-714,0,3,"Davis, Mrs. Mary",female,,8,1,A/5 128668,12.54,,S
-715,0,2,"Smith, Mr. James",male,31.1,3,0,CA 370669,14.92,,C
-716,1,1,"Anderson, Miss. Patricia",female,30.2,4,0,A/5 360347,26.0,E40,S
-717,1,3,"White, Miss. Jessica",female,28.2,0,1,STON/O 374361,17.18,,Q
-718,1,1,"Clark, Miss. Susan",female,,0,0,279445,126.7,D93,S
-719,0,3,"Lopez, Mrs. Susan",female,12.6,0,1,STON/O 45986,12.66,,C
-720,1,1,"White, Mr. John",male,37.4,1,0,PC 259687,61.01,E20,S
-721,0,2,"Hernandez, Mr. James",male,17.6,0,0,A/5 393779,27.69,D39,S
-722,0,3,"Johnson, Mrs. Linda",female,26.0,0,0,CA 135182,17.4,,S
-723,1,2,"White, Miss. Elizabeth",female,,0,0,160983,22.83,,S
-724,0,3,"Martinez, Mr. Michael",male,,1,0,CA 248664,14.51,,S
-725,1,2,"Perez, Miss. Mary",female,31.3,0,0,STON/O 257761,37.75,,Q
-726,1,3,"Jones, Miss. Patricia",female,44.9,0,0,CA 296111,13.12,,S
-727,0,3,"Harris, Mr. Thomas",male,44.7,0,0,PC 87542,31.17,,S
-728,0,2,"Wilson, Mr. David",male,26.3,0,2,A/5 344880,28.08,,S
-729,0,3,"Garcia, Mr. William",male,36.2,0,0,228782,20.41,,S
-730,1,3,"Sanchez, Miss. Jessica",female,26.2,0,0,PC 271581,18.16,,S
-731,1,3,"Thomas, Miss. Elizabeth",female,26.5,0,0,74715,20.86,,S
-732,1,2,"Martinez, Mrs. Sarah",female,33.3,0,0,CA 84786,28.54,,S
-733,0,3,"Sanchez, Mr. Richard",male,29.5,4,0,CA 168346,9.05,,C
-734,0,1,"Rodriguez, Mr. Robert",male,25.1,0,0,CA 307095,124.0,D22,S
-735,0,2,"Thompson, Mr. David",male,23.3,0,0,A/5 251845,35.72,,S
-736,1,3,"Davis, Miss. Karen",female,,0,0,CA 38068,15.59,,S
-737,1,1,"Ramirez, Mr. Joseph",male,33.8,1,0,CA 321605,88.59,C82,S
-738,0,1,"Perez, Mr. Joseph",male,38.0,0,0,A/5 81514,92.96,B48,S
-739,0,3,"Martin, Mr. Michael",male,,0,0,PC 282536,18.59,,C
-740,1,1,"Gonzalez, Mrs. Jessica",female,34.7,1,0,367208,29.73,B91,S
-741,1,3,"Taylor, Miss. Sarah",female,36.8,0,0,268455,8.75,,C
-742,0,3,"Martinez, Miss. Jessica",female,37.4,0,0,243035,32.52,,S
-743,0,2,"Lopez, Mr. Joseph",male,37.2,0,0,214799,13.19,F47,S
-744,0,3,"Sanchez, Mrs. Elizabeth",female,,1,0,A/5 327635,13.14,,S
-745,1,3,"Jones, Mr. David",male,14.6,1,0,PC 394238,7.81,,S
-746,0,3,"Harris, Mr. Michael",male,37.3,0,2,STON/O 391767,0.0,,C
-747,0,1,"Brown, Mr. James",male,49.5,0,1,STON/O 178379,114.12,D58,S
-748,1,3,"Thomas, Mrs. Jessica",female,29.0,0,1,PC 315192,4.01,F7,S
-749,0,1,"Jackson, Mr. Joseph",male,19.1,3,0,270138,135.1,B83,C
-750,0,2,"Ramirez, Mr. Robert",male,12.8,1,0,STON/O 281186,26.9,,S
-751,0,3,"Davis, Mrs. Elizabeth",female,28.3,1,2,PC 290191,10.37,,C
-752,0,3,"Johnson, Mr. Joseph",male,41.0,2,0,PC 26921,20.12,,S
-753,1,3,"Moore, Mrs. Barbara",female,36.6,0,2,378622,9.03,,C
-754,0,1,"White, Mr. Thomas",male,41.0,0,0,PC 28664,54.45,B93,S
-755,0,3,"Davis, Mr. James",male,52.1,0,0,A/5 367533,16.19,,S
-756,1,2,"Jones, Mr. Richard",male,23.6,0,0,CA 194438,18.78,E4,S
-757,1,1,"Harris, Mr. Joseph",male,31.9,1,1,PC 39703,83.71,B46,S
-758,0,3,"Martinez, Mrs. Jennifer",female,33.4,0,0,A/5 379756,16.1,,S
-759,0,1,"Lopez, Mr. Joseph",male,20.6,0,0,64724,43.86,D100,Q
-760,0,1,"Clark, Mr. Joseph",male,29.2,0,1,STON/O 28804,56.61,,S
-761,1,3,"Thomas, Miss. Mary",female,19.2,0,1,A/5 269709,35.75,G13,S
-762,0,2,"Moore, Mr. James",male,51.3,2,2,CA 147642,24.58,,S
-763,0,2,"Wilson, Mr. Richard",male,49.3,1,0,CA 290368,11.9,,S
-764,0,3,"Gonzalez, Mrs. Jessica",female,31.2,1,2,PC 141036,14.76,,S
-765,1,1,"Rodriguez, Mrs. Elizabeth",female,24.5,0,0,CA 103734,71.16,A66,S
-766,1,2,"Moore, Mr. Michael",male,25.1,1,0,PC 240917,18.26,E17,C
-767,0,3,"Martin, Miss. Mary",female,35.9,0,0,386102,23.4,,Q
-768,0,3,"Ramirez, Miss. Barbara",female,,0,0,242685,16.34,,S
-769,1,3,"Wilson, Miss. Elizabeth",female,33.1,1,0,A/5 351824,0.0,,S
-770,1,2,"Jackson, Miss. Mary",female,51.7,0,0,314866,14.02,,S
-771,0,1,"Lee, Mr. John",male,0.4,3,5,273976,140.53,E103,S
-772,0,3,"Perez, Mr. Joseph",male,29.4,0,0,163650,20.41,,Q
-773,0,2,"Thompson, Mr. Michael",male,23.5,3,0,PC 194541,16.16,,S
-774,1,3,"Clark, Mrs. Jennifer",female,27.8,1,0,STON/O 327480,13.12,,S
-775,1,3,"Lee, Mr. Michael",male,40.4,1,0,PC 229480,12.64,,C
-776,0,1,"Thompson, Mr. Robert",male,46.2,0,1,A/5 231437,59.35,C25,S
-777,0,2,"Brown, Mr. James",male,,2,2,A/5 340737,30.25,,C
-778,0,3,"Garcia, Mrs. Karen",female,53.6,0,0,A/5 208901,23.21,,S
-779,0,2,"Davis, Mr. William",male,44.7,0,0,A/5 159556,24.93,,S
-780,1,1,"White, Mr. Michael",male,25.0,0,0,STON/O 72154,165.11,D66,S
-781,0,3,"Martin, Mrs. Patricia",female,35.3,1,0,PC 323729,18.35,,Q
-782,0,3,"Clark, Miss. Mary",female,42.7,0,0,A/5 164634,10.55,,S
-783,1,1,"Thomas, Mr. William",male,,0,0,PC 195451,105.95,A51,S
-784,0,3,"Perez, Mr. John",male,9.4,0,2,A/5 62658,28.18,,C
-785,1,3,"Lee, Miss. Mary",female,20.2,1,0,STON/O 149086,3.42,,S
-786,1,3,"Taylor, Miss. Linda",female,,0,0,STON/O 30349,15.53,,S
-787,0,3,"Thomas, Mr. Joseph",male,34.4,0,0,A/5 267017,20.48,,S
-788,0,3,"Brown, Miss. Elizabeth",female,29.9,0,2,PC 192231,23.07,,S
-789,0,3,"Thomas, Mr. Thomas",male,30.7,0,1,A/5 41878,21.03,,S
-790,0,2,"Wilson, Mr. Richard",male,43.8,0,0,PC 171748,25.26,,S
-791,0,3,"Brown, Mr. Thomas",male,40.8,3,0,A/5 57318,21.74,,S
-792,1,3,"Johnson, Miss. Sarah",female,54.4,0,0,CA 94622,12.01,,S
-793,1,3,"Johnson, Mr. James",male,14.6,1,0,CA 168055,11.84,F2,S
-794,0,3,"Jones, Mr. William",male,43.4,1,0,PC 17728,18.53,,S
-795,0,1,"Gonzalez, Mr. Michael",male,44.1,0,0,CA 153680,29.88,A43,Q
-796,0,2,"Davis, Mr. Richard",male,1.5,0,0,PC 270589,23.34,,Q
-797,1,3,"Jackson, Mr. James",male,31.1,0,0,CA 85377,22.19,,Q
-798,0,1,"Thomas, Mr. Thomas",male,41.1,0,0,131860,127.06,D42,S
-799,1,3,"Thompson, Miss. Karen",female,28.7,0,0,A/5 174110,19.73,,S
-800,0,3,"White, Mr. John",male,25.0,0,0,73689,15.23,,S
-801,0,1,"Garcia, Mr. Joseph",male,29.6,0,0,A/5 164257,33.76,C76,S
-802,0,3,"Martinez, Mrs. Sarah",female,41.7,0,0,STON/O 183107,11.02,,S
-803,1,1,"Clark, Mr. Charles",male,,0,0,PC 12937,74.33,E68,S
-804,1,3,"Lopez, Mrs. Sarah",female,37.5,0,0,CA 233433,6.97,,S
-805,0,3,"Williams, Mr. Thomas",male,,1,0,CA 305520,9.71,,C
-806,0,3,"Harris, Mrs. Karen",female,28.3,1,0,PC 131546,1.19,,S
-807,1,1,"Ramirez, Miss. Mary",female,44.4,0,0,CA 168627,99.53,A40,S
-808,0,2,"Martinez, Mr. Joseph",male,45.3,0,0,CA 382951,28.32,E36,S
-809,1,2,"Lewis, Mrs. Susan",female,,1,1,CA 391939,10.5,,Q
-810,0,2,"Smith, Mr. Michael",male,38.0,0,0,CA 182203,30.16,,Q
-811,1,1,"Thomas, Miss. Susan",female,36.7,0,0,25952,143.92,,S
-812,0,3,"Harris, Mr. Joseph",male,7.1,0,0,STON/O 379958,12.02,,S
-813,0,1,"Johnson, Mr. David",male,,0,4,STON/O 353463,26.0,A52,C
-814,1,2,"Lewis, Mr. Thomas",male,28.2,0,0,PC 44055,22.11,F10,C
-815,1,2,"Miller, Miss. Sarah",female,46.6,0,0,PC 189019,10.5,,C
-816,0,3,"Robinson, Miss. Patricia",female,,0,0,PC 98780,15.12,,S
-817,0,2,"Lee, Mr. Michael",male,20.9,1,0,A/5 380102,18.36,,S
-818,0,2,"Martinez, Mrs. Elizabeth",female,39.9,0,0,CA 346501,10.5,,S
-819,1,3,"Jackson, Mrs. Linda",female,26.2,0,0,CA 118761,0.65,,C
-820,0,3,"Miller, Miss. Jessica",female,58.3,0,0,A/5 83303,5.82,,S
-821,1,2,"Lopez, Miss. Mary",female,32.0,0,2,STON/O 197697,15.94,D29,C
-822,0,3,"Gonzalez, Mr. Charles",male,43.4,0,0,CA 262999,10.3,,C
-823,0,3,"Wilson, Mr. Richard",male,19.8,3,0,PC 95996,0.0,,Q
-824,1,1,"Harris, Mr. Robert",male,,0,2,PC 172148,77.17,,S
-825,0,2,"Perez, Mr. Robert",male,34.9,0,1,A/5 57273,29.68,,S
-826,1,3,"Garcia, Miss. Barbara",female,22.6,0,0,A/5 380264,17.44,,Q
-827,0,2,"Gonzalez, Mr. David",male,38.6,0,0,PC 191858,10.5,,C
-828,1,1,"Harris, Mr. Michael",male,16.8,0,0,PC 348468,147.01,D34,S
-829,1,1,"Garcia, Mr. Richard",male,,0,0,A/5 28259,77.21,D97,S
-830,1,3,"White, Mrs. Patricia",female,62.0,1,0,STON/O 311298,0.0,G14,C
-831,0,2,"Martin, Mr. Charles",male,28.8,1,0,201292,26.35,,C
-832,1,1,"Robinson, Miss. Karen",female,35.0,0,1,A/5 35450,72.97,,S
-833,1,3,"Wilson, Mr. David",male,30.5,1,0,CA 103705,11.09,,S
-834,0,1,"Moore, Mr. Richard",male,42.7,0,0,STON/O 341832,26.0,D98,S
-835,0,3,"Clark, Mr. Joseph",male,30.8,0,0,PC 86939,2.44,,S
-836,0,3,"Lee, Miss. Elizabeth",female,,3,0,PC 237244,4.44,,C
-837,0,3,"Moore, Mr. Michael",male,45.9,0,2,CA 371162,17.15,,S
-838,0,3,"Perez, Mr. William",male,27.6,0,0,CA 252452,14.56,,Q
-839,1,1,"Hernandez, Miss. Linda",female,23.9,0,0,CA 293879,26.0,E11,S
-840,1,3,"Ramirez, Miss. Jessica",female,25.1,0,1,PC 341027,7.48,,Q
-841,0,3,"Martinez, Mr. William",male,15.8,0,0,194353,16.63,,S
-842,1,3,"White, Mrs. Jessica",female,17.4,3,0,A/5 124454,11.55,,S
-843,0,3,"White, Mr. Richard",male,24.3,1,0,CA 340445,18.66,,C
-844,1,3,"Moore, Miss. Sarah",female,15.2,1,0,STON/O 219743,13.93,,S
-845,0,3,"Robinson, Miss. Patricia",female,42.9,0,0,STON/O 329661,12.11,,
-846,0,3,"Hernandez, Mr. Thomas",male,16.4,0,0,352945,9.31,,S
-847,0,3,"White, Mr. Michael",male,,2,2,CA 79546,8.51,,S
-848,1,3,"Sanchez, Mr. Robert",male,56.3,0,0,183675,27.27,,C
-849,0,3,"Wilson, Mr. Joseph",male,9.2,1,0,A/5 146330,21.91,,S
-850,0,3,"Clark, Mr. James",male,18.9,0,1,PC 200512,0.0,,S
-851,1,1,"Harris, Mr. Thomas",male,47.3,0,0,A/5 354214,36.82,,S
-852,1,3,"Lewis, Mrs. Jessica",female,54.0,0,0,CA 246126,9.96,,C
-853,1,2,"Lopez, Miss. Karen",female,13.7,3,0,CA 259186,16.47,F9,S
-854,0,2,"Smith, Mr. Michael",male,10.8,0,0,CA 388084,10.5,,S
-855,1,3,"Jackson, Mr. Joseph",male,28.3,0,1,A/5 349936,18.95,,C
-856,0,3,"Martinez, Miss. Linda",female,43.6,1,1,STON/O 196909,1.92,,S
-857,0,3,"Lewis, Mr. Michael",male,29.8,0,0,PC 182760,6.44,,C
-858,0,1,"Anderson, Mr. Thomas",male,29.2,0,1,STON/O 371600,156.83,D32,S
-859,1,3,"Miller, Mrs. Patricia",female,,0,0,STON/O 317063,6.68,,S
-860,0,3,"Sanchez, Miss. Patricia",female,,0,0,319002,15.87,,S
-861,0,1,"Harris, Mr. Michael",male,44.4,0,0,PC 141988,85.65,B52,S
-862,0,3,"Ramirez, Miss. Sarah",female,12.1,0,0,A/5 68442,35.1,,S
-863,1,3,"Williams, Mrs. Susan",female,,1,0,105764,10.5,,S
-864,1,2,"Harris, Miss. Sarah",female,37.7,0,0,STON/O 217743,16.97,,C
-865,0,1,"Thomas, Mr. Thomas",male,31.6,2,0,CA 204401,52.96,C103,S
-866,0,2,"Gonzalez, Mr. Richard",male,,2,0,A/5 195394,16.59,,S
-867,0,1,"Rodriguez, Mr. William",male,24.0,0,0,A/5 180752,26.0,,S
-868,0,2,"Garcia, Mrs. Barbara",female,22.1,0,2,PC 355725,10.5,,S
-869,1,3,"Johnson, Miss. Barbara",female,50.7,2,0,STON/O 48791,6.58,,S
-870,1,2,"Williams, Miss. Jessica",female,49.7,1,0,162787,18.15,,C
-871,0,3,"Lopez, Mr. Charles",male,23.1,0,0,STON/O 251593,9.71,,S
-872,0,3,"Lee, Miss. Susan",female,36.3,1,1,PC 278572,5.46,,Q
-873,1,2,"Martinez, Mr. Thomas",male,41.7,0,0,PC 302705,23.42,,C
-874,0,3,"Miller, Mr. John",male,14.0,0,0,A/5 397415,18.25,,S
-875,0,3,"Wilson, Mr. James",male,39.2,0,0,A/5 19894,21.53,,C
-876,0,3,"Lee, Mr. Michael",male,30.3,0,0,90008,15.51,,S
-877,1,3,"Jones, Miss. Sarah",female,,1,2,STON/O 115749,18.33,,S
-878,1,3,"Lopez, Miss. Mary",female,6.8,0,0,STON/O 209447,19.92,G13,S
-879,1,3,"Garcia, Mrs. Sarah",female,45.5,0,0,197899,24.07,,S
-880,0,3,"Lopez, Mr. Charles",male,40.7,0,1,A/5 62463,20.03,,Q
-881,1,2,"Martinez, Mr. Michael",male,45.8,0,0,CA 392535,29.32,,S
-882,0,2,"Jones, Mr. Joseph",male,,1,1,PC 322582,28.38,,S
-883,1,1,"Robinson, Mrs. Sarah",female,5.0,1,0,PC 95130,110.65,C117,S
-884,1,3,"Lewis, Miss. Jessica",female,31.3,2,0,A/5 323790,12.66,,S
-885,1,2,"Thomas, Mrs. Jessica",female,21.9,0,0,343895,34.25,,S
-886,1,3,"Perez, Mr. John",male,29.8,1,1,STON/O 75972,14.51,,S
-887,0,1,"Lewis, Mr. Thomas",male,,0,0,CA 182294,104.8,D95,S
-888,0,3,"Lewis, Miss. Jennifer",female,42.7,1,0,A/5 341287,25.23,F6,S
-889,1,3,"Gonzalez, Miss. Barbara",female,34.9,1,3,A/5 247032,9.07,,S
-890,0,2,"Lee, Mr. Joseph",male,15.4,0,1,A/5 297782,42.23,,S
-891,1,3,"Sanchez, Miss. Barbara",female,,0,0,A/5 68267,23.94,,S
+survived,pclass,sex,age,sibsp,parch,fare,embarked,class,who,adult_male,deck,embark_town,alive,alone
+0,3,male,22.0,1,0,7.25,S,Third,man,True,,Southampton,no,False
+1,1,female,38.0,1,0,71.2833,C,First,woman,False,C,Cherbourg,yes,False
+1,3,female,26.0,0,0,7.925,S,Third,woman,False,,Southampton,yes,True
+1,1,female,35.0,1,0,53.1,S,First,woman,False,C,Southampton,yes,False
+0,3,male,35.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,8.4583,Q,Third,man,True,,Queenstown,no,True
+0,1,male,54.0,0,0,51.8625,S,First,man,True,E,Southampton,no,True
+0,3,male,2.0,3,1,21.075,S,Third,child,False,,Southampton,no,False
+1,3,female,27.0,0,2,11.1333,S,Third,woman,False,,Southampton,yes,False
+1,2,female,14.0,1,0,30.0708,C,Second,child,False,,Cherbourg,yes,False
+1,3,female,4.0,1,1,16.7,S,Third,child,False,G,Southampton,yes,False
+1,1,female,58.0,0,0,26.55,S,First,woman,False,C,Southampton,yes,True
+0,3,male,20.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,39.0,1,5,31.275,S,Third,man,True,,Southampton,no,False
+0,3,female,14.0,0,0,7.8542,S,Third,child,False,,Southampton,no,True
+1,2,female,55.0,0,0,16.0,S,Second,woman,False,,Southampton,yes,True
+0,3,male,2.0,4,1,29.125,Q,Third,child,False,,Queenstown,no,False
+1,2,male,,0,0,13.0,S,Second,man,True,,Southampton,yes,True
+0,3,female,31.0,1,0,18.0,S,Third,woman,False,,Southampton,no,False
+1,3,female,,0,0,7.225,C,Third,woman,False,,Cherbourg,yes,True
+0,2,male,35.0,0,0,26.0,S,Second,man,True,,Southampton,no,True
+1,2,male,34.0,0,0,13.0,S,Second,man,True,D,Southampton,yes,True
+1,3,female,15.0,0,0,8.0292,Q,Third,child,False,,Queenstown,yes,True
+1,1,male,28.0,0,0,35.5,S,First,man,True,A,Southampton,yes,True
+0,3,female,8.0,3,1,21.075,S,Third,child,False,,Southampton,no,False
+1,3,female,38.0,1,5,31.3875,S,Third,woman,False,,Southampton,yes,False
+0,3,male,,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+0,1,male,19.0,3,2,263.0,S,First,man,True,C,Southampton,no,False
+1,3,female,,0,0,7.8792,Q,Third,woman,False,,Queenstown,yes,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,1,male,40.0,0,0,27.7208,C,First,man,True,,Cherbourg,no,True
+1,1,female,,1,0,146.5208,C,First,woman,False,B,Cherbourg,yes,False
+1,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+0,2,male,66.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,1,male,28.0,1,0,82.1708,C,First,man,True,,Cherbourg,no,False
+0,1,male,42.0,1,0,52.0,S,First,man,True,,Southampton,no,False
+1,3,male,,0,0,7.2292,C,Third,man,True,,Cherbourg,yes,True
+0,3,male,21.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,female,18.0,2,0,18.0,S,Third,woman,False,,Southampton,no,False
+1,3,female,14.0,1,0,11.2417,C,Third,child,False,,Cherbourg,yes,False
+0,3,female,40.0,1,0,9.475,S,Third,woman,False,,Southampton,no,False
+0,2,female,27.0,1,0,21.0,S,Second,woman,False,,Southampton,no,False
+0,3,male,,0,0,7.8958,C,Third,man,True,,Cherbourg,no,True
+1,2,female,3.0,1,2,41.5792,C,Second,child,False,,Cherbourg,yes,False
+1,3,female,19.0,0,0,7.8792,Q,Third,woman,False,,Queenstown,yes,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,,1,0,15.5,Q,Third,man,True,,Queenstown,no,False
+1,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+0,3,male,,2,0,21.6792,C,Third,man,True,,Cherbourg,no,False
+0,3,female,18.0,1,0,17.8,S,Third,woman,False,,Southampton,no,False
+0,3,male,7.0,4,1,39.6875,S,Third,child,False,,Southampton,no,False
+0,3,male,21.0,0,0,7.8,S,Third,man,True,,Southampton,no,True
+1,1,female,49.0,1,0,76.7292,C,First,woman,False,D,Cherbourg,yes,False
+1,2,female,29.0,1,0,26.0,S,Second,woman,False,,Southampton,yes,False
+0,1,male,65.0,0,1,61.9792,C,First,man,True,B,Cherbourg,no,False
+1,1,male,,0,0,35.5,S,First,man,True,C,Southampton,yes,True
+1,2,female,21.0,0,0,10.5,S,Second,woman,False,,Southampton,yes,True
+0,3,male,28.5,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+1,2,female,5.0,1,2,27.75,S,Second,child,False,,Southampton,yes,False
+0,3,male,11.0,5,2,46.9,S,Third,child,False,,Southampton,no,False
+0,3,male,22.0,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+1,1,female,38.0,0,0,80.0,,First,woman,False,B,,yes,True
+0,1,male,45.0,1,0,83.475,S,First,man,True,C,Southampton,no,False
+0,3,male,4.0,3,2,27.9,S,Third,child,False,,Southampton,no,False
+0,1,male,,0,0,27.7208,C,First,man,True,,Cherbourg,no,True
+1,3,male,,1,1,15.2458,C,Third,man,True,,Cherbourg,yes,False
+1,2,female,29.0,0,0,10.5,S,Second,woman,False,F,Southampton,yes,True
+0,3,male,19.0,0,0,8.1583,S,Third,man,True,,Southampton,no,True
+1,3,female,17.0,4,2,7.925,S,Third,woman,False,,Southampton,yes,False
+0,3,male,26.0,2,0,8.6625,S,Third,man,True,,Southampton,no,False
+0,2,male,32.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,3,female,16.0,5,2,46.9,S,Third,woman,False,,Southampton,no,False
+0,2,male,21.0,0,0,73.5,S,Second,man,True,,Southampton,no,True
+0,3,male,26.0,1,0,14.4542,C,Third,man,True,,Cherbourg,no,False
+1,3,male,32.0,0,0,56.4958,S,Third,man,True,,Southampton,yes,True
+0,3,male,25.0,0,0,7.65,S,Third,man,True,F,Southampton,no,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,2,male,0.83,0,2,29.0,S,Second,child,False,,Southampton,yes,False
+1,3,female,30.0,0,0,12.475,S,Third,woman,False,,Southampton,yes,True
+0,3,male,22.0,0,0,9.0,S,Third,man,True,,Southampton,no,True
+1,3,male,29.0,0,0,9.5,S,Third,man,True,,Southampton,yes,True
+1,3,female,,0,0,7.7875,Q,Third,woman,False,,Queenstown,yes,True
+0,1,male,28.0,0,0,47.1,S,First,man,True,,Southampton,no,True
+1,2,female,17.0,0,0,10.5,S,Second,woman,False,,Southampton,yes,True
+1,3,female,33.0,3,0,15.85,S,Third,woman,False,,Southampton,yes,False
+0,3,male,16.0,1,3,34.375,S,Third,man,True,,Southampton,no,False
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,1,female,23.0,3,2,263.0,S,First,woman,False,C,Southampton,yes,False
+0,3,male,24.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,29.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,20.0,0,0,7.8542,S,Third,man,True,,Southampton,no,True
+0,1,male,46.0,1,0,61.175,S,First,man,True,E,Southampton,no,False
+0,3,male,26.0,1,2,20.575,S,Third,man,True,,Southampton,no,False
+0,3,male,59.0,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,1,male,71.0,0,0,34.6542,C,First,man,True,A,Cherbourg,no,True
+1,1,male,23.0,0,1,63.3583,C,First,man,True,D,Cherbourg,yes,False
+1,2,female,34.0,0,1,23.0,S,Second,woman,False,,Southampton,yes,False
+0,2,male,34.0,1,0,26.0,S,Second,man,True,,Southampton,no,False
+0,3,female,28.0,0,0,7.8958,S,Third,woman,False,,Southampton,no,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,1,male,21.0,0,1,77.2875,S,First,man,True,D,Southampton,no,False
+0,3,male,33.0,0,0,8.6542,S,Third,man,True,,Southampton,no,True
+0,3,male,37.0,2,0,7.925,S,Third,man,True,,Southampton,no,False
+0,3,male,28.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,3,female,21.0,0,0,7.65,S,Third,woman,False,,Southampton,yes,True
+1,3,male,,0,0,7.775,S,Third,man,True,,Southampton,yes,True
+0,3,male,38.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,3,female,,1,0,24.15,Q,Third,woman,False,,Queenstown,yes,False
+0,1,male,47.0,0,0,52.0,S,First,man,True,C,Southampton,no,True
+0,3,female,14.5,1,0,14.4542,C,Third,child,False,,Cherbourg,no,False
+0,3,male,22.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,female,20.0,1,0,9.825,S,Third,woman,False,,Southampton,no,False
+0,3,female,17.0,0,0,14.4583,C,Third,woman,False,,Cherbourg,no,True
+0,3,male,21.0,0,0,7.925,S,Third,man,True,,Southampton,no,True
+0,3,male,70.5,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+0,2,male,29.0,1,0,21.0,S,Second,man,True,,Southampton,no,False
+0,1,male,24.0,0,1,247.5208,C,First,man,True,B,Cherbourg,no,False
+0,3,female,2.0,4,2,31.275,S,Third,child,False,,Southampton,no,False
+0,2,male,21.0,2,0,73.5,S,Second,man,True,,Southampton,no,False
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,2,male,32.5,1,0,30.0708,C,Second,man,True,,Cherbourg,no,False
+1,2,female,32.5,0,0,13.0,S,Second,woman,False,E,Southampton,yes,True
+0,1,male,54.0,0,1,77.2875,S,First,man,True,D,Southampton,no,False
+1,3,male,12.0,1,0,11.2417,C,Third,child,False,,Cherbourg,yes,False
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+1,3,male,24.0,0,0,7.1417,S,Third,man,True,,Southampton,yes,True
+1,3,female,,1,1,22.3583,C,Third,woman,False,F,Cherbourg,yes,False
+0,3,male,45.0,0,0,6.975,S,Third,man,True,,Southampton,no,True
+0,3,male,33.0,0,0,7.8958,C,Third,man,True,,Cherbourg,no,True
+0,3,male,20.0,0,0,7.05,S,Third,man,True,,Southampton,no,True
+0,3,female,47.0,1,0,14.5,S,Third,woman,False,,Southampton,no,False
+1,2,female,29.0,1,0,26.0,S,Second,woman,False,,Southampton,yes,False
+0,2,male,25.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,2,male,23.0,0,0,15.0458,C,Second,man,True,,Cherbourg,no,True
+1,1,female,19.0,0,2,26.2833,S,First,woman,False,D,Southampton,yes,False
+0,1,male,37.0,1,0,53.1,S,First,man,True,C,Southampton,no,False
+0,3,male,16.0,0,0,9.2167,S,Third,man,True,,Southampton,no,True
+0,1,male,24.0,0,0,79.2,C,First,man,True,B,Cherbourg,no,True
+0,3,female,,0,2,15.2458,C,Third,woman,False,,Cherbourg,no,False
+1,3,female,22.0,0,0,7.75,S,Third,woman,False,,Southampton,yes,True
+1,3,female,24.0,1,0,15.85,S,Third,woman,False,,Southampton,yes,False
+0,3,male,19.0,0,0,6.75,Q,Third,man,True,,Queenstown,no,True
+0,2,male,18.0,0,0,11.5,S,Second,man,True,,Southampton,no,True
+0,2,male,19.0,1,1,36.75,S,Second,man,True,,Southampton,no,False
+1,3,male,27.0,0,0,7.7958,S,Third,man,True,,Southampton,yes,True
+0,3,female,9.0,2,2,34.375,S,Third,child,False,,Southampton,no,False
+0,2,male,36.5,0,2,26.0,S,Second,man,True,F,Southampton,no,False
+0,2,male,42.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,2,male,51.0,0,0,12.525,S,Second,man,True,,Southampton,no,True
+1,1,female,22.0,1,0,66.6,S,First,woman,False,C,Southampton,yes,False
+0,3,male,55.5,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,40.5,0,2,14.5,S,Third,man,True,,Southampton,no,False
+0,3,male,,0,0,7.3125,S,Third,man,True,,Southampton,no,True
+0,1,male,51.0,0,1,61.3792,C,First,man,True,,Cherbourg,no,False
+1,3,female,16.0,0,0,7.7333,Q,Third,woman,False,,Queenstown,yes,True
+0,3,male,30.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+0,3,male,,8,2,69.55,S,Third,man,True,,Southampton,no,False
+0,3,male,44.0,0,1,16.1,S,Third,man,True,,Southampton,no,False
+1,2,female,40.0,0,0,15.75,S,Second,woman,False,,Southampton,yes,True
+0,3,male,26.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+0,3,male,17.0,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+0,3,male,1.0,4,1,39.6875,S,Third,child,False,,Southampton,no,False
+1,3,male,9.0,0,2,20.525,S,Third,child,False,,Southampton,yes,False
+1,1,female,,0,1,55.0,S,First,woman,False,E,Southampton,yes,False
+0,3,female,45.0,1,4,27.9,S,Third,woman,False,,Southampton,no,False
+0,1,male,,0,0,25.925,S,First,man,True,,Southampton,no,True
+0,3,male,28.0,0,0,56.4958,S,Third,man,True,,Southampton,no,True
+0,1,male,61.0,0,0,33.5,S,First,man,True,B,Southampton,no,True
+0,3,male,4.0,4,1,29.125,Q,Third,child,False,,Queenstown,no,False
+1,3,female,1.0,1,1,11.1333,S,Third,child,False,,Southampton,yes,False
+0,3,male,21.0,0,0,7.925,S,Third,man,True,,Southampton,no,True
+0,1,male,56.0,0,0,30.6958,C,First,man,True,A,Cherbourg,no,True
+0,3,male,18.0,1,1,7.8542,S,Third,man,True,,Southampton,no,False
+0,3,male,,3,1,25.4667,S,Third,man,True,,Southampton,no,False
+0,1,female,50.0,0,0,28.7125,C,First,woman,False,C,Cherbourg,no,True
+0,2,male,30.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,male,36.0,0,0,0.0,S,Third,man,True,,Southampton,no,True
+0,3,female,,8,2,69.55,S,Third,woman,False,,Southampton,no,False
+0,2,male,,0,0,15.05,C,Second,man,True,,Cherbourg,no,True
+0,3,male,9.0,4,2,31.3875,S,Third,child,False,,Southampton,no,False
+1,2,male,1.0,2,1,39.0,S,Second,child,False,F,Southampton,yes,False
+1,3,female,4.0,0,2,22.025,S,Third,child,False,,Southampton,yes,False
+0,1,male,,0,0,50.0,S,First,man,True,A,Southampton,no,True
+1,3,female,,1,0,15.5,Q,Third,woman,False,,Queenstown,yes,False
+1,1,male,45.0,0,0,26.55,S,First,man,True,,Southampton,yes,True
+0,3,male,40.0,1,1,15.5,Q,Third,man,True,,Queenstown,no,False
+0,3,male,36.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,2,female,32.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+0,2,male,19.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,3,female,19.0,1,0,7.8542,S,Third,woman,False,,Southampton,yes,False
+1,2,male,3.0,1,1,26.0,S,Second,child,False,F,Southampton,yes,False
+1,1,female,44.0,0,0,27.7208,C,First,woman,False,B,Cherbourg,yes,True
+1,1,female,58.0,0,0,146.5208,C,First,woman,False,B,Cherbourg,yes,True
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+0,3,male,42.0,0,1,8.4042,S,Third,man,True,,Southampton,no,False
+1,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+0,2,female,24.0,0,0,13.0,S,Second,woman,False,,Southampton,no,True
+0,3,male,28.0,0,0,9.5,S,Third,man,True,,Southampton,no,True
+0,3,male,,8,2,69.55,S,Third,man,True,,Southampton,no,False
+0,3,male,34.0,0,0,6.4958,S,Third,man,True,,Southampton,no,True
+0,3,male,45.5,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+1,3,male,18.0,0,0,8.05,S,Third,man,True,,Southampton,yes,True
+0,3,female,2.0,0,1,10.4625,S,Third,child,False,G,Southampton,no,False
+0,3,male,32.0,1,0,15.85,S,Third,man,True,,Southampton,no,False
+1,3,male,26.0,0,0,18.7875,C,Third,man,True,,Cherbourg,yes,True
+1,3,female,16.0,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+1,1,male,40.0,0,0,31.0,C,First,man,True,A,Cherbourg,yes,True
+0,3,male,24.0,0,0,7.05,S,Third,man,True,,Southampton,no,True
+1,2,female,35.0,0,0,21.0,S,Second,woman,False,,Southampton,yes,True
+0,3,male,22.0,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,2,male,30.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,male,,1,0,7.75,Q,Third,man,True,,Queenstown,no,False
+1,1,female,31.0,1,0,113.275,C,First,woman,False,D,Cherbourg,yes,False
+1,3,female,27.0,0,0,7.925,S,Third,woman,False,,Southampton,yes,True
+0,2,male,42.0,1,0,27.0,S,Second,man,True,,Southampton,no,False
+1,1,female,32.0,0,0,76.2917,C,First,woman,False,D,Cherbourg,yes,True
+0,2,male,30.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+1,3,male,16.0,0,0,8.05,S,Third,man,True,,Southampton,yes,True
+0,2,male,27.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,male,51.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,1,male,38.0,1,0,90.0,S,First,man,True,C,Southampton,yes,False
+0,3,male,22.0,0,0,9.35,S,Third,man,True,,Southampton,no,True
+1,2,male,19.0,0,0,10.5,S,Second,man,True,,Southampton,yes,True
+0,3,male,20.5,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,2,male,18.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,female,,3,1,25.4667,S,Third,woman,False,,Southampton,no,False
+1,1,female,35.0,1,0,83.475,S,First,woman,False,C,Southampton,yes,False
+0,3,male,29.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+0,2,male,59.0,0,0,13.5,S,Second,man,True,,Southampton,no,True
+1,3,female,5.0,4,2,31.3875,S,Third,child,False,,Southampton,yes,False
+0,2,male,24.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,3,female,,0,0,7.55,S,Third,woman,False,,Southampton,no,True
+0,2,male,44.0,1,0,26.0,S,Second,man,True,,Southampton,no,False
+1,2,female,8.0,0,2,26.25,S,Second,child,False,,Southampton,yes,False
+0,2,male,19.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,2,male,33.0,0,0,12.275,S,Second,man,True,,Southampton,no,True
+0,3,female,,1,0,14.4542,C,Third,woman,False,,Cherbourg,no,False
+1,3,female,,1,0,15.5,Q,Third,woman,False,,Queenstown,yes,False
+0,2,male,29.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,3,male,22.0,0,0,7.125,S,Third,man,True,,Southampton,no,True
+0,3,male,30.0,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+0,1,male,44.0,2,0,90.0,Q,First,man,True,C,Queenstown,no,False
+0,3,female,25.0,0,0,7.775,S,Third,woman,False,,Southampton,no,True
+1,2,female,24.0,0,2,14.5,S,Second,woman,False,,Southampton,yes,False
+1,1,male,37.0,1,1,52.5542,S,First,man,True,D,Southampton,yes,False
+0,2,male,54.0,1,0,26.0,S,Second,man,True,,Southampton,no,False
+0,3,male,,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,3,female,29.0,1,1,10.4625,S,Third,woman,False,G,Southampton,no,False
+0,1,male,62.0,0,0,26.55,S,First,man,True,C,Southampton,no,True
+0,3,male,30.0,1,0,16.1,S,Third,man,True,,Southampton,no,False
+0,3,female,41.0,0,2,20.2125,S,Third,woman,False,,Southampton,no,False
+1,3,female,29.0,0,2,15.2458,C,Third,woman,False,,Cherbourg,yes,False
+1,1,female,,0,0,79.2,C,First,woman,False,,Cherbourg,yes,True
+1,1,female,30.0,0,0,86.5,S,First,woman,False,B,Southampton,yes,True
+1,1,female,35.0,0,0,512.3292,C,First,woman,False,,Cherbourg,yes,True
+1,2,female,50.0,0,1,26.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+1,3,male,3.0,4,2,31.3875,S,Third,child,False,,Southampton,yes,False
+0,1,male,52.0,1,1,79.65,S,First,man,True,E,Southampton,no,False
+0,1,male,40.0,0,0,0.0,S,First,man,True,B,Southampton,no,True
+0,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,no,True
+0,2,male,36.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,3,male,16.0,4,1,39.6875,S,Third,man,True,,Southampton,no,False
+1,3,male,25.0,1,0,7.775,S,Third,man,True,,Southampton,yes,False
+1,1,female,58.0,0,1,153.4625,S,First,woman,False,C,Southampton,yes,False
+1,1,female,35.0,0,0,135.6333,S,First,woman,False,C,Southampton,yes,True
+0,1,male,,0,0,31.0,S,First,man,True,,Southampton,no,True
+1,3,male,25.0,0,0,0.0,S,Third,man,True,,Southampton,yes,True
+1,2,female,41.0,0,1,19.5,S,Second,woman,False,,Southampton,yes,False
+0,1,male,37.0,0,1,29.7,C,First,man,True,C,Cherbourg,no,False
+1,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+1,1,female,63.0,1,0,77.9583,S,First,woman,False,D,Southampton,yes,False
+0,3,female,45.0,0,0,7.75,S,Third,woman,False,,Southampton,no,True
+0,2,male,,0,0,0.0,S,Second,man,True,,Southampton,no,True
+0,3,male,7.0,4,1,29.125,Q,Third,child,False,,Queenstown,no,False
+1,3,female,35.0,1,1,20.25,S,Third,woman,False,,Southampton,yes,False
+0,3,male,65.0,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+0,3,male,28.0,0,0,7.8542,S,Third,man,True,,Southampton,no,True
+0,3,male,16.0,0,0,9.5,S,Third,man,True,,Southampton,no,True
+1,3,male,19.0,0,0,8.05,S,Third,man,True,,Southampton,yes,True
+0,1,male,,0,0,26.0,S,First,man,True,A,Southampton,no,True
+0,3,male,33.0,0,0,8.6625,C,Third,man,True,,Cherbourg,no,True
+1,3,male,30.0,0,0,9.5,S,Third,man,True,,Southampton,yes,True
+0,3,male,22.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,2,male,42.0,0,0,13.0,S,Second,man,True,,Southampton,yes,True
+1,3,female,22.0,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+1,1,female,26.0,0,0,78.85,S,First,woman,False,,Southampton,yes,True
+1,1,female,19.0,1,0,91.0792,C,First,woman,False,B,Cherbourg,yes,False
+0,2,male,36.0,0,0,12.875,C,Second,man,True,D,Cherbourg,no,True
+0,3,female,24.0,0,0,8.85,S,Third,woman,False,,Southampton,no,True
+0,3,male,24.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,1,male,,0,0,27.7208,C,First,man,True,,Cherbourg,no,True
+0,3,male,23.5,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+0,1,female,2.0,1,2,151.55,S,First,child,False,C,Southampton,no,False
+1,1,male,,0,0,30.5,S,First,man,True,C,Southampton,yes,True
+1,1,female,50.0,0,1,247.5208,C,First,woman,False,B,Cherbourg,yes,False
+1,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+1,3,male,,2,0,23.25,Q,Third,man,True,,Queenstown,yes,False
+0,3,male,19.0,0,0,0.0,S,Third,man,True,,Southampton,no,True
+1,2,female,,0,0,12.35,Q,Second,woman,False,E,Queenstown,yes,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,1,male,0.92,1,2,151.55,S,First,child,False,C,Southampton,yes,False
+1,1,female,,0,0,110.8833,C,First,woman,False,,Cherbourg,yes,True
+1,1,female,17.0,1,0,108.9,C,First,woman,False,C,Cherbourg,yes,False
+0,2,male,30.0,1,0,24.0,C,Second,man,True,,Cherbourg,no,False
+1,1,female,30.0,0,0,56.9292,C,First,woman,False,E,Cherbourg,yes,True
+1,1,female,24.0,0,0,83.1583,C,First,woman,False,C,Cherbourg,yes,True
+1,1,female,18.0,2,2,262.375,C,First,woman,False,B,Cherbourg,yes,False
+0,2,female,26.0,1,1,26.0,S,Second,woman,False,,Southampton,no,False
+0,3,male,28.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,2,male,43.0,1,1,26.25,S,Second,man,True,,Southampton,no,False
+1,3,female,26.0,0,0,7.8542,S,Third,woman,False,,Southampton,yes,True
+1,2,female,24.0,1,0,26.0,S,Second,woman,False,,Southampton,yes,False
+0,2,male,54.0,0,0,14.0,S,Second,man,True,,Southampton,no,True
+1,1,female,31.0,0,2,164.8667,S,First,woman,False,C,Southampton,yes,False
+1,1,female,40.0,1,1,134.5,C,First,woman,False,E,Cherbourg,yes,False
+0,3,male,22.0,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,3,male,27.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,2,female,30.0,0,0,12.35,Q,Second,woman,False,,Queenstown,yes,True
+1,2,female,22.0,1,1,29.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,,8,2,69.55,S,Third,man,True,,Southampton,no,False
+1,1,female,36.0,0,0,135.6333,C,First,woman,False,C,Cherbourg,yes,True
+0,3,male,61.0,0,0,6.2375,S,Third,man,True,,Southampton,no,True
+1,2,female,36.0,0,0,13.0,S,Second,woman,False,D,Southampton,yes,True
+1,3,female,31.0,1,1,20.525,S,Third,woman,False,,Southampton,yes,False
+1,1,female,16.0,0,1,57.9792,C,First,woman,False,B,Cherbourg,yes,False
+1,3,female,,2,0,23.25,Q,Third,woman,False,,Queenstown,yes,False
+0,1,male,45.5,0,0,28.5,S,First,man,True,C,Southampton,no,True
+0,1,male,38.0,0,1,153.4625,S,First,man,True,C,Southampton,no,False
+0,3,male,16.0,2,0,18.0,S,Third,man,True,,Southampton,no,False
+1,1,female,,1,0,133.65,S,First,woman,False,,Southampton,yes,False
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,1,male,29.0,1,0,66.6,S,First,man,True,C,Southampton,no,False
+1,1,female,41.0,0,0,134.5,C,First,woman,False,E,Cherbourg,yes,True
+1,3,male,45.0,0,0,8.05,S,Third,man,True,,Southampton,yes,True
+0,1,male,45.0,0,0,35.5,S,First,man,True,,Southampton,no,True
+1,2,male,2.0,1,1,26.0,S,Second,child,False,F,Southampton,yes,False
+1,1,female,24.0,3,2,263.0,S,First,woman,False,C,Southampton,yes,False
+0,2,male,28.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,2,male,25.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,2,male,36.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,2,female,24.0,0,0,13.0,S,Second,woman,False,F,Southampton,yes,True
+1,2,female,40.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+1,3,female,,1,0,16.1,S,Third,woman,False,,Southampton,yes,False
+1,3,male,3.0,1,1,15.9,S,Third,child,False,,Southampton,yes,False
+0,3,male,42.0,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+0,3,male,23.0,0,0,9.225,S,Third,man,True,,Southampton,no,True
+0,1,male,,0,0,35.0,S,First,man,True,C,Southampton,no,True
+0,3,male,15.0,1,1,7.2292,C,Third,child,False,,Cherbourg,no,False
+0,3,male,25.0,1,0,17.8,S,Third,man,True,,Southampton,no,False
+0,3,male,,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+0,3,male,28.0,0,0,9.5,S,Third,man,True,,Southampton,no,True
+1,1,female,22.0,0,1,55.0,S,First,woman,False,E,Southampton,yes,False
+0,2,female,38.0,0,0,13.0,S,Second,woman,False,,Southampton,no,True
+1,3,female,,0,0,7.8792,Q,Third,woman,False,,Queenstown,yes,True
+1,3,female,,0,0,7.8792,Q,Third,woman,False,,Queenstown,yes,True
+0,3,male,40.0,1,4,27.9,S,Third,man,True,,Southampton,no,False
+0,2,male,29.0,1,0,27.7208,C,Second,man,True,,Cherbourg,no,False
+0,3,female,45.0,0,1,14.4542,C,Third,woman,False,,Cherbourg,no,False
+0,3,male,35.0,0,0,7.05,S,Third,man,True,,Southampton,no,True
+0,3,male,,1,0,15.5,Q,Third,man,True,,Queenstown,no,False
+0,3,male,30.0,0,0,7.25,S,Third,man,True,,Southampton,no,True
+1,1,female,60.0,1,0,75.25,C,First,woman,False,D,Cherbourg,yes,False
+1,3,female,,0,0,7.2292,C,Third,woman,False,,Cherbourg,yes,True
+1,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+1,1,female,24.0,0,0,69.3,C,First,woman,False,B,Cherbourg,yes,True
+1,1,male,25.0,1,0,55.4417,C,First,man,True,E,Cherbourg,yes,False
+0,3,male,18.0,1,0,6.4958,S,Third,man,True,,Southampton,no,False
+0,3,male,19.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,1,male,22.0,0,0,135.6333,C,First,man,True,,Cherbourg,no,True
+0,3,female,3.0,3,1,21.075,S,Third,child,False,,Southampton,no,False
+1,1,female,,1,0,82.1708,C,First,woman,False,,Cherbourg,yes,False
+1,3,female,22.0,0,0,7.25,S,Third,woman,False,,Southampton,yes,True
+0,1,male,27.0,0,2,211.5,C,First,man,True,C,Cherbourg,no,False
+0,3,male,20.0,0,0,4.0125,C,Third,man,True,,Cherbourg,no,True
+0,3,male,19.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+1,1,female,42.0,0,0,227.525,C,First,woman,False,,Cherbourg,yes,True
+1,3,female,1.0,0,2,15.7417,C,Third,child,False,,Cherbourg,yes,False
+0,3,male,32.0,0,0,7.925,S,Third,man,True,,Southampton,no,True
+1,1,female,35.0,1,0,52.0,S,First,woman,False,,Southampton,yes,False
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,2,male,18.0,0,0,73.5,S,Second,man,True,,Southampton,no,True
+0,3,male,1.0,5,2,46.9,S,Third,child,False,,Southampton,no,False
+1,2,female,36.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+0,3,male,,0,0,7.7292,Q,Third,man,True,,Queenstown,no,True
+1,2,female,17.0,0,0,12.0,C,Second,woman,False,,Cherbourg,yes,True
+1,1,male,36.0,1,2,120.0,S,First,man,True,B,Southampton,yes,False
+1,3,male,21.0,0,0,7.7958,S,Third,man,True,,Southampton,yes,True
+0,3,male,28.0,2,0,7.925,S,Third,man,True,,Southampton,no,False
+1,1,female,23.0,1,0,113.275,C,First,woman,False,D,Cherbourg,yes,False
+1,3,female,24.0,0,2,16.7,S,Third,woman,False,G,Southampton,yes,False
+0,3,male,22.0,0,0,7.7958,S,Third,man,True,,Southampton,no,True
+0,3,female,31.0,0,0,7.8542,S,Third,woman,False,,Southampton,no,True
+0,2,male,46.0,0,0,26.0,S,Second,man,True,,Southampton,no,True
+0,2,male,23.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+1,2,female,28.0,0,0,12.65,S,Second,woman,False,,Southampton,yes,True
+1,3,male,39.0,0,0,7.925,S,Third,man,True,,Southampton,yes,True
+0,3,male,26.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,female,21.0,1,0,9.825,S,Third,woman,False,,Southampton,no,False
+0,3,male,28.0,1,0,15.85,S,Third,man,True,,Southampton,no,False
+0,3,female,20.0,0,0,8.6625,S,Third,woman,False,,Southampton,no,True
+0,2,male,34.0,1,0,21.0,S,Second,man,True,,Southampton,no,False
+0,3,male,51.0,0,0,7.75,S,Third,man,True,,Southampton,no,True
+1,2,male,3.0,1,1,18.75,S,Second,child,False,,Southampton,yes,False
+0,3,male,21.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+0,3,female,,3,1,25.4667,S,Third,woman,False,,Southampton,no,False
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,6.8583,Q,Third,man,True,,Queenstown,no,True
+1,1,female,33.0,1,0,90.0,Q,First,woman,False,C,Queenstown,yes,False
+0,2,male,,0,0,0.0,S,Second,man,True,,Southampton,no,True
+1,3,male,44.0,0,0,7.925,S,Third,man,True,,Southampton,yes,True
+0,3,female,,0,0,8.05,S,Third,woman,False,,Southampton,no,True
+1,2,female,34.0,1,1,32.5,S,Second,woman,False,,Southampton,yes,False
+1,2,female,18.0,0,2,13.0,S,Second,woman,False,,Southampton,yes,False
+0,2,male,30.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,female,10.0,0,2,24.15,S,Third,child,False,,Southampton,no,False
+0,3,male,,0,0,7.8958,C,Third,man,True,,Cherbourg,no,True
+0,3,male,21.0,0,0,7.7333,Q,Third,man,True,,Queenstown,no,True
+0,3,male,29.0,0,0,7.875,S,Third,man,True,,Southampton,no,True
+0,3,female,28.0,1,1,14.4,S,Third,woman,False,,Southampton,no,False
+0,3,male,18.0,1,1,20.2125,S,Third,man,True,,Southampton,no,False
+0,3,male,,0,0,7.25,S,Third,man,True,,Southampton,no,True
+1,2,female,28.0,1,0,26.0,S,Second,woman,False,,Southampton,yes,False
+1,2,female,19.0,0,0,26.0,S,Second,woman,False,,Southampton,yes,True
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+1,3,male,32.0,0,0,8.05,S,Third,man,True,E,Southampton,yes,True
+1,1,male,28.0,0,0,26.55,S,First,man,True,C,Southampton,yes,True
+1,3,female,,1,0,16.1,S,Third,woman,False,,Southampton,yes,False
+1,2,female,42.0,1,0,26.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,17.0,0,0,7.125,S,Third,man,True,,Southampton,no,True
+0,1,male,50.0,1,0,55.9,S,First,man,True,E,Southampton,no,False
+1,1,female,14.0,1,2,120.0,S,First,child,False,B,Southampton,yes,False
+0,3,female,21.0,2,2,34.375,S,Third,woman,False,,Southampton,no,False
+1,2,female,24.0,2,3,18.75,S,Second,woman,False,,Southampton,yes,False
+0,1,male,64.0,1,4,263.0,S,First,man,True,C,Southampton,no,False
+0,2,male,31.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+1,2,female,45.0,1,1,26.25,S,Second,woman,False,,Southampton,yes,False
+0,3,male,20.0,0,0,9.5,S,Third,man,True,,Southampton,no,True
+0,3,male,25.0,1,0,7.775,S,Third,man,True,,Southampton,no,False
+1,2,female,28.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+1,3,male,,0,0,8.1125,S,Third,man,True,,Southampton,yes,True
+1,1,male,4.0,0,2,81.8583,S,First,child,False,A,Southampton,yes,False
+1,2,female,13.0,0,1,19.5,S,Second,child,False,,Southampton,yes,False
+1,1,male,34.0,0,0,26.55,S,First,man,True,,Southampton,yes,True
+1,3,female,5.0,2,1,19.2583,C,Third,child,False,,Cherbourg,yes,False
+1,1,male,52.0,0,0,30.5,S,First,man,True,C,Southampton,yes,True
+0,2,male,36.0,1,2,27.75,S,Second,man,True,,Southampton,no,False
+0,3,male,,1,0,19.9667,S,Third,man,True,,Southampton,no,False
+0,1,male,30.0,0,0,27.75,C,First,man,True,C,Cherbourg,no,True
+1,1,male,49.0,1,0,89.1042,C,First,man,True,C,Cherbourg,yes,False
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,3,male,29.0,0,0,7.8958,C,Third,man,True,,Cherbourg,yes,True
+0,1,male,65.0,0,0,26.55,S,First,man,True,E,Southampton,no,True
+1,1,female,,1,0,51.8625,S,First,woman,False,D,Southampton,yes,False
+1,2,female,50.0,0,0,10.5,S,Second,woman,False,,Southampton,yes,True
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+1,1,male,48.0,0,0,26.55,S,First,man,True,E,Southampton,yes,True
+0,3,male,34.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,1,male,47.0,0,0,38.5,S,First,man,True,E,Southampton,no,True
+0,2,male,48.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,38.0,0,0,7.05,S,Third,man,True,,Southampton,no,True
+0,2,male,,0,0,0.0,S,Second,man,True,,Southampton,no,True
+0,1,male,56.0,0,0,26.55,S,First,man,True,,Southampton,no,True
+0,3,male,,0,0,7.725,Q,Third,man,True,,Queenstown,no,True
+1,3,female,0.75,2,1,19.2583,C,Third,child,False,,Cherbourg,yes,False
+0,3,male,,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,3,male,38.0,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+1,2,female,33.0,1,2,27.75,S,Second,woman,False,,Southampton,yes,False
+1,2,female,23.0,0,0,13.7917,C,Second,woman,False,D,Cherbourg,yes,True
+0,3,female,22.0,0,0,9.8375,S,Third,woman,False,,Southampton,no,True
+0,1,male,,0,0,52.0,S,First,man,True,A,Southampton,no,True
+0,2,male,34.0,1,0,21.0,S,Second,man,True,,Southampton,no,False
+0,3,male,29.0,1,0,7.0458,S,Third,man,True,,Southampton,no,False
+0,3,male,22.0,0,0,7.5208,S,Third,man,True,,Southampton,no,True
+1,3,female,2.0,0,1,12.2875,S,Third,child,False,,Southampton,yes,False
+0,3,male,9.0,5,2,46.9,S,Third,child,False,,Southampton,no,False
+0,2,male,,0,0,0.0,S,Second,man,True,,Southampton,no,True
+0,3,male,50.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,3,female,63.0,0,0,9.5875,S,Third,woman,False,,Southampton,yes,True
+1,1,male,25.0,1,0,91.0792,C,First,man,True,B,Cherbourg,yes,False
+0,3,female,,3,1,25.4667,S,Third,woman,False,,Southampton,no,False
+1,1,female,35.0,1,0,90.0,S,First,woman,False,C,Southampton,yes,False
+0,1,male,58.0,0,0,29.7,C,First,man,True,B,Cherbourg,no,True
+0,3,male,30.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,3,male,9.0,1,1,15.9,S,Third,child,False,,Southampton,yes,False
+0,3,male,,1,0,19.9667,S,Third,man,True,,Southampton,no,False
+0,3,male,21.0,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,1,male,55.0,0,0,30.5,S,First,man,True,C,Southampton,no,True
+0,1,male,71.0,0,0,49.5042,C,First,man,True,,Cherbourg,no,True
+0,3,male,21.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,14.4583,C,Third,man,True,,Cherbourg,no,True
+1,1,female,54.0,1,0,78.2667,C,First,woman,False,D,Cherbourg,yes,False
+0,3,male,,0,0,15.1,S,Third,man,True,,Southampton,no,True
+0,1,female,25.0,1,2,151.55,S,First,woman,False,C,Southampton,no,False
+0,3,male,24.0,0,0,7.7958,S,Third,man,True,,Southampton,no,True
+0,3,male,17.0,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+0,3,female,21.0,0,0,7.75,Q,Third,woman,False,,Queenstown,no,True
+0,3,female,,0,0,7.6292,Q,Third,woman,False,,Queenstown,no,True
+0,3,female,37.0,0,0,9.5875,S,Third,woman,False,,Southampton,no,True
+1,1,female,16.0,0,0,86.5,S,First,woman,False,B,Southampton,yes,True
+0,1,male,18.0,1,0,108.9,C,First,man,True,C,Cherbourg,no,False
+1,2,female,33.0,0,2,26.0,S,Second,woman,False,,Southampton,yes,False
+1,1,male,,0,0,26.55,S,First,man,True,,Southampton,yes,True
+0,3,male,28.0,0,0,22.525,S,Third,man,True,,Southampton,no,True
+1,3,male,26.0,0,0,56.4958,S,Third,man,True,,Southampton,yes,True
+1,3,male,29.0,0,0,7.75,Q,Third,man,True,,Queenstown,yes,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,1,male,36.0,0,0,26.2875,S,First,man,True,E,Southampton,yes,True
+1,1,female,54.0,1,0,59.4,C,First,woman,False,,Cherbourg,yes,False
+0,3,male,24.0,0,0,7.4958,S,Third,man,True,,Southampton,no,True
+0,1,male,47.0,0,0,34.0208,S,First,man,True,D,Southampton,no,True
+1,2,female,34.0,0,0,10.5,S,Second,woman,False,F,Southampton,yes,True
+0,3,male,,0,0,24.15,Q,Third,man,True,,Queenstown,no,True
+1,2,female,36.0,1,0,26.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,32.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,1,female,30.0,0,0,93.5,S,First,woman,False,B,Southampton,yes,True
+0,3,male,22.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+1,1,female,44.0,0,1,57.9792,C,First,woman,False,B,Cherbourg,yes,False
+0,3,male,,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+0,3,male,40.5,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+1,2,female,50.0,0,0,10.5,S,Second,woman,False,,Southampton,yes,True
+0,1,male,,0,0,221.7792,S,First,man,True,C,Southampton,no,True
+0,3,male,39.0,0,0,7.925,S,Third,man,True,,Southampton,no,True
+0,2,male,23.0,2,1,11.5,S,Second,man,True,,Southampton,no,False
+1,2,female,2.0,1,1,26.0,S,Second,child,False,,Southampton,yes,False
+0,3,male,,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+0,3,male,17.0,1,1,7.2292,C,Third,man,True,,Cherbourg,no,False
+1,3,female,,0,2,22.3583,C,Third,woman,False,,Cherbourg,yes,False
+0,3,female,30.0,0,0,8.6625,S,Third,woman,False,,Southampton,no,True
+1,2,female,7.0,0,2,26.25,S,Second,child,False,,Southampton,yes,False
+0,1,male,45.0,0,0,26.55,S,First,man,True,B,Southampton,no,True
+1,1,female,30.0,0,0,106.425,C,First,woman,False,,Cherbourg,yes,True
+0,3,male,,0,0,14.5,S,Third,man,True,,Southampton,no,True
+1,1,female,22.0,0,2,49.5,C,First,woman,False,B,Cherbourg,yes,False
+1,1,female,36.0,0,2,71.0,S,First,woman,False,B,Southampton,yes,False
+0,3,female,9.0,4,2,31.275,S,Third,child,False,,Southampton,no,False
+0,3,female,11.0,4,2,31.275,S,Third,child,False,,Southampton,no,False
+1,2,male,32.0,1,0,26.0,S,Second,man,True,,Southampton,yes,False
+0,1,male,50.0,1,0,106.425,C,First,man,True,C,Cherbourg,no,False
+0,1,male,64.0,0,0,26.0,S,First,man,True,,Southampton,no,True
+1,2,female,19.0,1,0,26.0,S,Second,woman,False,,Southampton,yes,False
+1,2,male,,0,0,13.8625,C,Second,man,True,,Cherbourg,yes,True
+0,3,male,33.0,1,1,20.525,S,Third,man,True,,Southampton,no,False
+1,2,male,8.0,1,1,36.75,S,Second,child,False,,Southampton,yes,False
+1,1,male,17.0,0,2,110.8833,C,First,man,True,C,Cherbourg,yes,False
+0,2,male,27.0,0,0,26.0,S,Second,man,True,,Southampton,no,True
+0,3,male,,0,0,7.8292,Q,Third,man,True,,Queenstown,no,True
+1,3,male,22.0,0,0,7.225,C,Third,man,True,,Cherbourg,yes,True
+1,3,female,22.0,0,0,7.775,S,Third,woman,False,,Southampton,yes,True
+0,1,male,62.0,0,0,26.55,S,First,man,True,,Southampton,no,True
+1,1,female,48.0,1,0,39.6,C,First,woman,False,A,Cherbourg,yes,False
+0,1,male,,0,0,227.525,C,First,man,True,,Cherbourg,no,True
+1,1,female,39.0,1,1,79.65,S,First,woman,False,E,Southampton,yes,False
+1,3,female,36.0,1,0,17.4,S,Third,woman,False,,Southampton,yes,False
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+0,3,male,40.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,2,male,28.0,0,0,13.5,S,Second,man,True,,Southampton,no,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,female,,0,0,8.05,S,Third,woman,False,,Southampton,no,True
+0,3,male,24.0,2,0,24.15,S,Third,man,True,,Southampton,no,False
+0,3,male,19.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,female,29.0,0,4,21.075,S,Third,woman,False,,Southampton,no,False
+0,3,male,,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+1,3,male,32.0,0,0,7.8542,S,Third,man,True,,Southampton,yes,True
+1,2,male,62.0,0,0,10.5,S,Second,man,True,,Southampton,yes,True
+1,1,female,53.0,2,0,51.4792,S,First,woman,False,C,Southampton,yes,False
+1,1,male,36.0,0,0,26.3875,S,First,man,True,E,Southampton,yes,True
+1,3,female,,0,0,7.75,Q,Third,woman,False,,Queenstown,yes,True
+0,3,male,16.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,19.0,0,0,14.5,S,Third,man,True,,Southampton,no,True
+1,2,female,34.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+1,1,female,39.0,1,0,55.9,S,First,woman,False,E,Southampton,yes,False
+0,3,female,,1,0,14.4583,C,Third,woman,False,,Cherbourg,no,False
+1,3,male,32.0,0,0,7.925,S,Third,man,True,,Southampton,yes,True
+1,2,female,25.0,1,1,30.0,S,Second,woman,False,,Southampton,yes,False
+1,1,female,39.0,1,1,110.8833,C,First,woman,False,C,Cherbourg,yes,False
+0,2,male,54.0,0,0,26.0,S,Second,man,True,,Southampton,no,True
+0,1,male,36.0,0,0,40.125,C,First,man,True,A,Cherbourg,no,True
+0,3,male,,0,0,8.7125,C,Third,man,True,,Cherbourg,no,True
+1,1,female,18.0,0,2,79.65,S,First,woman,False,E,Southampton,yes,False
+0,2,male,47.0,0,0,15.0,S,Second,man,True,,Southampton,no,True
+1,1,male,60.0,1,1,79.2,C,First,man,True,B,Cherbourg,yes,False
+0,3,male,22.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,3,male,35.0,0,0,7.125,S,Third,man,True,,Southampton,no,True
+1,1,female,52.0,1,0,78.2667,C,First,woman,False,D,Cherbourg,yes,False
+0,3,male,47.0,0,0,7.25,S,Third,man,True,,Southampton,no,True
+0,3,female,,0,2,7.75,Q,Third,woman,False,,Queenstown,no,False
+0,2,male,37.0,1,0,26.0,S,Second,man,True,,Southampton,no,False
+0,3,male,36.0,1,1,24.15,S,Third,man,True,,Southampton,no,False
+1,2,female,,0,0,33.0,S,Second,woman,False,,Southampton,yes,True
+0,3,male,49.0,0,0,0.0,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+1,1,male,49.0,1,0,56.9292,C,First,man,True,A,Cherbourg,yes,False
+1,2,female,24.0,2,1,27.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,1,male,,0,0,42.4,S,First,man,True,,Southampton,no,True
+0,3,male,44.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,1,male,35.0,0,0,26.55,C,First,man,True,,Cherbourg,yes,True
+0,3,male,36.0,1,0,15.55,S,Third,man,True,,Southampton,no,False
+0,3,male,30.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,1,male,27.0,0,0,30.5,S,First,man,True,,Southampton,yes,True
+1,2,female,22.0,1,2,41.5792,C,Second,woman,False,,Cherbourg,yes,False
+1,1,female,40.0,0,0,153.4625,S,First,woman,False,C,Southampton,yes,True
+0,3,female,39.0,1,5,31.275,S,Third,woman,False,,Southampton,no,False
+0,3,male,,0,0,7.05,S,Third,man,True,,Southampton,no,True
+1,3,female,,1,0,15.5,Q,Third,woman,False,,Queenstown,yes,False
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+0,3,male,35.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,2,female,24.0,1,2,65.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,34.0,1,1,14.4,S,Third,man,True,,Southampton,no,False
+0,3,female,26.0,1,0,16.1,S,Third,woman,False,,Southampton,no,False
+1,2,female,4.0,2,1,39.0,S,Second,child,False,F,Southampton,yes,False
+0,2,male,26.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,3,male,27.0,1,0,14.4542,C,Third,man,True,,Cherbourg,no,False
+1,1,male,42.0,1,0,52.5542,S,First,man,True,D,Southampton,yes,False
+1,3,male,20.0,1,1,15.7417,C,Third,man,True,,Cherbourg,yes,False
+0,3,male,21.0,0,0,7.8542,S,Third,man,True,,Southampton,no,True
+0,3,male,21.0,0,0,16.1,S,Third,man,True,,Southampton,no,True
+0,1,male,61.0,0,0,32.3208,S,First,man,True,D,Southampton,no,True
+0,2,male,57.0,0,0,12.35,Q,Second,man,True,,Queenstown,no,True
+1,1,female,21.0,0,0,77.9583,S,First,woman,False,D,Southampton,yes,True
+0,3,male,26.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,7.7333,Q,Third,man,True,,Queenstown,no,True
+1,1,male,80.0,0,0,30.0,S,First,man,True,A,Southampton,yes,True
+0,3,male,51.0,0,0,7.0542,S,Third,man,True,,Southampton,no,True
+1,1,male,32.0,0,0,30.5,C,First,man,True,B,Cherbourg,yes,True
+0,1,male,,0,0,0.0,S,First,man,True,,Southampton,no,True
+0,3,female,9.0,3,2,27.9,S,Third,child,False,,Southampton,no,False
+1,2,female,28.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+0,3,male,32.0,0,0,7.925,S,Third,man,True,,Southampton,no,True
+0,2,male,31.0,1,1,26.25,S,Second,man,True,,Southampton,no,False
+0,3,female,41.0,0,5,39.6875,S,Third,woman,False,,Southampton,no,False
+0,3,male,,1,0,16.1,S,Third,man,True,,Southampton,no,False
+0,3,male,20.0,0,0,7.8542,S,Third,man,True,,Southampton,no,True
+1,1,female,24.0,0,0,69.3,C,First,woman,False,B,Cherbourg,yes,True
+0,3,female,2.0,3,2,27.9,S,Third,child,False,,Southampton,no,False
+1,3,male,,0,0,56.4958,S,Third,man,True,,Southampton,yes,True
+1,3,female,0.75,2,1,19.2583,C,Third,child,False,,Cherbourg,yes,False
+1,1,male,48.0,1,0,76.7292,C,First,man,True,D,Cherbourg,yes,False
+0,3,male,19.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,1,male,56.0,0,0,35.5,C,First,man,True,A,Cherbourg,yes,True
+0,3,male,,0,0,7.55,S,Third,man,True,,Southampton,no,True
+1,3,female,23.0,0,0,7.55,S,Third,woman,False,,Southampton,yes,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,2,female,18.0,0,1,23.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,21.0,0,0,8.4333,S,Third,man,True,,Southampton,no,True
+1,3,female,,0,0,7.8292,Q,Third,woman,False,,Queenstown,yes,True
+0,3,female,18.0,0,0,6.75,Q,Third,woman,False,,Queenstown,no,True
+0,2,male,24.0,2,0,73.5,S,Second,man,True,,Southampton,no,False
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,female,32.0,1,1,15.5,Q,Third,woman,False,,Queenstown,no,False
+0,2,male,23.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,1,male,58.0,0,2,113.275,C,First,man,True,D,Cherbourg,no,False
+1,1,male,50.0,2,0,133.65,S,First,man,True,,Southampton,yes,False
+0,3,male,40.0,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+0,1,male,47.0,0,0,25.5875,S,First,man,True,E,Southampton,no,True
+0,3,male,36.0,0,0,7.4958,S,Third,man,True,,Southampton,no,True
+1,3,male,20.0,1,0,7.925,S,Third,man,True,,Southampton,yes,False
+0,2,male,32.0,2,0,73.5,S,Second,man,True,,Southampton,no,False
+0,2,male,25.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,male,,0,0,7.775,S,Third,man,True,,Southampton,no,True
+0,3,male,43.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,1,female,,1,0,52.0,S,First,woman,False,C,Southampton,yes,False
+1,2,female,40.0,1,1,39.0,S,Second,woman,False,,Southampton,yes,False
+0,1,male,31.0,1,0,52.0,S,First,man,True,B,Southampton,no,False
+0,2,male,70.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+1,2,male,31.0,0,0,13.0,S,Second,man,True,,Southampton,yes,True
+0,2,male,,0,0,0.0,S,Second,man,True,,Southampton,no,True
+0,3,male,18.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+0,3,male,24.5,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,3,female,18.0,0,0,9.8417,S,Third,woman,False,,Southampton,yes,True
+0,3,female,43.0,1,6,46.9,S,Third,woman,False,,Southampton,no,False
+1,1,male,36.0,0,1,512.3292,C,First,man,True,B,Cherbourg,yes,False
+0,3,female,,0,0,8.1375,Q,Third,woman,False,,Queenstown,no,True
+1,1,male,27.0,0,0,76.7292,C,First,man,True,D,Cherbourg,yes,True
+0,3,male,20.0,0,0,9.225,S,Third,man,True,,Southampton,no,True
+0,3,male,14.0,5,2,46.9,S,Third,child,False,,Southampton,no,False
+0,2,male,60.0,1,1,39.0,S,Second,man,True,,Southampton,no,False
+0,2,male,25.0,1,2,41.5792,C,Second,man,True,,Cherbourg,no,False
+0,3,male,14.0,4,1,39.6875,S,Third,child,False,,Southampton,no,False
+0,3,male,19.0,0,0,10.1708,S,Third,man,True,,Southampton,no,True
+0,3,male,18.0,0,0,7.7958,S,Third,man,True,,Southampton,no,True
+1,1,female,15.0,0,1,211.3375,S,First,child,False,B,Southampton,yes,False
+1,1,male,31.0,1,0,57.0,S,First,man,True,B,Southampton,yes,False
+1,3,female,4.0,0,1,13.4167,C,Third,child,False,,Cherbourg,yes,False
+1,3,male,,0,0,56.4958,S,Third,man,True,,Southampton,yes,True
+0,3,male,25.0,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+0,1,male,60.0,0,0,26.55,S,First,man,True,,Southampton,no,True
+0,2,male,52.0,0,0,13.5,S,Second,man,True,,Southampton,no,True
+0,3,male,44.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,3,female,,0,0,7.7333,Q,Third,woman,False,,Queenstown,yes,True
+0,1,male,49.0,1,1,110.8833,C,First,man,True,C,Cherbourg,no,False
+0,3,male,42.0,0,0,7.65,S,Third,man,True,F,Southampton,no,True
+1,1,female,18.0,1,0,227.525,C,First,woman,False,C,Cherbourg,yes,False
+1,1,male,35.0,0,0,26.2875,S,First,man,True,E,Southampton,yes,True
+0,3,female,18.0,0,1,14.4542,C,Third,woman,False,,Cherbourg,no,False
+0,3,male,25.0,0,0,7.7417,Q,Third,man,True,,Queenstown,no,True
+0,3,male,26.0,1,0,7.8542,S,Third,man,True,,Southampton,no,False
+0,2,male,39.0,0,0,26.0,S,Second,man,True,,Southampton,no,True
+1,2,female,45.0,0,0,13.5,S,Second,woman,False,,Southampton,yes,True
+1,1,male,42.0,0,0,26.2875,S,First,man,True,E,Southampton,yes,True
+1,1,female,22.0,0,0,151.55,S,First,woman,False,,Southampton,yes,True
+1,3,male,,1,1,15.2458,C,Third,man,True,,Cherbourg,yes,False
+1,1,female,24.0,0,0,49.5042,C,First,woman,False,C,Cherbourg,yes,True
+0,1,male,,0,0,26.55,S,First,man,True,C,Southampton,no,True
+1,1,male,48.0,1,0,52.0,S,First,man,True,C,Southampton,yes,False
+0,3,male,29.0,0,0,9.4833,S,Third,man,True,,Southampton,no,True
+0,2,male,52.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,male,19.0,0,0,7.65,S,Third,man,True,F,Southampton,no,True
+1,1,female,38.0,0,0,227.525,C,First,woman,False,C,Cherbourg,yes,True
+1,2,female,27.0,0,0,10.5,S,Second,woman,False,E,Southampton,yes,True
+0,3,male,,0,0,15.5,Q,Third,man,True,,Queenstown,no,True
+0,3,male,33.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+1,2,female,6.0,0,1,33.0,S,Second,child,False,,Southampton,yes,False
+0,3,male,17.0,1,0,7.0542,S,Third,man,True,,Southampton,no,False
+0,2,male,34.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,2,male,50.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,1,male,27.0,1,0,53.1,S,First,man,True,E,Southampton,yes,False
+0,3,male,20.0,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+1,2,female,30.0,3,0,21.0,S,Second,woman,False,,Southampton,yes,False
+1,3,female,,0,0,7.7375,Q,Third,woman,False,,Queenstown,yes,True
+0,2,male,25.0,1,0,26.0,S,Second,man,True,,Southampton,no,False
+0,3,female,25.0,1,0,7.925,S,Third,woman,False,,Southampton,no,False
+1,1,female,29.0,0,0,211.3375,S,First,woman,False,B,Southampton,yes,True
+0,3,male,11.0,0,0,18.7875,C,Third,child,False,,Cherbourg,no,True
+0,2,male,,0,0,0.0,S,Second,man,True,,Southampton,no,True
+0,2,male,23.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,2,male,23.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+0,3,male,28.5,0,0,16.1,S,Third,man,True,,Southampton,no,True
+0,3,female,48.0,1,3,34.375,S,Third,woman,False,,Southampton,no,False
+1,1,male,35.0,0,0,512.3292,C,First,man,True,B,Cherbourg,yes,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,1,male,,0,0,30.0,S,First,man,True,D,Southampton,yes,True
+0,1,male,36.0,1,0,78.85,S,First,man,True,C,Southampton,no,False
+1,1,female,21.0,2,2,262.375,C,First,woman,False,B,Cherbourg,yes,False
+0,3,male,24.0,1,0,16.1,S,Third,man,True,,Southampton,no,False
+1,3,male,31.0,0,0,7.925,S,Third,man,True,,Southampton,yes,True
+0,1,male,70.0,1,1,71.0,S,First,man,True,B,Southampton,no,False
+0,3,male,16.0,1,1,20.25,S,Third,man,True,,Southampton,no,False
+1,2,female,30.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+0,1,male,19.0,1,0,53.1,S,First,man,True,D,Southampton,no,False
+0,3,male,31.0,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+1,2,female,4.0,1,1,23.0,S,Second,child,False,,Southampton,yes,False
+1,3,male,6.0,0,1,12.475,S,Third,child,False,E,Southampton,yes,False
+0,3,male,33.0,0,0,9.5,S,Third,man,True,,Southampton,no,True
+0,3,male,23.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,2,female,48.0,1,2,65.0,S,Second,woman,False,,Southampton,yes,False
+1,2,male,0.67,1,1,14.5,S,Second,child,False,,Southampton,yes,False
+0,3,male,28.0,0,0,7.7958,S,Third,man,True,,Southampton,no,True
+0,2,male,18.0,0,0,11.5,S,Second,man,True,,Southampton,no,True
+0,3,male,34.0,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,1,female,33.0,0,0,86.5,S,First,woman,False,B,Southampton,yes,True
+0,3,male,,0,0,14.5,S,Third,man,True,,Southampton,no,True
+0,3,male,41.0,0,0,7.125,S,Third,man,True,,Southampton,no,True
+1,3,male,20.0,0,0,7.2292,C,Third,man,True,,Cherbourg,yes,True
+1,1,female,36.0,1,2,120.0,S,First,woman,False,B,Southampton,yes,False
+0,3,male,16.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+1,1,female,51.0,1,0,77.9583,S,First,woman,False,D,Southampton,yes,False
+0,1,male,,0,0,39.6,C,First,man,True,,Cherbourg,no,True
+0,3,female,30.5,0,0,7.75,Q,Third,woman,False,,Queenstown,no,True
+0,3,male,,1,0,24.15,Q,Third,man,True,,Queenstown,no,False
+0,3,male,32.0,0,0,8.3625,S,Third,man,True,,Southampton,no,True
+0,3,male,24.0,0,0,9.5,S,Third,man,True,,Southampton,no,True
+0,3,male,48.0,0,0,7.8542,S,Third,man,True,,Southampton,no,True
+0,2,female,57.0,0,0,10.5,S,Second,woman,False,E,Southampton,no,True
+0,3,male,,0,0,7.225,C,Third,man,True,,Cherbourg,no,True
+1,2,female,54.0,1,3,23.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,18.0,0,0,7.75,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,7.75,Q,Third,man,True,F,Queenstown,no,True
+1,3,female,5.0,0,0,12.475,S,Third,child,False,,Southampton,yes,True
+0,3,male,,0,0,7.7375,Q,Third,man,True,,Queenstown,no,True
+1,1,female,43.0,0,1,211.3375,S,First,woman,False,B,Southampton,yes,False
+1,3,female,13.0,0,0,7.2292,C,Third,child,False,,Cherbourg,yes,True
+1,1,female,17.0,1,0,57.0,S,First,woman,False,B,Southampton,yes,False
+0,1,male,29.0,0,0,30.0,S,First,man,True,D,Southampton,no,True
+0,3,male,,1,2,23.45,S,Third,man,True,,Southampton,no,False
+0,3,male,25.0,0,0,7.05,S,Third,man,True,,Southampton,no,True
+0,3,male,25.0,0,0,7.25,S,Third,man,True,,Southampton,no,True
+1,3,female,18.0,0,0,7.4958,S,Third,woman,False,,Southampton,yes,True
+0,3,male,8.0,4,1,29.125,Q,Third,child,False,,Queenstown,no,False
+1,3,male,1.0,1,2,20.575,S,Third,child,False,,Southampton,yes,False
+0,1,male,46.0,0,0,79.2,C,First,man,True,B,Cherbourg,no,True
+0,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,no,True
+0,2,male,16.0,0,0,26.0,S,Second,man,True,,Southampton,no,True
+0,3,female,,8,2,69.55,S,Third,woman,False,,Southampton,no,False
+0,1,male,,0,0,30.6958,C,First,man,True,,Cherbourg,no,True
+0,3,male,25.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,2,male,39.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,1,female,49.0,0,0,25.9292,S,First,woman,False,D,Southampton,yes,True
+1,3,female,31.0,0,0,8.6833,S,Third,woman,False,,Southampton,yes,True
+0,3,male,30.0,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+0,3,female,30.0,1,1,24.15,S,Third,woman,False,,Southampton,no,False
+0,2,male,34.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,2,female,31.0,1,1,26.25,S,Second,woman,False,,Southampton,yes,False
+1,1,male,11.0,1,2,120.0,S,First,child,False,B,Southampton,yes,False
+1,3,male,0.42,0,1,8.5167,C,Third,child,False,,Cherbourg,yes,False
+1,3,male,27.0,0,0,6.975,S,Third,man,True,,Southampton,yes,True
+0,3,male,31.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+0,1,male,39.0,0,0,0.0,S,First,man,True,A,Southampton,no,True
+0,3,female,18.0,0,0,7.775,S,Third,woman,False,,Southampton,no,True
+0,2,male,39.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,1,female,33.0,1,0,53.1,S,First,woman,False,E,Southampton,yes,False
+0,3,male,26.0,0,0,7.8875,S,Third,man,True,,Southampton,no,True
+0,3,male,39.0,0,0,24.15,S,Third,man,True,,Southampton,no,True
+0,2,male,35.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,3,female,6.0,4,2,31.275,S,Third,child,False,,Southampton,no,False
+0,3,male,30.5,0,0,8.05,S,Third,man,True,,Southampton,no,True
+0,1,male,,0,0,0.0,S,First,man,True,B,Southampton,no,True
+0,3,female,23.0,0,0,7.925,S,Third,woman,False,,Southampton,no,True
+0,2,male,31.0,1,1,37.0042,C,Second,man,True,,Cherbourg,no,False
+0,3,male,43.0,0,0,6.45,S,Third,man,True,,Southampton,no,True
+0,3,male,10.0,3,2,27.9,S,Third,child,False,,Southampton,no,False
+1,1,female,52.0,1,1,93.5,S,First,woman,False,B,Southampton,yes,False
+1,3,male,27.0,0,0,8.6625,S,Third,man,True,,Southampton,yes,True
+0,1,male,38.0,0,0,0.0,S,First,man,True,,Southampton,no,True
+1,3,female,27.0,0,1,12.475,S,Third,woman,False,E,Southampton,yes,False
+0,3,male,2.0,4,1,39.6875,S,Third,child,False,,Southampton,no,False
+0,3,male,,0,0,6.95,Q,Third,man,True,,Queenstown,no,True
+0,3,male,,0,0,56.4958,S,Third,man,True,,Southampton,no,True
+1,2,male,1.0,0,2,37.0042,C,Second,child,False,,Cherbourg,yes,False
+1,3,male,,0,0,7.75,Q,Third,man,True,,Queenstown,yes,True
+1,1,female,62.0,0,0,80.0,,First,woman,False,B,,yes,True
+1,3,female,15.0,1,0,14.4542,C,Third,child,False,,Cherbourg,yes,False
+1,2,male,0.83,1,1,18.75,S,Second,child,False,,Southampton,yes,False
+0,3,male,,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+0,3,male,23.0,0,0,7.8542,S,Third,man,True,,Southampton,no,True
+0,3,male,18.0,0,0,8.3,S,Third,man,True,,Southampton,no,True
+1,1,female,39.0,1,1,83.1583,C,First,woman,False,E,Cherbourg,yes,False
+0,3,male,21.0,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,8.05,S,Third,man,True,,Southampton,no,True
+1,3,male,32.0,0,0,56.4958,S,Third,man,True,,Southampton,yes,True
+1,1,male,,0,0,29.7,C,First,man,True,C,Cherbourg,yes,True
+0,3,male,20.0,0,0,7.925,S,Third,man,True,,Southampton,no,True
+0,2,male,16.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+1,1,female,30.0,0,0,31.0,C,First,woman,False,,Cherbourg,yes,True
+0,3,male,34.5,0,0,6.4375,C,Third,man,True,,Cherbourg,no,True
+0,3,male,17.0,0,0,8.6625,S,Third,man,True,,Southampton,no,True
+0,3,male,42.0,0,0,7.55,S,Third,man,True,,Southampton,no,True
+0,3,male,,8,2,69.55,S,Third,man,True,,Southampton,no,False
+0,3,male,35.0,0,0,7.8958,C,Third,man,True,,Cherbourg,no,True
+0,2,male,28.0,0,1,33.0,S,Second,man,True,,Southampton,no,False
+1,1,female,,1,0,89.1042,C,First,woman,False,C,Cherbourg,yes,False
+0,3,male,4.0,4,2,31.275,S,Third,child,False,,Southampton,no,False
+0,3,male,74.0,0,0,7.775,S,Third,man,True,,Southampton,no,True
+0,3,female,9.0,1,1,15.2458,C,Third,child,False,,Cherbourg,no,False
+1,1,female,16.0,0,1,39.4,S,First,woman,False,D,Southampton,yes,False
+0,2,female,44.0,1,0,26.0,S,Second,woman,False,,Southampton,no,False
+1,3,female,18.0,0,1,9.35,S,Third,woman,False,,Southampton,yes,False
+1,1,female,45.0,1,1,164.8667,S,First,woman,False,,Southampton,yes,False
+1,1,male,51.0,0,0,26.55,S,First,man,True,E,Southampton,yes,True
+1,3,female,24.0,0,3,19.2583,C,Third,woman,False,,Cherbourg,yes,False
+0,3,male,,0,0,7.2292,C,Third,man,True,,Cherbourg,no,True
+0,3,male,41.0,2,0,14.1083,S,Third,man,True,,Southampton,no,False
+0,2,male,21.0,1,0,11.5,S,Second,man,True,,Southampton,no,False
+1,1,female,48.0,0,0,25.9292,S,First,woman,False,D,Southampton,yes,True
+0,3,female,,8,2,69.55,S,Third,woman,False,,Southampton,no,False
+0,2,male,24.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,2,female,42.0,0,0,13.0,S,Second,woman,False,,Southampton,yes,True
+1,2,female,27.0,1,0,13.8583,C,Second,woman,False,,Cherbourg,yes,False
+0,1,male,31.0,0,0,50.4958,S,First,man,True,A,Southampton,no,True
+0,3,male,,0,0,9.5,S,Third,man,True,,Southampton,no,True
+1,3,male,4.0,1,1,11.1333,S,Third,child,False,,Southampton,yes,False
+0,3,male,26.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,1,female,47.0,1,1,52.5542,S,First,woman,False,D,Southampton,yes,False
+0,1,male,33.0,0,0,5.0,S,First,man,True,B,Southampton,no,True
+0,3,male,47.0,0,0,9.0,S,Third,man,True,,Southampton,no,True
+1,2,female,28.0,1,0,24.0,C,Second,woman,False,,Cherbourg,yes,False
+1,3,female,15.0,0,0,7.225,C,Third,child,False,,Cherbourg,yes,True
+0,3,male,20.0,0,0,9.8458,S,Third,man,True,,Southampton,no,True
+0,3,male,19.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,male,,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+1,1,female,56.0,0,1,83.1583,C,First,woman,False,C,Cherbourg,yes,False
+1,2,female,25.0,0,1,26.0,S,Second,woman,False,,Southampton,yes,False
+0,3,male,33.0,0,0,7.8958,S,Third,man,True,,Southampton,no,True
+0,3,female,22.0,0,0,10.5167,S,Third,woman,False,,Southampton,no,True
+0,2,male,28.0,0,0,10.5,S,Second,man,True,,Southampton,no,True
+0,3,male,25.0,0,0,7.05,S,Third,man,True,,Southampton,no,True
+0,3,female,39.0,0,5,29.125,Q,Third,woman,False,,Queenstown,no,False
+0,2,male,27.0,0,0,13.0,S,Second,man,True,,Southampton,no,True
+1,1,female,19.0,0,0,30.0,S,First,woman,False,B,Southampton,yes,True
+0,3,female,,1,2,23.45,S,Third,woman,False,,Southampton,no,False
+1,1,male,26.0,0,0,30.0,C,First,man,True,C,Cherbourg,yes,True
+0,3,male,32.0,0,0,7.75,Q,Third,man,True,,Queenstown,no,True

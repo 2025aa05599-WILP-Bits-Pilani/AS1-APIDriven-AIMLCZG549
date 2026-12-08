@@ -1,8 +1,8 @@
 {
   "_metadata": {
-    "generated_at": "2026-11-27T08:46:43Z",
+    "generated_at": "2026-12-07T07:19:43Z",
     "base_url": "http://localhost:8080",
-    "mode": "MOCK",
+    "mode": "LIVE",
     "assignment": "AIMLCZG549 Activity 3.1\u20133.3"
   },
   "call_1_GET_api_v1_health": {
@@ -16,17 +16,25 @@
       "User-Agent": "AIMLCZG549-Assignment/1.0"
     },
     "status_code": 200,
-    "source": "MOCK",
+    "source": "LIVE",
     "response": {
+      "dag_processor": {
+        "latest_dag_processor_heartbeat": null,
+        "status": null
+      },
       "metadatabase": {
         "status": "healthy"
       },
       "scheduler": {
-        "status": "healthy",
-        "latest_scheduler_heartbeat": "2026-11-27T08:00:00+00:00"
+        "latest_scheduler_heartbeat": "2026-12-07T07:19:42.963408+00:00",
+        "status": "healthy"
+      },
+      "triggerer": {
+        "latest_triggerer_heartbeat": null,
+        "status": null
       }
     },
-    "retrieved_at": "2026-11-27T08:46:43.296586+00:00"
+    "retrieved_at": "2026-12-07T07:19:43.330817+00:00"
   },
   "call_2_GET_api_v1_dags": {
     "description": "List All DAGs",
@@ -39,25 +47,31 @@
       "User-Agent": "AIMLCZG549-Assignment/1.0"
     },
     "status_code": 200,
-    "source": "MOCK",
+    "source": "LIVE",
     "response": {
       "dags": [
         {
+          "dag_display_name": "data_pipeline_dag",
           "dag_id": "data_pipeline_dag",
-          "description": "Titanic data pipeline \u2013 ingestion, preprocessing, EDA",
-          "file_token": "Ii91c3Ivy2RhdGFfcGlwZWxpbmVfZGFnLnB5Ig.Z0Vz3A",
-          "fileloc": "/opt/airflow/dags/data_pipeline_dag.py",
+          "default_view": "grid",
+          "description": "AIMLCZG549 Activity 1.5 \u2014 DataOps: Titanic ML Data Pipeline. Ingests, preprocesses, and analyses the Titanic dataset on a 2-minute cadence. Compatible with GCP Cloud Composer 2.x.",
+          "file_token": ".eJxFi8sKwjAQRX8ldKWLOPgEl7UFKVgpVDduSmgGOzRNSiYp-PcGXLi5cM_hZPBk9AxeLWS1V6PiOEYfBoLS9XFCGxjqB_aDvFDghoyyBC1OyAG93EPeVKL0tKAVhXFRi7sK6YnWmRjIWRardit3py6v6lvxuh4P5zXkCaXw18m_Aa3enCaobqYZDVnsEtrMn-wL2P86Aw.QUkVcSJth9JIbArv1izm3OD-QEs",
+          "fileloc": "/Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/dags/data_pipeline_dag.py",
           "has_import_errors": false,
           "has_task_concurrency_limits": false,
           "is_active": true,
-          "is_paused": false,
+          "is_paused": true,
           "is_subdag": false,
           "last_expired": null,
-          "last_parsed_time": "2026-11-27T07:58:12.345678+00:00",
+          "last_parsed_time": "2026-12-07T07:19:22.664785+00:00",
           "last_pickled": null,
-          "max_active_runs": 16,
-          "next_dagrun": "2026-11-27T08:02:00+00:00",
-          "next_dagrun_create_after": "2026-11-27T08:04:00+00:00",
+          "max_active_runs": 1,
+          "max_active_tasks": 16,
+          "max_consecutive_failed_dag_runs": 0,
+          "next_dagrun": "2026-12-07T06:32:00+00:00",
+          "next_dagrun_create_after": null,
+          "next_dagrun_data_interval_end": "2026-12-07T06:34:00+00:00",
+          "next_dagrun_data_interval_start": "2026-12-07T06:32:00+00:00",
           "owners": [
             "airflow"
           ],
@@ -67,39 +81,27 @@
             "__type": "CronExpression",
             "value": "*/2 * * * *"
           },
+          "scheduler_lock": null,
           "tags": [
             {
-              "name": "BITS-Pilani"
+              "name": "dataops"
             },
             {
-              "name": "ML-Pipeline"
-            }
-          ],
-          "timezone": "UTC"
-        },
-        {
-          "dag_id": "example_bash_operator",
-          "description": "Example DAG that demonstrates a simple BashOperator.",
-          "is_active": true,
-          "is_paused": true,
-          "owners": [
-            "airflow"
-          ],
-          "schedule_interval": {
-            "__type": "CronExpression",
-            "value": "@daily"
-          },
-          "tags": [
+              "name": "bits-pilani"
+            },
             {
-              "name": "example"
+              "name": "ml-pipeline"
+            },
+            {
+              "name": "titanic"
             }
           ],
-          "timezone": "UTC"
+          "timetable_description": "Every 2 minutes"
         }
       ],
-      "total_entries": 2
+      "total_entries": 1
     },
-    "retrieved_at": "2026-11-27T08:46:43.501762+00:00"
+    "retrieved_at": "2026-12-07T07:19:43.600113+00:00"
   },
   "call_3_GET_api_v1_dags_data_pipeline_dag_dagRuns": {
     "description": "DAG Runs for data_pipeline_dag",
@@ -112,55 +114,45 @@
       "User-Agent": "AIMLCZG549-Assignment/1.0"
     },
     "status_code": 200,
-    "source": "MOCK",
+    "source": "LIVE",
     "response": {
       "dag_runs": [
         {
           "conf": {},
           "dag_id": "data_pipeline_dag",
-          "dag_run_id": "scheduled__2026-11-27T08:00:00+00:00",
-          "data_interval_end": "2026-11-27T08:02:00+00:00",
-          "data_interval_start": "2026-11-27T08:00:00+00:00",
-          "end_date": "2026-11-27T08:00:47.123456+00:00",
-          "execution_date": "2026-11-27T08:00:00+00:00",
+          "dag_run_id": "manual__2026-12-07T06:29:28.472284+00:00",
+          "data_interval_end": "2026-12-07T06:28:00+00:00",
+          "data_interval_start": "2026-12-07T06:26:00+00:00",
+          "end_date": "2026-12-07T06:29:49.732746+00:00",
+          "execution_date": "2026-12-07T06:29:28.472284+00:00",
           "external_trigger": false,
-          "last_scheduling_decision": "2026-11-27T08:00:45.000000+00:00",
-          "logical_date": "2026-11-27T08:00:00+00:00",
+          "last_scheduling_decision": "2026-12-07T06:29:49.731498+00:00",
+          "logical_date": "2026-12-07T06:29:28.472284+00:00",
           "note": null,
-          "run_type": "scheduled",
-          "start_date": "2026-11-27T08:00:12.000000+00:00",
+          "run_type": "manual",
+          "start_date": "2026-12-07T06:29:28.472284+00:00",
           "state": "success"
         },
         {
           "conf": {},
           "dag_id": "data_pipeline_dag",
-          "dag_run_id": "scheduled__2026-11-27T07:58:00+00:00",
-          "data_interval_end": "2026-11-27T08:00:00+00:00",
-          "data_interval_start": "2026-11-27T07:58:00+00:00",
-          "end_date": "2026-11-27T07:58:51.000000+00:00",
-          "execution_date": "2026-11-27T07:58:00+00:00",
-          "external_trigger": false,
-          "run_type": "scheduled",
-          "start_date": "2026-11-27T07:58:10.000000+00:00",
-          "state": "success"
-        },
-        {
-          "conf": {},
-          "dag_id": "data_pipeline_dag",
-          "dag_run_id": "scheduled__2026-11-27T07:56:00+00:00",
-          "data_interval_end": "2026-11-27T07:58:00+00:00",
-          "data_interval_start": "2026-11-27T07:56:00+00:00",
-          "end_date": "2026-11-27T07:56:49.000000+00:00",
-          "execution_date": "2026-11-27T07:56:00+00:00",
-          "external_trigger": false,
-          "run_type": "scheduled",
-          "start_date": "2026-11-27T07:56:11.000000+00:00",
-          "state": "failed"
+          "dag_run_id": "manual__2026-12-07T06:34:23+00:00",
+          "data_interval_end": "2026-12-07T06:34:00+00:00",
+          "data_interval_start": "2026-12-07T06:32:00+00:00",
+          "end_date": null,
+          "execution_date": "2026-12-07T06:34:23+00:00",
+          "external_trigger": true,
+          "last_scheduling_decision": null,
+          "logical_date": "2026-12-07T06:34:23+00:00",
+          "note": null,
+          "run_type": "manual",
+          "start_date": null,
+          "state": "queued"
         }
       ],
-      "total_entries": 3
+      "total_entries": 2
     },
-    "retrieved_at": "2026-11-27T08:46:43.707323+00:00"
+    "retrieved_at": "2026-12-07T07:19:43.868498+00:00"
   },
   "call_4_GET_api_v1_dags_data_pipeline_dag_tasks": {
     "description": "Tasks in data_pipeline_dag",
@@ -173,7 +165,7 @@
       "User-Agent": "AIMLCZG549-Assignment/1.0"
     },
     "status_code": 200,
-    "source": "MOCK",
+    "source": "LIVE",
     "response": {
       "tasks": [
         {
@@ -181,93 +173,171 @@
             "class_name": "PythonOperator",
             "module_path": "airflow.operators.python"
           },
-          "dag_id": "data_pipeline_dag",
           "depends_on_past": false,
           "downstream_task_ids": [
             "task_preprocessing"
           ],
+          "end_date": null,
           "execution_timeout": null,
           "extra_links": [],
           "is_mapped": false,
           "operator_name": "PythonOperator",
           "owner": "airflow",
+          "params": {},
           "pool": "default_pool",
-          "pool_slots": 1,
-          "priority_weight": 1,
+          "pool_slots": 1.0,
+          "priority_weight": 1.0,
           "queue": "default",
-          "retries": 1,
+          "retries": 1.0,
           "retry_delay": {
             "__type": "TimeDelta",
             "days": 0,
-            "seconds": 300,
-            "microseconds": 0
+            "microseconds": 0,
+            "seconds": 60
           },
-          "task_id": "task_data_ingestion",
+          "retry_exponential_backoff": false,
+          "start_date": "2024-01-01T00:00:00+00:00",
           "task_display_name": "task_data_ingestion",
+          "task_id": "task_data_ingestion",
+          "template_fields": [
+            "templates_dict",
+            "op_args",
+            "op_kwargs"
+          ],
           "trigger_rule": "all_success",
           "ui_color": "#ffefeb",
           "ui_fgcolor": "#000",
-          "wait_for_downstream": false
+          "wait_for_downstream": false,
+          "weight_rule": "downstream"
         },
         {
           "class_ref": {
             "class_name": "PythonOperator",
             "module_path": "airflow.operators.python"
           },
-          "dag_id": "data_pipeline_dag",
-          "depends_on_past": false,
-          "downstream_task_ids": [
-            "task_eda"
-          ],
-          "operator_name": "PythonOperator",
-          "owner": "airflow",
-          "pool": "default_pool",
-          "pool_slots": 1,
-          "retries": 1,
-          "task_id": "task_preprocessing",
-          "task_display_name": "task_preprocessing",
-          "trigger_rule": "all_success"
-        },
-        {
-          "class_ref": {
-            "class_name": "PythonOperator",
-            "module_path": "airflow.operators.python"
-          },
-          "dag_id": "data_pipeline_dag",
           "depends_on_past": false,
           "downstream_task_ids": [
             "task_log_activity"
           ],
+          "end_date": null,
+          "execution_timeout": null,
+          "extra_links": [],
+          "is_mapped": false,
           "operator_name": "PythonOperator",
           "owner": "airflow",
+          "params": {},
           "pool": "default_pool",
-          "pool_slots": 1,
-          "retries": 1,
-          "task_id": "task_eda",
+          "pool_slots": 1.0,
+          "priority_weight": 1.0,
+          "queue": "default",
+          "retries": 1.0,
+          "retry_delay": {
+            "__type": "TimeDelta",
+            "days": 0,
+            "microseconds": 0,
+            "seconds": 60
+          },
+          "retry_exponential_backoff": false,
+          "start_date": "2024-01-01T00:00:00+00:00",
           "task_display_name": "task_eda",
-          "trigger_rule": "all_success"
+          "task_id": "task_eda",
+          "template_fields": [
+            "templates_dict",
+            "op_args",
+            "op_kwargs"
+          ],
+          "trigger_rule": "all_success",
+          "ui_color": "#ffefeb",
+          "ui_fgcolor": "#000",
+          "wait_for_downstream": false,
+          "weight_rule": "downstream"
         },
         {
           "class_ref": {
             "class_name": "PythonOperator",
             "module_path": "airflow.operators.python"
           },
-          "dag_id": "data_pipeline_dag",
           "depends_on_past": false,
           "downstream_task_ids": [],
+          "end_date": null,
+          "execution_timeout": null,
+          "extra_links": [],
+          "is_mapped": false,
           "operator_name": "PythonOperator",
           "owner": "airflow",
+          "params": {},
           "pool": "default_pool",
-          "pool_slots": 1,
-          "retries": 1,
-          "task_id": "task_log_activity",
+          "pool_slots": 1.0,
+          "priority_weight": 1.0,
+          "queue": "default",
+          "retries": 1.0,
+          "retry_delay": {
+            "__type": "TimeDelta",
+            "days": 0,
+            "microseconds": 0,
+            "seconds": 60
+          },
+          "retry_exponential_backoff": false,
+          "start_date": "2024-01-01T00:00:00+00:00",
           "task_display_name": "task_log_activity",
-          "trigger_rule": "all_success"
+          "task_id": "task_log_activity",
+          "template_fields": [
+            "templates_dict",
+            "op_args",
+            "op_kwargs"
+          ],
+          "trigger_rule": "all_success",
+          "ui_color": "#ffefeb",
+          "ui_fgcolor": "#000",
+          "wait_for_downstream": false,
+          "weight_rule": "downstream"
+        },
+        {
+          "class_ref": {
+            "class_name": "PythonOperator",
+            "module_path": "airflow.operators.python"
+          },
+          "depends_on_past": false,
+          "downstream_task_ids": [
+            "task_eda"
+          ],
+          "end_date": null,
+          "execution_timeout": null,
+          "extra_links": [],
+          "is_mapped": false,
+          "operator_name": "PythonOperator",
+          "owner": "airflow",
+          "params": {},
+          "pool": "default_pool",
+          "pool_slots": 1.0,
+          "priority_weight": 1.0,
+          "queue": "default",
+          "retries": 1.0,
+          "retry_delay": {
+            "__type": "TimeDelta",
+            "days": 0,
+            "microseconds": 0,
+            "seconds": 60
+          },
+          "retry_exponential_backoff": false,
+          "start_date": "2024-01-01T00:00:00+00:00",
+          "task_display_name": "task_preprocessing",
+          "task_id": "task_preprocessing",
+          "template_fields": [
+            "templates_dict",
+            "op_args",
+            "op_kwargs"
+          ],
+          "trigger_rule": "all_success",
+          "ui_color": "#ffefeb",
+          "ui_fgcolor": "#000",
+          "wait_for_downstream": false,
+          "weight_rule": "downstream"
         }
       ],
       "total_entries": 4
     },
-    "retrieved_at": "2026-11-27T08:46:43.914127+00:00"
+    "retrieved_at": "2026-12-07T07:19:44.131380+00:00"
   },
   "call_5_GET_api_v1_version": {
     "description": "Airflow Version Info",
@@ -280,11 +350,11 @@
       "User-Agent": "AIMLCZG549-Assignment/1.0"
     },
     "status_code": 200,
-    "source": "MOCK",
+    "source": "LIVE",
     "response": {
-      "git_version": "v2.8.1^0",
-      "version": "2.8.1"
+      "git_version": ".release:81845de9d95a733b4eb7826aaabe23ba9813eba3",
+      "version": "2.9.3"
     },
-    "retrieved_at": "2026-11-27T08:46:44.120250+00:00"
+    "retrieved_at": "2026-12-07T07:19:44.337721+00:00"
   }
 }

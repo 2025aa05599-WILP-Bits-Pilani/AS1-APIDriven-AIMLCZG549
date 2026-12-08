@@ -125,8 +125,12 @@ except Exception as e:
         df_raw = pd.read_csv(TITANIC_URL)
         log.info(f"  ✓ Downloaded from {TITANIC_URL}")
     except Exception as e2:
-        log.error(f"  Could not load dataset: {e2}")
-        sys.exit(1)
+        if os.path.exists(RAW_CSV):
+            df_raw = pd.read_csv(RAW_CSV)
+            log.warning(f"  Remote download failed ({e2}); loaded staged CSV {RAW_CSV}")
+        else:
+            log.error(f"  Could not load dataset: {e2}")
+            sys.exit(1)
 
 # Persist raw data
 df_raw.to_csv(RAW_CSV, index=False)
@@ -167,14 +171,14 @@ log.info(f"Categorical columns : {categorical_cols}")
 for col in numeric_cols:
     if df[col].isnull().sum() > 0:
         median_val = df[col].median()
-        df[col].fillna(median_val, inplace=True)
+        df[col] = df[col].fillna(median_val)
         log.info(f"  Imputed '{col}' (numeric)  → median = {median_val:.4f}")
 
 # Impute categorical with mode
 for col in categorical_cols:
     if df[col].isnull().sum() > 0:
         mode_val = df[col].mode()[0]
-        df[col].fillna(mode_val, inplace=True)
+        df[col] = df[col].fillna(mode_val)
         log.info(f"  Imputed '{col}' (categorical) → mode = '{mode_val}'")
 
 log.info(f"\nMissing values after imputation:\n{df.isnull().sum().to_string()}")
@@ -206,10 +210,10 @@ df_eda = df_raw.copy()
 # Re-impute for EDA copy
 for col in df_eda.select_dtypes(include=[np.number]).columns:
     if df_eda[col].isnull().sum() > 0:
-        df_eda[col].fillna(df_eda[col].median(), inplace=True)
+        df_eda[col] = df_eda[col].fillna(df_eda[col].median())
 for col in df_eda.select_dtypes(include=['object', 'category']).columns:
     if df_eda[col].isnull().sum() > 0:
-        df_eda[col].fillna(df_eda[col].mode()[0], inplace=True)
+        df_eda[col] = df_eda[col].fillna(df_eda[col].mode()[0])
 
 sns.set_theme(style="whitegrid", palette="muted")
 PNG_FILES: list[str] = []
@@ -319,8 +323,8 @@ log.info("\n── 1.4.6 Visualisations ──")
 
 # (a) Survival Countplot (univariate)
 fig, ax = plt.subplots(figsize=(6, 5))
-sns.countplot(data=df_eda, x='survived', ax=ax,
-              palette={0: '#d62728', 1: '#2ca02c'})
+sns.countplot(data=df_eda, x='survived', hue='survived', ax=ax,
+              palette={0: '#d62728', 1: '#2ca02c'}, legend=False)
 ax.set_title("Survival Count (Univariate)", fontsize=13, fontweight='bold')
 ax.set_xlabel("Survived  (0 = No, 1 = Yes)")
 ax.set_ylabel("Count")
@@ -347,7 +351,7 @@ ax.set_title("Age Distribution by Survival (Bivariate)", fontsize=13, fontweight
 ax.set_xlabel("Age (years)")
 ax.set_ylabel("Frequency")
 ax.legend()
-save_fig("age_distribution_by_survival.png")
+save_fig("age_vs_survival.png")
 
 # (d) Fare vs Age Scatter (bivariate, colored by survived)
 fig, ax = plt.subplots(figsize=(9, 6))
@@ -361,12 +365,12 @@ from matplotlib.patches import Patch
 legend_elements = [Patch(facecolor='#d62728', label='Did Not Survive'),
                    Patch(facecolor='#2ca02c', label='Survived')]
 ax.legend(handles=legend_elements)
-save_fig("fare_vs_age_scatter.png")
+save_fig("fare_vs_age.png")
 
 # (e) Feature Importance Bar Chart
 fig, ax = plt.subplots(figsize=(9, 5))
-sns.barplot(data=importance_df, x='importance', y='feature', ax=ax,
-            palette='viridis', orient='h')
+sns.barplot(data=importance_df, x='importance', y='feature', hue='feature', ax=ax,
+            palette='viridis', orient='h', legend=False)
 ax.set_title("Feature Importance (RandomForestClassifier)", fontsize=13, fontweight='bold')
 ax.set_xlabel("Importance Score")
 ax.set_ylabel("Feature")

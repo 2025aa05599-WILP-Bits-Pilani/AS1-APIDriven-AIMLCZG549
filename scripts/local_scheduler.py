@@ -71,12 +71,20 @@ def run_ingestion() -> int:
     Loads the Titanic dataset using seaborn and saves it to titanic.csv.
     Returns the number of records loaded.
     """
+    import pandas as pd
     import seaborn as sns
 
     _log("  [ingestion] Loading Titanic dataset from seaborn …")
-    df = sns.load_dataset("titanic")
     os.makedirs(DATA_DIR, exist_ok=True)
-    df.to_csv(RAW_CSV, index=False)
+    try:
+        df = sns.load_dataset("titanic")
+        df.to_csv(RAW_CSV, index=False)
+    except Exception as exc:
+        if os.path.exists(RAW_CSV):
+            df = pd.read_csv(RAW_CSV)
+            _log(f"  [ingestion] Remote load failed ({exc}); using staged {RAW_CSV}")
+        else:
+            raise
     _log(f"  [ingestion] Saved {len(df)} records → {RAW_CSV}")
     return len(df)
 
@@ -99,17 +107,18 @@ def run_preprocessing() -> int:
     numeric_cols = df.select_dtypes(include=[np.number]).columns.tolist()
     for col in numeric_cols:
         if df[col].isnull().any():
-            df[col].fillna(df[col].median(), inplace=True)
+            df[col] = df[col].fillna(df[col].median())
 
     # Impute categorical with mode
     cat_cols = df.select_dtypes(include=["object", "category"]).columns.tolist()
     for col in cat_cols:
         if df[col].isnull().any():
-            df[col].fillna(df[col].mode()[0], inplace=True)
+            df[col] = df[col].fillna(df[col].mode()[0])
 
-    # Normalize
+    # Normalize numeric feature columns (exclude target 'survived')
+    scale_cols = [c for c in numeric_cols if c != "survived"]
     scaler = MinMaxScaler()
-    df[numeric_cols] = scaler.fit_transform(df[numeric_cols])
+    df[scale_cols] = scaler.fit_transform(df[scale_cols])
 
     df.to_csv(CLEANED_CSV, index=False)
     _log(f"  [preprocessing] Cleaned {len(df)} records → {CLEANED_CSV}")
@@ -152,7 +161,8 @@ def run_eda():
 
     target_col = "survived" if "survived" in df_model.columns else None
     if target_col:
-        X = df_model.drop(columns=[target_col]).fillna(0)
+        leak_cols = [c for c in [target_col, "alive", "who", "class", "embark_town"] if c in df_model.columns]
+        X = df_model.drop(columns=leak_cols).fillna(0)
         y = df_model[target_col]
         rf = RandomForestClassifier(n_estimators=100, random_state=42)
         rf.fit(X, y)
@@ -206,13 +216,15 @@ def run_pipeline(run_number: int):
     records = 0
 
     records = run_ingestion()
-    tasks_completed.append("ingestion")
+    tasks_completed.append("task_data_ingestion")
 
     run_preprocessing()
-    tasks_completed.append("preprocessing")
+    tasks_completed.append("task_preprocessing")
 
     run_eda()
-    tasks_completed.append("eda")
+    tasks_completed.append("task_eda")
+
+    tasks_completed.append("task_log_activity")
 
     return tasks_completed, records
 

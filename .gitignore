@@ -28,6 +28,8 @@ share/python-wheels/
 # Virtual environments
 venv/
 .venv/
+.airflow-venv/
+airflow_home/
 env/
 .env
 

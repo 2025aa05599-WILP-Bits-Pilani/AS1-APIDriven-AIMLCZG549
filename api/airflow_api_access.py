@@ -272,17 +272,24 @@ def print_api_call(
         print(f"    {line}")
 
 
+def _http_session():
+    """Create a requests session that bypasses system proxies for localhost."""
+    s = requests.Session()
+    s.trust_env = False
+    return s
+
+
 def check_airflow_connection() -> bool:
     """Return True if local Airflow is reachable."""
     if not REQUESTS_AVAILABLE:
         return False
     try:
-        resp = requests.get(
+        resp = _http_session().get(
             f"{API_BASE}/health",
             auth=AUTH,
             timeout=TIMEOUT,
         )
-        return resp.status_code < 500
+        return resp.status_code == 200
     except Exception:
         return False
 
@@ -301,7 +308,7 @@ def make_request(
     if use_live and REQUESTS_AVAILABLE:
         try:
             url = f"{BASE_URL}{path}"
-            resp = requests.request(
+            resp = _http_session().request(
                 method,
                 url,
                 auth=AUTH,
@@ -414,7 +421,8 @@ def run_api_demo() -> None:
     total_dag_runs   = dag_runs_body.get("total_entries", "N/A")
     total_tasks      = tasks_body.get("total_entries", "N/A")
     pipeline_dag     = dags_body.get("dags", [{}])[0].get("dag_id", "N/A") if dags_body.get("dags") else "N/A"
-    schedule         = dags_body.get("dags", [{}])[0].get("schedule_interval", {}).get("value", "N/A") if dags_body.get("dags") else "N/A"
+    sched_obj        = dags_body.get("dags", [{}])[0].get("schedule_interval") if dags_body.get("dags") else None
+    schedule         = sched_obj.get("value", "N/A") if isinstance(sched_obj, dict) else (sched_obj or "N/A")
 
     col_w = [38, 30]
     h_detail = "Detail"

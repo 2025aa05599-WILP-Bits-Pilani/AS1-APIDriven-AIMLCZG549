@@ -579,10 +579,14 @@
   /* ------------------------------------------------------------------ */
   function updateDAGHighlight(data) {
     const taskMap = {
-      ingestion:    'dag-ingestion',
-      preprocessing:'dag-preprocessing',
-      eda:          'dag-eda',
-      log:          'dag-log',
+      ingestion: 'dag-ingestion',
+      task_data_ingestion: 'dag-ingestion',
+      preprocessing: 'dag-preprocessing',
+      task_preprocessing: 'dag-preprocessing',
+      eda: 'dag-eda',
+      task_eda: 'dag-eda',
+      log: 'dag-log',
+      task_log_activity: 'dag-log',
     };
     // Reset all
     Object.values(taskMap).forEach(id => {
@@ -591,7 +595,7 @@
     });
     if (!data.tasks_completed) return;
     data.tasks_completed.forEach(t => {
-      const id = taskMap[t] || taskMap[t.replace('_', '')];
+      const id = taskMap[t];
       const el = document.getElementById(id);
       if (el) el.classList.add(data.status === 'SUCCESS' ? 'success' : 'active');
     });

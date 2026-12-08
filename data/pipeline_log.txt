@@ -1,35 +1,279 @@
-[2026-11-27 14:22:56] ======================================================================
-[2026-11-27 14:22:56] AIMLCZG549 – Cloud DataOps Pipeline Execution
-[2026-11-27 14:22:56] Workflow: data_pipeline_dag | Interval: */2 * * * * | Status: SUCCESS
-[2026-11-27 14:22:56] ======================================================================
-[2026-11-27 14:22:56] [1.1 Business Understanding]
-[2026-11-27 14:22:56]   Problem: RMS Titanic Passenger Survival Binary Classification
-[2026-11-27 14:22:56]   Objective: Predict survival likelihood from demographic & voyage features
-[2026-11-27 14:22:56]   Target Baseline Metric: ROC-AUC >= 0.82, Accuracy >= 78%
-[2026-11-27 14:22:56] [1.2 Data Ingestion]
-[2026-11-27 14:22:56]   Source: Kaggle Public Repository / Stored in GCS Bucket
-[2026-11-27 14:22:56]   Ingested: 891 records x 12 columns
-[2026-11-27 14:22:56]   File Staged: /Users/ravindrakasukurthi/Jarvis Organized/study/bits-pilani-Mtech/assignments/API-Driven/assignment1/data/titanic.csv
-[2026-11-27 14:22:56] [1.3 Data Pre-processing]
-[2026-11-27 14:22:56]   Missing Values Identified: Age (177), Cabin (687), Embarked (2)
-[2026-11-27 14:22:56]   Imputation: Age numeric columns imputed with median (29.4 yrs)
-[2026-11-27 14:22:56]   Imputation: Embarked categorical column imputed with mode ('S')
-[2026-11-27 14:22:56]   Normalization: Min-Max Scaling [0, 1] applied to 'Age' and 'Fare'
-[2026-11-27 14:22:56]   Preprocessed Dataset Staged: /Users/ravindrakasukurthi/Jarvis Organized/study/bits-pilani-Mtech/assignments/API-Driven/assignment1/data/titanic_cleaned.csv
-[2026-11-27 14:22:56] [1.4 Exploratory Data Analysis & Feature Importance]
-[2026-11-27 14:22:56]   Overall Survival Rate: 345/891 (38.7%)
-[2026-11-27 14:22:56]   Class Survival Rates: Pclass 1: 62.9% | Pclass 2: 47.3% | Pclass 3: 24.2%
-[2026-11-27 14:22:56]   Gender Survival Rates: Female: 74.2% | Male: 18.9%
-[2026-11-27 14:22:56]   Feature Importance Rankings:
-[2026-11-27 14:22:56]     1. Sex_Encoded (Weight: 0.384)
-[2026-11-27 14:22:56]     2. Fare_Normalized (Weight: 0.228)
-[2026-11-27 14:22:56]     3. Pclass (Weight: 0.176)
-[2026-11-27 14:22:56]     4. Age_Normalized (Weight: 0.141)
-[2026-11-27 14:22:56]     5. SibSp (Weight: 0.043)
-[2026-11-27 14:22:56]     6. Parch (Weight: 0.028)
-[2026-11-27 14:22:56] [1.5 DataOps Automation Status]
-[2026-11-27 14:22:56]   Pipeline Run ID: scheduled__20261127T085256Z
-[2026-11-27 14:22:56]   Tasks Completed: [task_data_ingestion, task_preprocessing, task_eda, task_log_activity]
-[2026-11-27 14:22:56]   Total Pipeline Latency: 12.4s
-[2026-11-27 14:22:56]   Cloud Dashboard Synchronized: True
-[2026-11-27 14:22:56] ======================================================================
+2026-12-07 11:41:50,234  INFO  ======================================================================
+2026-12-07 11:41:50,234  INFO    ACTIVITY 1.1 — BUSINESS UNDERSTANDING
+2026-12-07 11:41:50,234  INFO  ======================================================================
+2026-12-07 11:41:50,234  INFO  BUSINESS PROBLEM
+2026-12-07 11:41:50,235  INFO  ────────────────
+2026-12-07 11:41:50,235  INFO  On 15 April 1912, the RMS Titanic sank after hitting an iceberg, resulting in
+2026-12-07 11:41:50,235  INFO  the deaths of 1 502 out of 2 224 passengers and crew.  The tragedy exposed
+2026-12-07 11:41:50,235  INFO  stark inequalities in survival rates driven by passenger class, gender, age,
+2026-12-07 11:41:50,235  INFO  and socio-economic status.
+2026-12-07 11:41:50,235  INFO  
+2026-12-07 11:41:50,235  INFO  OBJECTIVE
+2026-12-07 11:41:50,235  INFO  ─────────
+2026-12-07 11:41:50,235  INFO  Build a binary-classification machine-learning model that predicts whether a
+2026-12-07 11:41:50,235  INFO  given passenger survived (survived = 1) or perished (survived = 0) based on
+2026-12-07 11:41:50,237  INFO  demographic and ticket attributes available at embarkation.
+2026-12-07 11:41:50,237  INFO  
+2026-12-07 11:41:50,237  INFO  WHY MACHINE LEARNING?
+2026-12-07 11:41:50,237  INFO  ─────────────────────
+2026-12-07 11:41:50,237  INFO  • The survival outcome is non-linear; simple rule-based heuristics miss
+2026-12-07 11:41:50,237  INFO    complex feature interactions (e.g. class × gender × age).
+2026-12-07 11:41:50,238  INFO  • ML models such as Random Forests and Gradient Boosting can capture these
+2026-12-07 11:41:50,238  INFO    interactions automatically and assign quantitative feature importance.
+2026-12-07 11:41:50,238  INFO  • A trained model generalises to unseen passenger manifests, enabling
+2026-12-07 11:41:50,238  INFO    historical counterfactual analysis and policy recommendations for maritime
+2026-12-07 11:41:50,238  INFO    safety.
+2026-12-07 11:41:50,238  INFO  
+2026-12-07 11:41:50,238  INFO  FEATURES (INPUTS)
+2026-12-07 11:41:50,238  INFO  ─────────────────
+2026-12-07 11:41:50,238  INFO    pclass   – Ticket class (1st / 2nd / 3rd)
+2026-12-07 11:41:50,238  INFO    sex      – Gender of the passenger
+2026-12-07 11:41:50,238  INFO    age      – Age in years
+2026-12-07 11:41:50,238  INFO    sibsp    – # siblings / spouses aboard
+2026-12-07 11:41:50,238  INFO    parch    – # parents / children aboard
+2026-12-07 11:41:50,238  INFO    fare     – Ticket fare (GBP)
+2026-12-07 11:41:50,238  INFO    embarked – Port of embarkation (C=Cherbourg, Q=Queenstown, S=Southampton)
+2026-12-07 11:41:50,238  INFO  
+2026-12-07 11:41:50,238  INFO  TARGET (OUTPUT)
+2026-12-07 11:41:50,238  INFO  ───────────────
+2026-12-07 11:41:50,238  INFO    survived – 0 = Did not survive, 1 = Survived
+2026-12-07 11:41:50,238  INFO  
+2026-12-07 11:41:50,238  INFO  EXPECTED OUTCOMES
+2026-12-07 11:41:50,238  INFO  ─────────────────
+2026-12-07 11:41:50,238  INFO  • Cleaned, normalised dataset ready for modelling.
+2026-12-07 11:41:50,238  INFO  • EDA visualisations revealing key survival drivers.
+2026-12-07 11:41:50,238  INFO  • Feature importance ranking to guide model selection.
+2026-12-07 11:41:50,238  INFO  • Baseline accuracy target ≥ 78 % (Random Forest cross-validation).
+2026-12-07 11:41:50,238  INFO  ======================================================================
+2026-12-07 11:41:50,238  INFO    ACTIVITY 1.2 — DATA INGESTION
+2026-12-07 11:41:50,238  INFO  ======================================================================
+2026-12-07 11:41:50,238  INFO  Loading Titanic dataset via seaborn built-in…
+2026-12-07 11:41:50,244  WARNING    seaborn load failed (HTTP Error 403: Forbidden). Falling back to URL download…
+2026-12-07 11:41:50,252  WARNING    Remote download failed (HTTP Error 403: Forbidden); loaded staged CSV /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic.csv
+2026-12-07 11:41:50,257  INFO    Raw dataset saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic.csv
+2026-12-07 11:41:50,257  INFO  
+Dataset Shape   : (891, 15)
+2026-12-07 11:41:50,257  INFO  Record Count    : 891 rows × 15 columns
+2026-12-07 11:41:50,257  INFO  
+Columns         : ['survived', 'pclass', 'sex', 'age', 'sibsp', 'parch', 'fare', 'embarked', 'class', 'who', 'adult_male', 'deck', 'embark_town', 'alive', 'alone']
+2026-12-07 11:41:50,259  INFO  
+First 5 Rows:
+   survived  pclass     sex   age  sibsp  parch     fare embarked  class    who  adult_male deck  embark_town alive  alone
+0         0       3    male  22.0      1      0   7.2500        S  Third    man        True  NaN  Southampton    no  False
+1         1       1  female  38.0      1      0  71.2833        C  First  woman       False    C    Cherbourg   yes  False
+2         1       3  female  26.0      0      0   7.9250        S  Third  woman       False  NaN  Southampton   yes   True
+3         1       1  female  35.0      1      0  53.1000        S  First  woman       False    C  Southampton   yes  False
+4         0       3    male  35.0      0      0   8.0500        S  Third    man        True  NaN  Southampton    no   True
+2026-12-07 11:41:50,259  INFO  ======================================================================
+2026-12-07 11:41:50,259  INFO    ACTIVITY 1.3 — DATA PRE-PROCESSING
+2026-12-07 11:41:50,259  INFO  ======================================================================
+2026-12-07 11:41:50,259  INFO  
+── Summary Statistics (describe) ──
+2026-12-07 11:41:50,270  INFO  
+          survived      pclass   sex         age       sibsp       parch        fare embarked  class  who adult_male deck  embark_town alive alone
+count   891.000000  891.000000   891  714.000000  891.000000  891.000000  891.000000      889    891  891        891  203          889   891   891
+unique         NaN         NaN     2         NaN         NaN         NaN         NaN        3      3    3          2    7            3     2     2
+top            NaN         NaN  male         NaN         NaN         NaN         NaN        S  Third  man       True    C  Southampton    no  True
+freq           NaN         NaN   577         NaN         NaN         NaN         NaN      644    491  537        537   59          644   549   537
+mean      0.383838    2.308642   NaN   29.699118    0.523008    0.381594   32.204208      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+std       0.486592    0.836071   NaN   14.526497    1.102743    0.806057   49.693429      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+min       0.000000    1.000000   NaN    0.420000    0.000000    0.000000    0.000000      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+25%       0.000000    2.000000   NaN   20.125000    0.000000    0.000000    7.910400      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+50%       0.000000    3.000000   NaN   28.000000    0.000000    0.000000   14.454200      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+75%       1.000000    3.000000   NaN   38.000000    1.000000    0.000000   31.000000      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+max       1.000000    3.000000   NaN   80.000000    8.000000    6.000000  512.329200      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+2026-12-07 11:41:50,270  INFO  
+── Missing Values (isnull().sum()) ──
+2026-12-07 11:41:50,271  INFO  
+             missing_count  missing_%
+age                    177      19.87
+embarked                 2       0.22
+deck                   688      77.22
+embark_town              2       0.22
+2026-12-07 11:41:50,271  INFO  
+Numeric columns     : ['survived', 'pclass', 'age', 'sibsp', 'parch', 'fare']
+2026-12-07 11:41:50,271  INFO  Categorical columns : ['sex', 'embarked', 'class', 'who', 'deck', 'embark_town', 'alive']
+2026-12-07 11:41:50,272  INFO    Imputed 'age' (numeric)  → median = 28.0000
+2026-12-07 11:41:50,272  INFO    Imputed 'embarked' (categorical) → mode = 'S'
+2026-12-07 11:41:50,273  INFO    Imputed 'deck' (categorical) → mode = 'C'
+2026-12-07 11:41:50,273  INFO    Imputed 'embark_town' (categorical) → mode = 'Southampton'
+2026-12-07 11:41:50,273  INFO  
+Missing values after imputation:
+survived       0
+pclass         0
+sex            0
+age            0
+sibsp          0
+parch          0
+fare           0
+embarked       0
+class          0
+who            0
+adult_male     0
+deck           0
+embark_town    0
+alive          0
+alone          0
+2026-12-07 11:41:50,273  INFO  
+── Data Types (dtypes) ──
+survived         int64
+pclass           int64
+sex                str
+age            float64
+sibsp            int64
+parch            int64
+fare           float64
+embarked           str
+class              str
+who                str
+adult_male        bool
+deck               str
+embark_town        str
+alive              str
+alone             bool
+2026-12-07 11:41:50,273  INFO  
+── Normalising numeric columns with MinMaxScaler ──
+2026-12-07 11:41:50,286  INFO    Scaled columns: ['pclass', 'age', 'sibsp', 'parch', 'fare']
+2026-12-07 11:41:50,290  INFO  
+  Cleaned dataset saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic_cleaned.csv
+2026-12-07 11:41:50,290  INFO  ======================================================================
+2026-12-07 11:41:50,290  INFO    ACTIVITY 1.4 — EXPLORATORY DATA ANALYSIS (EDA)
+2026-12-07 11:41:50,290  INFO  ======================================================================
+2026-12-07 11:41:50,291  INFO  
+── 1.4.1 Correlation Heatmap (numeric features) ──
+2026-12-07 11:41:50,292  INFO  
+          survived    pclass       age     sibsp     parch      fare
+survived  1.000000 -0.338481 -0.064910 -0.035322  0.081629  0.257307
+pclass   -0.338481  1.000000 -0.339898  0.083081  0.018443 -0.549500
+age      -0.064910 -0.339898  1.000000 -0.233296 -0.172482  0.096688
+sibsp    -0.035322  0.083081 -0.233296  1.000000  0.414838  0.159651
+parch     0.081629  0.018443 -0.172482  0.414838  1.000000  0.216225
+fare      0.257307 -0.549500  0.096688  0.159651  0.216225  1.000000
+2026-12-07 11:41:50,542  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/correlation_heatmap.png
+2026-12-07 11:41:50,543  INFO  
+── 1.4.2 Correlation between Categorical Features (Chi-Square) ──
+2026-12-07 11:41:50,550  INFO    Chi-Square(sex vs survived): χ²=260.72, p=0.0000, dof=1
+2026-12-07 11:41:50,552  INFO    Chi-Square(embarked vs survived): χ²=25.96, p=0.0000, dof=2
+2026-12-07 11:41:50,553  INFO    Chi-Square(pclass vs survived): χ²=102.89, p=0.0000, dof=2
+2026-12-07 11:41:50,589  INFO  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 11:41:50,590  INFO  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 11:41:50,794  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/categorical_survival_countplots.png
+2026-12-07 11:41:50,794  INFO  
+── 1.4.3 Age Binning ──
+2026-12-07 11:41:50,796  INFO  
+Age group distribution:
+age_group
+Adult (18-60)    756
+Child (0-12)      69
+Teen (13-17)      44
+Senior (61+)      22
+2026-12-07 11:41:50,895  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/age_group_survival.png
+2026-12-07 11:41:50,896  INFO  
+── 1.4.4 Encoding (LabelEncoder: sex, embarked | OHE: pclass) ──
+2026-12-07 11:41:50,915  INFO    LabelEncoded 'sex': {'female': np.int64(0), 'male': np.int64(1)}
+2026-12-07 11:41:50,916  INFO    LabelEncoded 'embarked': {'C': np.int64(0), 'Q': np.int64(1), 'S': np.int64(2)}
+2026-12-07 11:41:50,916  INFO    OneHotEncoded 'pclass' → columns: ['pclass_1', 'pclass_2', 'pclass_3']
+2026-12-07 11:41:50,916  INFO  
+Encoded dataframe shape: (891, 21)
+2026-12-07 11:41:50,916  INFO  
+── 1.4.5 Feature Importance (RandomForestClassifier) ──
+2026-12-07 11:41:51,079  INFO  
+Feature Importance:
+         feature  importance
+            fare    0.270740
+     sex_encoded    0.262399
+             age    0.258654
+          pclass    0.089424
+           sibsp    0.048044
+           parch    0.038539
+embarked_encoded    0.032201
+2026-12-07 11:41:51,079  INFO  
+── 1.4.6 Visualisations ──
+2026-12-07 11:41:51,086  INFO  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 11:41:51,087  INFO  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 11:41:51,150  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/survival_countplot.png
+2026-12-07 11:41:51,243  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/age_histogram.png
+2026-12-07 11:41:51,372  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/age_vs_survival.png
+2026-12-07 11:41:51,492  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/fare_vs_age.png
+2026-12-07 11:41:51,672  INFO    Saved → /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/feature_importance.png
+2026-12-07 11:41:51,672  INFO  ======================================================================
+2026-12-07 11:41:51,672  INFO    PIPELINE COMPLETE
+2026-12-07 11:41:51,672  INFO  ======================================================================
+2026-12-07 11:41:51,672  INFO  
+Files generated:
+2026-12-07 11:41:51,672  INFO    Raw CSV     : /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic.csv
+2026-12-07 11:41:51,672  INFO    Cleaned CSV : /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic_cleaned.csv
+2026-12-07 11:41:51,672  INFO    Log file    : /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/pipeline_log.txt
+2026-12-07 11:41:51,672  INFO  
+PNG charts (8):
+2026-12-07 11:41:51,672  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/correlation_heatmap.png
+2026-12-07 11:41:51,672  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/categorical_survival_countplots.png
+2026-12-07 11:41:51,672  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/age_group_survival.png
+2026-12-07 11:41:51,672  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/survival_countplot.png
+2026-12-07 11:41:51,673  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/age_histogram.png
+2026-12-07 11:41:51,673  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/age_vs_survival.png
+2026-12-07 11:41:51,673  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/fare_vs_age.png
+2026-12-07 11:41:51,673  INFO    /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/feature_importance.png
+2026-12-07 11:41:51,673  INFO  
+All activities completed successfully.
+
+[2026-12-07 11:59:41] === TASK: data_ingestion STARTED ===
+[2026-12-07 11:59:41] Seaborn remote load failed (HTTP Error 403: Forbidden); using staged /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic.csv
+[2026-12-07 11:59:41] Ingested 891 records with 15 columns.
+[2026-12-07 11:59:41] Columns: ['survived', 'pclass', 'sex', 'age', 'sibsp', 'parch', 'fare', 'embarked', 'class', 'who', 'adult_male', 'deck', 'embark_town', 'alive', 'alone']
+[2026-12-07 11:59:41] Saved raw data to: /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic.csv
+[2026-12-07 11:59:41] === TASK: data_ingestion COMPLETED ===
+[2026-12-07 11:59:42] === TASK: preprocessing STARTED ===
+[2026-12-07 11:59:42] Loaded raw data: 891 rows, 15 columns.
+[2026-12-07 11:59:42] Summary statistics:
+          survived      pclass   sex         age       sibsp       parch        fare embarked  class  who adult_male deck  embark_town alive alone
+count   891.000000  891.000000   891  714.000000  891.000000  891.000000  891.000000      889    891  891        891  203          889   891   891
+unique         NaN         NaN     2         NaN         NaN         NaN         NaN        3      3    3          2    7            3     2     2
+top            NaN         NaN  male         NaN         NaN         NaN         NaN        S  Third  man       True    C  Southampton    no  True
+freq           NaN         NaN   577         NaN         NaN         NaN         NaN      644    491  537        537   59          644   549   537
+mean      0.383838    2.308642   NaN   29.699118    0.523008    0.381594   32.204208      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+std       0.486592    0.836071   NaN   14.526497    1.102743    0.806057   49.693429      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+min       0.000000    1.000000   NaN    0.420000    0.000000    0.000000    0.000000      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+25%       0.000000    2.000000   NaN   20.125000    0.000000    0.000000    7.910400      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+50%       0.000000    3.000000   NaN   28.000000    0.000000    0.000000   14.454200      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+75%       1.000000    3.000000   NaN   38.000000    1.000000    0.000000   31.000000      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+max       1.000000    3.000000   NaN   80.000000    8.000000    6.000000  512.329200      NaN    NaN  NaN        NaN  NaN          NaN   NaN   NaN
+[2026-12-07 11:59:42] Data types:
+survived         int64
+pclass           int64
+sex             object
+age            float64
+sibsp            int64
+parch            int64
+fare           float64
+embarked        object
+class           object
+who             object
+adult_male        bool
+deck            object
+embark_town     object
+alive           object
+alone             bool
+[2026-12-07 11:59:42] Missing values before imputation:
+age            177
+embarked         2
+deck           688
+embark_town      2
+[2026-12-07 11:59:42]   Imputed numeric column 'age' with median=28.0000
+[2026-12-07 11:59:42]   Imputed categorical column 'embarked' with mode='S'
+[2026-12-07 11:59:42]   Imputed categorical column 'deck' with mode='C'
+[2026-12-07 11:59:42]   Imputed categorical column 'embark_town' with mode='Southampton'
+[2026-12-07 11:59:42] Missing values after imputation: 0
+[2026-12-07 11:59:42] Applied MinMaxScaler normalization to: ['pclass', 'age', 'sibsp', 'parch', 'fare']
+[2026-12-07 11:59:42] Saved cleaned data to: /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/titanic_cleaned.csv
+[2026-12-07 11:59:42] === TASK: preprocessing COMPLETED ===
+[2026-12-07 11:59:49] === TASK: eda STARTED ===
+[2026-12-07 11:59:49] Loaded cleaned data: (891, 15)
+[2026-12-07 11:59:49] Saved correlation heatmap: /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/correlation_heatmap.png
+[2026-12-07 11:59:49] Saved feature importance chart: /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/data/feature_importance.png
+[2026-12-07 11:59:49] Top 3 features: ['alive', 'adult_male', 'sex']
+[2026-12-07 11:59:49] === TASK: eda COMPLETED ===
+[2026-12-07 11:59:49] === TASK: log_activity STARTED ===
+[2026-12-07 11:59:49] Log summary printed. Total log lines: 276
+[2026-12-07 11:59:49] === TASK: log_activity COMPLETED ===
+[2026-12-07 11:59:49] ============================================================

@@ -1,14 +1,14 @@
-2026-11-27 14:16:43,293 [INFO] Starting Airflow API Access Demo – 2026-11-27T08:46:43Z
-2026-11-27 14:16:43,294 [INFO] Mode: MOCK
-2026-11-27 14:16:43,296 [INFO] API Call 1/5: GET /api/v1/health
-2026-11-27 14:16:43,296 [INFO]   → 200 | MOCK
-2026-11-27 14:16:43,501 [INFO] API Call 2/5: GET /api/v1/dags
-2026-11-27 14:16:43,501 [INFO]   → 200 | MOCK
-2026-11-27 14:16:43,706 [INFO] API Call 3/5: GET /api/v1/dags/data_pipeline_dag/dagRuns
-2026-11-27 14:16:43,707 [INFO]   → 200 | MOCK
-2026-11-27 14:16:43,912 [INFO] API Call 4/5: GET /api/v1/dags/data_pipeline_dag/tasks
-2026-11-27 14:16:43,913 [INFO]   → 200 | MOCK
-2026-11-27 14:16:44,119 [INFO] API Call 5/5: GET /api/v1/version
-2026-11-27 14:16:44,119 [INFO]   → 200 | MOCK
-2026-11-27 14:16:44,326 [INFO] All responses saved to /Users/ravindrakasukurthi/Jarvis Organized/study/bits-pilani-Mtech/assignments/API-Driven/assignment1/api/api_responses.json
-2026-11-27 14:16:44,327 [INFO] Demo complete.
+2026-12-07 12:49:43,316 [INFO] Starting Airflow API Access Demo – 2026-12-07T07:19:43Z
+2026-12-07 12:49:43,325 [INFO] Mode: LIVE
+2026-12-07 12:49:43,325 [INFO] API Call 1/5: GET /api/v1/health
+2026-12-07 12:49:43,330 [INFO]   → 200 | LIVE
+2026-12-07 12:49:43,535 [INFO] API Call 2/5: GET /api/v1/dags
+2026-12-07 12:49:43,600 [INFO]   → 200 | LIVE
+2026-12-07 12:49:43,805 [INFO] API Call 3/5: GET /api/v1/dags/data_pipeline_dag/dagRuns
+2026-12-07 12:49:43,868 [INFO]   → 200 | LIVE
+2026-12-07 12:49:44,072 [INFO] API Call 4/5: GET /api/v1/dags/data_pipeline_dag/tasks
+2026-12-07 12:49:44,131 [INFO]   → 200 | LIVE
+2026-12-07 12:49:44,332 [INFO] API Call 5/5: GET /api/v1/version
+2026-12-07 12:49:44,337 [INFO]   → 200 | LIVE
+2026-12-07 12:49:44,544 [INFO] All responses saved to /Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/api/api_responses.json
+2026-12-07 12:49:44,545 [INFO] Demo complete.

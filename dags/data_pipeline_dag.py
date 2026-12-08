@@ -25,23 +25,16 @@ from airflow import DAG
 from airflow.operators.python import PythonOperator
 
 # ---------------------------------------------------------------------------
-# Paths — using absolute paths compatible with GCP Cloud Composer GCS-mounted
-# buckets. When deploying to Cloud Composer, set DATA_DIR to the GCS-fused
-# path (e.g. /home/airflow/gcs/data/).
+# Paths — defaults to <repo_root>/data locally; override via DATA_DIR env var
+# on GCP Cloud Composer (e.g. DATA_DIR=/home/airflow/gcs/data).
 # ---------------------------------------------------------------------------
-_BASE = os.path.join(
-    os.path.expanduser("~"),
-    "Jarvis Organized",
-    "study",
-    "bits-pilani-Mtech",
-    "assignments",
-    "API-Driven",
-    "assignment1",
-)
-DATA_DIR = os.path.join(_BASE, "data")
+_BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.environ.get("DATA_DIR", os.path.join(_BASE, "data"))
+DASHBOARD_DIR = os.environ.get("DASHBOARD_DIR", os.path.join(_BASE, "dashboard"))
 RAW_CSV = os.path.join(DATA_DIR, "titanic.csv")
 CLEANED_CSV = os.path.join(DATA_DIR, "titanic_cleaned.csv")
 LOG_FILE = os.path.join(DATA_DIR, "pipeline_log.txt")
+STATUS_FILE = os.path.join(DASHBOARD_DIR, "pipeline_status.json")
 
 
 def _ensure_dirs():
@@ -76,8 +69,15 @@ def data_ingestion():
     _log("=== TASK: data_ingestion STARTED ===")
     _ensure_dirs()
 
-    df = sns.load_dataset("titanic")
-    df.to_csv(RAW_CSV, index=False)
+    try:
+        df = sns.load_dataset("titanic")
+        df.to_csv(RAW_CSV, index=False)
+    except Exception as exc:
+        if os.path.exists(RAW_CSV):
+            df = pd.read_csv(RAW_CSV)
+            _log(f"Seaborn remote load failed ({exc}); using staged {RAW_CSV}")
+        else:
+            raise
 
     _log(f"Ingested {len(df)} records with {len(df.columns)} columns.")
     _log(f"Columns: {list(df.columns)}")
@@ -103,6 +103,10 @@ def preprocessing():
     df = pd.read_csv(RAW_CSV)
     _log(f"Loaded raw data: {df.shape[0]} rows, {df.shape[1]} columns.")
 
+    # --- Summary statistics & data types ---
+    _log(f"Summary statistics:\n{df.describe(include='all').to_string()}")
+    _log(f"Data types:\n{df.dtypes.to_string()}")
+
     # --- Missing value report ---
     missing = df.isnull().sum()
     _log(f"Missing values before imputation:\n{missing[missing > 0].to_string()}")
@@ -112,7 +116,7 @@ def preprocessing():
     for col in numeric_cols:
         if df[col].isnull().any():
             median_val = df[col].median()
-            df[col].fillna(median_val, inplace=True)
+            df[col] = df[col].fillna(median_val)
             _log(f"  Imputed numeric column '{col}' with median={median_val:.4f}")
 
     # --- Impute categorical columns with mode ---
@@ -120,15 +124,16 @@ def preprocessing():
     for col in cat_cols:
         if df[col].isnull().any():
             mode_val = df[col].mode()[0]
-            df[col].fillna(mode_val, inplace=True)
+            df[col] = df[col].fillna(mode_val)
             _log(f"  Imputed categorical column '{col}' with mode='{mode_val}'")
 
     _log(f"Missing values after imputation: {df.isnull().sum().sum()}")
 
-    # --- Normalize numeric columns ---
+    # --- Normalize numeric feature columns (exclude target 'survived') ---
+    scale_cols = [c for c in numeric_cols if c != "survived"]
     scaler = MinMaxScaler()
-    df[numeric_cols] = scaler.fit_transform(df[numeric_cols])
-    _log(f"Applied MinMaxScaler normalization to: {numeric_cols}")
+    df[scale_cols] = scaler.fit_transform(df[scale_cols])
+    _log(f"Applied MinMaxScaler normalization to: {scale_cols}")
 
     # --- Save ---
     df.to_csv(CLEANED_CSV, index=False)
@@ -195,7 +200,8 @@ def eda():
         target_col = None
 
     if target_col:
-        X = df_model.drop(columns=[target_col])
+        leak_cols = [c for c in [target_col, "alive", "who", "class", "embark_town"] if c in df_model.columns]
+        X = df_model.drop(columns=leak_cols)
         y = df_model[target_col]
         # Coerce any non-finite values
         X = X.fillna(0).replace([np.inf, -np.inf], 0)
@@ -224,11 +230,17 @@ def log_activity():
     """
     Task 4 — Log Activity Summary.
 
-    Reads the pipeline_log.txt file and prints the last 20 lines as a
-    summary.  This task provides an audit trail visible in the Airflow task
-    logs and Cloud Logging on GCP.
+    Reads the pipeline_log.txt file, prints the last 20 lines as a summary,
+    and updates dashboard/pipeline_status.json for live dashboard monitoring.
     """
+    import json
+    import pandas as pd
+
     _log("=== TASK: log_activity STARTED ===")
+
+    records = 0
+    if os.path.exists(CLEANED_CSV):
+        records = len(pd.read_csv(CLEANED_CSV))
 
     if not os.path.exists(LOG_FILE):
         _log("Pipeline log file not found — nothing to summarise.")
@@ -240,6 +252,31 @@ def log_activity():
         summary = "".join(last_lines)
         logging.info("=== PIPELINE LOG SUMMARY (last 20 lines) ===\n%s", summary)
         _log(f"Log summary printed. Total log lines: {len(lines)}")
+
+    os.makedirs(DASHBOARD_DIR, exist_ok=True)
+    prev_run = 0
+    if os.path.exists(STATUS_FILE):
+        try:
+            with open(STATUS_FILE, "r") as sf:
+                prev_run = int(json.load(sf).get("run_number", 0))
+        except Exception:
+            prev_run = 0
+    payload = {
+        "run_number": prev_run + 1,
+        "last_run": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "status": "SUCCESS",
+        "tasks_completed": [
+            "task_data_ingestion",
+            "task_preprocessing",
+            "task_eda",
+            "task_log_activity",
+        ],
+        "records_processed": records,
+        "duration_seconds": 0.0,
+        "schedule": "*/2 * * * *",
+    }
+    with open(STATUS_FILE, "w") as sf:
+        json.dump(payload, sf, indent=2)
 
     _log("=== TASK: log_activity COMPLETED ===")
     _log("=" * 60)
