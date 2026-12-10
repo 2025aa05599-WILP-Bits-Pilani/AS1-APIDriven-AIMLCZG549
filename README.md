@@ -1,3 +1,19 @@
+# AIMLCZG549 – API-Driven Cloud Native Solutions · Assignment I · Group 54
+
+**Group members:** Preeti Ranjan (2025aa05934) · Mutyala Sri Lakshmi Akhila (2025aa05624) · Ravindra Kasukurthi (2025aa05599) · Krishnagopal Rajagopal Nair (2025aa05451)
+
+| Deliverable | Location |
+|---|---|
+| Assignment report | [`submission/Group54.pdf`](submission/Group54.pdf) · [`submission/Group54.docx`](submission/Group54.docx) |
+| Demo video | [`submission/Group54_Demo_Video.mp4`](submission/Group54_Demo_Video.mp4) · [Google Drive](https://drive.google.com/file/d/1zwWYT9c77nh4q_gvDywOjCQV2w_aGgxQ/view?usp=sharing) |
+| Source files bundle | [`submission/Group54_Source_Files.zip`](submission/Group54_Source_Files.zip) |
+| Screenshots | [`screenshots/`](screenshots/) |
+| Shared project folder | [Google Drive – Group 54](https://drive.google.com/drive/folders/1W-1Z2h3AtfWLmgn8x1dVVNP3KMk1oH5B?usp=sharing) |
+
+Install dependencies with `pip install -r requirements.txt`.
+
+---
+
 # AIMLCZG549 – API-Driven Cloud Native Solutions
 ## Assignment I: Cloud-based Data Science / ML Application & API Access
 **Birla Institute of Technology & Science, Pilani (BITS Pilani)**  

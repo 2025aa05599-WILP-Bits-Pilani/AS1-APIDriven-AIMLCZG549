@@ -1,0 +1,9 @@
+apache-airflow==2.9.3
+pandas
+numpy
+scikit-learn
+seaborn
+matplotlib
+scipy
+requests
+jupyter

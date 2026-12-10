@@ -226,7 +226,7 @@ def eda():
     _log("=== TASK: eda COMPLETED ===")
 
 
-def log_activity():
+def log_activity(**context):
     """
     Task 4 — Log Activity Summary.
 
@@ -261,6 +261,11 @@ def log_activity():
                 prev_run = int(json.load(sf).get("run_number", 0))
         except Exception:
             prev_run = 0
+    duration = 0.0
+    dag_run = context.get("dag_run")
+    if dag_run is not None and dag_run.start_date is not None:
+        from datetime import timezone
+        duration = round((datetime.now(timezone.utc) - dag_run.start_date).total_seconds(), 2)
     payload = {
         "run_number": prev_run + 1,
         "last_run": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -272,7 +277,8 @@ def log_activity():
             "task_log_activity",
         ],
         "records_processed": records,
-        "duration_seconds": 0.0,
+        "duration_seconds": duration,
+        "run_id": dag_run.run_id if dag_run is not None else "local",
         "schedule": "*/2 * * * *",
     }
     with open(STATUS_FILE, "w") as sf:

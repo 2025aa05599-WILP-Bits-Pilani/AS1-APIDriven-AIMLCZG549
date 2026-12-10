@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated_at": "2026-12-07T07:19:43Z",
+    "generated_at": "2026-12-10T06:44:56Z",
     "base_url": "http://localhost:8080",
     "mode": "LIVE",
     "assignment": "AIMLCZG549 Activity 3.1\u20133.3"
@@ -26,7 +26,7 @@
         "status": "healthy"
       },
       "scheduler": {
-        "latest_scheduler_heartbeat": "2026-12-07T07:19:42.963408+00:00",
+        "latest_scheduler_heartbeat": "2026-12-10T06:44:56.570099+00:00",
         "status": "healthy"
       },
       "triggerer": {
@@ -34,7 +34,7 @@
         "status": null
       }
     },
-    "retrieved_at": "2026-12-07T07:19:43.330817+00:00"
+    "retrieved_at": "2026-12-10T06:44:56.630139+00:00"
   },
   "call_2_GET_api_v1_dags": {
     "description": "List All DAGs",
@@ -55,23 +55,23 @@
           "dag_id": "data_pipeline_dag",
           "default_view": "grid",
           "description": "AIMLCZG549 Activity 1.5 \u2014 DataOps: Titanic ML Data Pipeline. Ingests, preprocesses, and analyses the Titanic dataset on a 2-minute cadence. Compatible with GCP Cloud Composer 2.x.",
-          "file_token": ".eJxFi8sKwjAQRX8ldKWLOPgEl7UFKVgpVDduSmgGOzRNSiYp-PcGXLi5cM_hZPBk9AxeLWS1V6PiOEYfBoLS9XFCGxjqB_aDvFDghoyyBC1OyAG93EPeVKL0tKAVhXFRi7sK6YnWmRjIWRardit3py6v6lvxuh4P5zXkCaXw18m_Aa3enCaobqYZDVnsEtrMn-wL2P86Aw.QUkVcSJth9JIbArv1izm3OD-QEs",
-          "fileloc": "/Users/ravindrakasukurthi/Documents/MTech-BitsPilani/Semester-3/API Driven Cloud Native Solutions (S1-26_AIMLCZG549)/AS1-APIDriven-AIMLCZG549/dags/data_pipeline_dag.py",
+          "file_token": "Ii9ob21lL2NsYXVkZS9wcm9qL2RhZ3MvZGF0YV9waXBlbGluZV9kYWcucHki.ZudfN5UKVsn52O_PicOlcHlzMEI",
+          "fileloc": "/home/claude/proj/dags/data_pipeline_dag.py",
           "has_import_errors": false,
           "has_task_concurrency_limits": false,
           "is_active": true,
-          "is_paused": true,
+          "is_paused": false,
           "is_subdag": false,
           "last_expired": null,
-          "last_parsed_time": "2026-12-07T07:19:22.664785+00:00",
+          "last_parsed_time": "2026-12-10T06:44:56.497811+00:00",
           "last_pickled": null,
           "max_active_runs": 1,
           "max_active_tasks": 16,
           "max_consecutive_failed_dag_runs": 0,
-          "next_dagrun": "2026-12-07T06:32:00+00:00",
-          "next_dagrun_create_after": null,
-          "next_dagrun_data_interval_end": "2026-12-07T06:34:00+00:00",
-          "next_dagrun_data_interval_start": "2026-12-07T06:32:00+00:00",
+          "next_dagrun": "2026-12-10T06:44:00+00:00",
+          "next_dagrun_create_after": "2026-12-10T06:46:00+00:00",
+          "next_dagrun_data_interval_end": "2026-12-10T06:46:00+00:00",
+          "next_dagrun_data_interval_start": "2026-12-10T06:44:00+00:00",
           "owners": [
             "airflow"
           ],
@@ -87,13 +87,13 @@
               "name": "dataops"
             },
             {
-              "name": "bits-pilani"
-            },
-            {
               "name": "ml-pipeline"
             },
             {
               "name": "titanic"
+            },
+            {
+              "name": "bits-pilani"
             }
           ],
           "timetable_description": "Every 2 minutes"
@@ -101,7 +101,7 @@
       ],
       "total_entries": 1
     },
-    "retrieved_at": "2026-12-07T07:19:43.600113+00:00"
+    "retrieved_at": "2026-12-10T06:44:56.895847+00:00"
   },
   "call_3_GET_api_v1_dags_data_pipeline_dag_dagRuns": {
     "description": "DAG Runs for data_pipeline_dag",
@@ -120,39 +120,87 @@
         {
           "conf": {},
           "dag_id": "data_pipeline_dag",
-          "dag_run_id": "manual__2026-12-07T06:29:28.472284+00:00",
-          "data_interval_end": "2026-12-07T06:28:00+00:00",
-          "data_interval_start": "2026-12-07T06:26:00+00:00",
-          "end_date": "2026-12-07T06:29:49.732746+00:00",
-          "execution_date": "2026-12-07T06:29:28.472284+00:00",
+          "dag_run_id": "scheduled__2026-12-10T06:34:00+00:00",
+          "data_interval_end": "2026-12-10T06:36:00+00:00",
+          "data_interval_start": "2026-12-10T06:34:00+00:00",
+          "end_date": "2026-12-10T06:36:27.688301+00:00",
+          "execution_date": "2026-12-10T06:34:00+00:00",
           "external_trigger": false,
-          "last_scheduling_decision": "2026-12-07T06:29:49.731498+00:00",
-          "logical_date": "2026-12-07T06:29:28.472284+00:00",
+          "last_scheduling_decision": "2026-12-10T06:36:27.686950+00:00",
+          "logical_date": "2026-12-10T06:34:00+00:00",
           "note": null,
-          "run_type": "manual",
-          "start_date": "2026-12-07T06:29:28.472284+00:00",
+          "run_type": "scheduled",
+          "start_date": "2026-12-10T06:36:15.743855+00:00",
           "state": "success"
         },
         {
           "conf": {},
           "dag_id": "data_pipeline_dag",
-          "dag_run_id": "manual__2026-12-07T06:34:23+00:00",
-          "data_interval_end": "2026-12-07T06:34:00+00:00",
-          "data_interval_start": "2026-12-07T06:32:00+00:00",
-          "end_date": null,
-          "execution_date": "2026-12-07T06:34:23+00:00",
-          "external_trigger": true,
-          "last_scheduling_decision": null,
-          "logical_date": "2026-12-07T06:34:23+00:00",
+          "dag_run_id": "scheduled__2026-12-10T06:36:00+00:00",
+          "data_interval_end": "2026-12-10T06:38:00+00:00",
+          "data_interval_start": "2026-12-10T06:36:00+00:00",
+          "end_date": "2026-12-10T06:38:11.351612+00:00",
+          "execution_date": "2026-12-10T06:36:00+00:00",
+          "external_trigger": false,
+          "last_scheduling_decision": "2026-12-10T06:38:11.349965+00:00",
+          "logical_date": "2026-12-10T06:36:00+00:00",
           "note": null,
-          "run_type": "manual",
-          "start_date": null,
-          "state": "queued"
+          "run_type": "scheduled",
+          "start_date": "2026-12-10T06:38:01.253652+00:00",
+          "state": "success"
+        },
+        {
+          "conf": {},
+          "dag_id": "data_pipeline_dag",
+          "dag_run_id": "scheduled__2026-12-10T06:38:00+00:00",
+          "data_interval_end": "2026-12-10T06:40:00+00:00",
+          "data_interval_start": "2026-12-10T06:38:00+00:00",
+          "end_date": "2026-12-10T06:40:11.074311+00:00",
+          "execution_date": "2026-12-10T06:38:00+00:00",
+          "external_trigger": false,
+          "last_scheduling_decision": "2026-12-10T06:40:11.073101+00:00",
+          "logical_date": "2026-12-10T06:38:00+00:00",
+          "note": null,
+          "run_type": "scheduled",
+          "start_date": "2026-12-10T06:40:01.459988+00:00",
+          "state": "success"
+        },
+        {
+          "conf": {},
+          "dag_id": "data_pipeline_dag",
+          "dag_run_id": "scheduled__2026-12-10T06:40:00+00:00",
+          "data_interval_end": "2026-12-10T06:42:00+00:00",
+          "data_interval_start": "2026-12-10T06:40:00+00:00",
+          "end_date": "2026-12-10T06:42:10.889505+00:00",
+          "execution_date": "2026-12-10T06:40:00+00:00",
+          "external_trigger": false,
+          "last_scheduling_decision": "2026-12-10T06:42:10.887600+00:00",
+          "logical_date": "2026-12-10T06:40:00+00:00",
+          "note": null,
+          "run_type": "scheduled",
+          "start_date": "2026-12-10T06:42:01.716355+00:00",
+          "state": "success"
+        },
+        {
+          "conf": {},
+          "dag_id": "data_pipeline_dag",
+          "dag_run_id": "scheduled__2026-12-10T06:42:00+00:00",
+          "data_interval_end": "2026-12-10T06:44:00+00:00",
+          "data_interval_start": "2026-12-10T06:42:00+00:00",
+          "end_date": "2026-12-10T06:44:10.605144+00:00",
+          "execution_date": "2026-12-10T06:42:00+00:00",
+          "external_trigger": false,
+          "last_scheduling_decision": "2026-12-10T06:44:10.604010+00:00",
+          "logical_date": "2026-12-10T06:42:00+00:00",
+          "note": null,
+          "run_type": "scheduled",
+          "start_date": "2026-12-10T06:44:01.941693+00:00",
+          "state": "success"
         }
       ],
-      "total_entries": 2
+      "total_entries": 5
     },
-    "retrieved_at": "2026-12-07T07:19:43.868498+00:00"
+    "retrieved_at": "2026-12-10T06:44:57.148092+00:00"
   },
   "call_4_GET_api_v1_dags_data_pipeline_dag_tasks": {
     "description": "Tasks in data_pipeline_dag",
@@ -337,7 +385,7 @@
       ],
       "total_entries": 4
     },
-    "retrieved_at": "2026-12-07T07:19:44.131380+00:00"
+    "retrieved_at": "2026-12-10T06:44:57.397929+00:00"
   },
   "call_5_GET_api_v1_version": {
     "description": "Airflow Version Info",
@@ -355,6 +403,6 @@
       "git_version": ".release:81845de9d95a733b4eb7826aaabe23ba9813eba3",
       "version": "2.9.3"
     },
-    "retrieved_at": "2026-12-07T07:19:44.337721+00:00"
+    "retrieved_at": "2026-12-10T06:44:57.602142+00:00"
   }
 }
